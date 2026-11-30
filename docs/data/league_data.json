@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-11-30 02:20:21 UTC",
-  "last_updated": "2026-11-30T02:20:21.302830+00:00"
+  "updated_at": "2026-11-30 02:30:19 UTC",
+  "last_updated": "2026-11-30T02:30:19.136119+00:00"
  },
  "teams": [
   {
@@ -95,7 +95,7 @@
     122.8,
     131.86,
     118.68,
-    105.0
+    105.64
    ],
    "ranking_points_by_week": [
     8.0,
@@ -355,7 +355,7 @@
     88.06,
     118.14,
     89.86,
-    109.74
+    111.24
    ],
    "ranking_points_by_week": [
     1.0,
@@ -485,7 +485,7 @@
     106.08,
     99.28,
     83.74,
-    74.62
+    77.72
    ],
    "ranking_points_by_week": [
     12.0,
@@ -615,7 +615,7 @@
     123.54,
     125.52,
     92.68,
-    62.56
+    63.96
    ],
    "ranking_points_by_week": [
     7.0,
@@ -10894,7 +10894,7 @@
      "fantasy_team": "Keyser Soze",
      "position": "QB",
      "slot": "QB",
-     "score": 5.2
+     "score": 5.84
     },
     {
      "name": "Antonio Williams",
@@ -10908,6 +10908,14 @@
      "name": "Jaylen Warren",
      "pro_team": "PIT",
      "fantasy_team": "R-R-Radio",
+     "position": "RB",
+     "slot": "RB",
+     "score": 5.1
+    },
+    {
+     "name": "Ashton Jeanty",
+     "pro_team": "LV",
+     "fantasy_team": "Walt's Warriors",
      "position": "RB",
      "slot": "RB",
      "score": 5.1
@@ -10935,6 +10943,14 @@
      "position": "WR",
      "slot": "WR",
      "score": 4.4
+    },
+    {
+     "name": "Michael Mayer",
+     "pro_team": "LV",
+     "fantasy_team": "Swishington Football Team",
+     "position": "TE",
+     "slot": "TE",
+     "score": 4.3
     },
     {
      "name": "Quinshon Judkins",
@@ -11017,12 +11033,12 @@
      "score": 3.4
     },
     {
-     "name": "Michael Mayer",
+     "name": "Raiders TQB",
      "pro_team": "LV",
-     "fantasy_team": "Swishington Football Team",
-     "position": "TE",
-     "slot": "TE",
-     "score": 2.8
+     "fantasy_team": "Remeber Bendel",
+     "position": "QB",
+     "slot": "QB",
+     "score": 2.66
     },
     {
      "name": "DJ Moore",
@@ -11073,14 +11089,6 @@
      "score": 2.0
     },
     {
-     "name": "Ashton Jeanty",
-     "pro_team": "LV",
-     "fantasy_team": "Walt's Warriors",
-     "position": "RB",
-     "slot": "RB",
-     "score": 2.0
-    },
-    {
      "name": "Tyler Higbee",
      "pro_team": "LAR",
      "fantasy_team": "Team Made of Glass",
@@ -11103,14 +11111,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 1.6
-    },
-    {
-     "name": "Raiders TQB",
-     "pro_team": "LV",
-     "fantasy_team": "Remeber Bendel",
-     "position": "QB",
-     "slot": "QB",
-     "score": 1.26
     },
     {
      "name": "Chargers D/ST",
@@ -12448,7 +12448,7 @@
     "K": 9.0,
     "FLEX": 13.5,
     "D/ST": 4.0,
-    "TE": 2.8
+    "TE": 4.3
    },
    "TMOG": {
     "RB": 33.8,
@@ -12466,7 +12466,7 @@
     "FLEX": 9.0,
     "D/ST": 2.0,
     "K": 18.0,
-    "QB": 1.26
+    "QB": 2.66
    },
    "SW": {
     "WR": 54.4,
@@ -12483,7 +12483,7 @@
     "RB": 17.6,
     "TE": 12.4,
     "K": 12.0,
-    "QB": 5.2,
+    "QB": 5.84,
     "D/ST": 15.0
    },
    "BW": {
@@ -12505,7 +12505,7 @@
     "D/ST": 8.0
    },
    "WALT": {
-    "RB": 4.3,
+    "RB": 7.4,
     "FLEX": 4.2,
     "WR": 11.2,
     "QB": 16.42,
@@ -12535,11 +12535,11 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-11-30T02:20:21+00:00",
+  "updated_at": "2026-11-30T02:30:19+00:00",
   "teams": {
    "SACK": {
     "score": 49.2,
-    "projected": 53.55,
+    "projected": 53.04,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -12748,8 +12748,8 @@
     ]
    },
    "SWSH": {
-    "score": 109.74,
-    "projected": 113.22,
+    "score": 111.24,
+    "projected": 114.31,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -12845,7 +12845,7 @@
       "slot": "TE",
       "pro_team": "LV",
       "opponent": "CLE",
-      "points": 2.8,
+      "points": 4.3,
       "projected": 5.75,
       "status": "live",
       "kickoff": 1796001600000
@@ -12958,8 +12958,8 @@
     ]
    },
    "BEND": {
-    "score": 62.56,
-    "projected": 96.49,
+    "score": 63.96,
+    "projected": 96.14,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13044,7 +13044,7 @@
       "slot": "QB",
       "pro_team": "LV",
       "opponent": "None",
-      "points": 1.26,
+      "points": 2.66,
       "projected": 15.13,
       "status": "live",
       "kickoff": 1796001600000
@@ -13168,8 +13168,8 @@
     ]
    },
    "CJ": {
-    "score": 105.0,
-    "projected": 136.02,
+    "score": 105.64,
+    "projected": 135.31,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13243,7 +13243,7 @@
       "slot": "QB",
       "pro_team": "CLE",
       "opponent": "None",
-      "points": 5.2,
+      "points": 5.84,
       "projected": 19.04,
       "status": "live",
       "kickoff": 1796001600000
@@ -13483,8 +13483,8 @@
     ]
    },
    "WALT": {
-    "score": 74.62,
-    "projected": 91.93,
+    "score": 77.72,
+    "projected": 93.0,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -13492,7 +13492,7 @@
       "slot": "RB",
       "pro_team": "LV",
       "opponent": "CLE",
-      "points": 2.0,
+      "points": 5.1,
       "projected": 13.68,
       "status": "live",
       "kickoff": 1796001600000
@@ -14968,6 +14968,23 @@
      "BW": 126.44,
      "Naug": 88.64,
      "WALT": 74.62,
+     "MBJG": 113.82,
+     "BING": 78.3
+    }
+   },
+   {
+    "t": "2026-11-30T02:30:19+00:00",
+    "scores": {
+     "SACK": 49.2,
+     "GAY": 109.6,
+     "SWSH": 111.24,
+     "TMOG": 69.4,
+     "BEND": 63.96,
+     "SW": 162.94,
+     "CJ": 105.64,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 77.72,
      "MBJG": 113.82,
      "BING": 78.3
     }
