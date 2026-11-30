@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-11-30 02:30:19 UTC",
-  "last_updated": "2026-11-30T02:30:19.136119+00:00"
+  "updated_at": "2026-11-30 02:40:17 UTC",
+  "last_updated": "2026-11-30T02:40:17.729221+00:00"
  },
  "teams": [
   {
@@ -95,7 +95,7 @@
     122.8,
     131.86,
     118.68,
-    105.64
+    106.36
    ],
    "ranking_points_by_week": [
     8.0,
@@ -10865,6 +10865,14 @@
      "score": 6.8
     },
     {
+     "name": "Browns TQB",
+     "pro_team": "CLE",
+     "fantasy_team": "Keyser Soze",
+     "position": "QB",
+     "slot": "QB",
+     "score": 6.56
+    },
+    {
      "name": "Luther Burden III",
      "pro_team": "CHI",
      "fantasy_team": "Walt's Warriors",
@@ -10887,14 +10895,6 @@
      "position": "RB",
      "slot": "FLEX",
      "score": 5.9
-    },
-    {
-     "name": "Browns TQB",
-     "pro_team": "CLE",
-     "fantasy_team": "Keyser Soze",
-     "position": "QB",
-     "slot": "QB",
-     "score": 5.84
     },
     {
      "name": "Antonio Williams",
@@ -12483,7 +12483,7 @@
     "RB": 17.6,
     "TE": 12.4,
     "K": 12.0,
-    "QB": 5.84,
+    "QB": 6.56,
     "D/ST": 15.0
    },
    "BW": {
@@ -12535,11 +12535,11 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-11-30T02:30:19+00:00",
+  "updated_at": "2026-11-30T02:40:17+00:00",
   "teams": {
    "SACK": {
     "score": 49.2,
-    "projected": 53.04,
+    "projected": 52.9,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -12749,7 +12749,7 @@
    },
    "SWSH": {
     "score": 111.24,
-    "projected": 114.31,
+    "projected": 114.19,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -12959,7 +12959,7 @@
    },
    "BEND": {
     "score": 63.96,
-    "projected": 96.14,
+    "projected": 95.66,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13168,8 +13168,8 @@
     ]
    },
    "CJ": {
-    "score": 105.64,
-    "projected": 135.31,
+    "score": 106.36,
+    "projected": 135.65,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13243,7 +13243,7 @@
       "slot": "QB",
       "pro_team": "CLE",
       "opponent": "None",
-      "points": 5.84,
+      "points": 6.56,
       "projected": 19.04,
       "status": "live",
       "kickoff": 1796001600000
@@ -13484,7 +13484,7 @@
    },
    "WALT": {
     "score": 77.72,
-    "projected": 93.0,
+    "projected": 92.43,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -14982,6 +14982,23 @@
      "BEND": 63.96,
      "SW": 162.94,
      "CJ": 105.64,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 77.72,
+     "MBJG": 113.82,
+     "BING": 78.3
+    }
+   },
+   {
+    "t": "2026-11-30T02:40:17+00:00",
+    "scores": {
+     "SACK": 49.2,
+     "GAY": 109.6,
+     "SWSH": 111.24,
+     "TMOG": 69.4,
+     "BEND": 63.96,
+     "SW": 162.94,
+     "CJ": 106.36,
      "BW": 126.44,
      "Naug": 88.64,
      "WALT": 77.72,
