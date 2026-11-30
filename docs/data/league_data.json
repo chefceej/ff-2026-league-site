@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-11-30 00:30:22 UTC",
-  "last_updated": "2026-11-30T00:30:22.210779+00:00"
+  "updated_at": "2026-11-30 00:40:20 UTC",
+  "last_updated": "2026-11-30T00:40:20.608776+00:00"
  },
  "teams": [
   {
@@ -95,7 +95,7 @@
     122.8,
     131.86,
     118.68,
-    97.8
+    99.8
    ],
    "ranking_points_by_week": [
     8.0,
@@ -680,7 +680,7 @@
     77.98,
     105.86,
     88.5,
-    109.7
+    109.6
    ],
    "ranking_points_by_week": [
     3.0,
@@ -10521,20 +10521,20 @@
      "score": 17.6
     },
     {
-     "name": "49ers TQB",
-     "pro_team": "SF",
-     "fantasy_team": "I am gay ",
-     "position": "QB",
-     "slot": "QB",
-     "score": 16.9
-    },
-    {
      "name": "CeeDee Lamb",
      "pro_team": "DAL",
      "fantasy_team": "Rock Hard Rhinos ",
      "position": "WR",
      "slot": "WR",
      "score": 16.9
+    },
+    {
+     "name": "49ers TQB",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "QB",
+     "slot": "QB",
+     "score": 16.8
     },
     {
      "name": "Christian McCaffrey",
@@ -10575,6 +10575,14 @@
      "position": "TE",
      "slot": "TE",
      "score": 15.7
+    },
+    {
+     "name": "49ers D/ST",
+     "pro_team": "SF",
+     "fantasy_team": "Keyser Soze",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 15.0
     },
     {
      "name": "Cam Little",
@@ -10628,14 +10636,6 @@
      "name": "Jets D/ST",
      "pro_team": "NYJ",
      "fantasy_team": "I am gay ",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 13.0
-    },
-    {
-     "name": "49ers D/ST",
-     "pro_team": "SF",
-     "fantasy_team": "Keyser Soze",
      "position": "D/ST",
      "slot": "D/ST",
      "score": 13.0
@@ -12436,7 +12436,7 @@
     "WR": 18.1,
     "RB": 35.1,
     "TE": 12.5,
-    "QB": 16.9,
+    "QB": 16.8,
     "D/ST": 13.0,
     "K": 4.0,
     "FLEX": 10.1
@@ -12484,7 +12484,7 @@
     "TE": 12.4,
     "K": 12.0,
     "QB": 0.0,
-    "D/ST": 13.0
+    "D/ST": 15.0
    },
    "BW": {
     "WR": 41.4,
@@ -12535,7 +12535,7 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-11-30T00:30:22+00:00",
+  "updated_at": "2026-11-30T00:40:20+00:00",
   "teams": {
    "SACK": {
     "score": 47.1,
@@ -12626,7 +12626,7 @@
       "opponent": "None",
       "points": 3.7,
       "projected": 13.02,
-      "status": "live",
+      "status": "final",
       "kickoff": 1795986300000
      },
      {
@@ -12643,8 +12643,8 @@
     ]
    },
    "GAY": {
-    "score": 109.7,
-    "projected": 118.73,
+    "score": 109.6,
+    "projected": 118.27,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -12685,7 +12685,7 @@
       "slot": "QB",
       "pro_team": "SF",
       "opponent": "None",
-      "points": 16.9,
+      "points": 16.8,
       "projected": 14.09,
       "status": "live",
       "kickoff": 1795987500000
@@ -12959,7 +12959,7 @@
    },
    "BEND": {
     "score": 58.8,
-    "projected": 102.68,
+    "projected": 102.43,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13118,7 +13118,7 @@
       "opponent": "LAC",
       "points": 40.0,
       "projected": 11.62,
-      "status": "live",
+      "status": "final",
       "kickoff": 1795986300000
      },
      {
@@ -13168,8 +13168,8 @@
     ]
    },
    "CJ": {
-    "score": 97.8,
-    "projected": 136.28,
+    "score": 99.8,
+    "projected": 138.35,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13254,7 +13254,7 @@
       "slot": "D/ST",
       "pro_team": "SF",
       "opponent": "SEA",
-      "points": 13.0,
+      "points": 15.0,
       "projected": 8.23,
       "status": "live",
       "kickoff": 1795987500000
@@ -13274,7 +13274,7 @@
    },
    "BW": {
     "score": 126.44,
-    "projected": 126.7,
+    "projected": 126.44,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -13444,7 +13444,7 @@
       "opponent": "NE",
       "points": 4.8,
       "projected": 9.65,
-      "status": "live",
+      "status": "final",
       "kickoff": 1795986300000
      },
      {
@@ -13589,7 +13589,7 @@
    },
    "MBJG": {
     "score": 113.82,
-    "projected": 121.44,
+    "projected": 121.28,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -13694,7 +13694,7 @@
    },
    "BING": {
     "score": 78.3,
-    "projected": 94.47,
+    "projected": 94.3,
     "starters": [
      {
       "name": "Chase Brown",
@@ -13715,7 +13715,7 @@
       "opponent": "NE",
       "points": 18.9,
       "projected": 12.98,
-      "status": "live",
+      "status": "final",
       "kickoff": 1795986300000
      },
      {
@@ -13792,7 +13792,7 @@
       "opponent": "NE",
       "points": 1.0,
       "projected": 7.96,
-      "status": "live",
+      "status": "final",
       "kickoff": 1795986300000
      }
     ]
@@ -14846,6 +14846,23 @@
      "BEND": 58.8,
      "SW": 162.94,
      "CJ": 97.8,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 68.42,
+     "MBJG": 113.82,
+     "BING": 78.3
+    }
+   },
+   {
+    "t": "2026-11-30T00:40:20+00:00",
+    "scores": {
+     "SACK": 47.1,
+     "GAY": 109.6,
+     "SWSH": 106.94,
+     "TMOG": 69.4,
+     "BEND": 58.8,
+     "SW": 162.94,
+     "CJ": 99.8,
      "BW": 126.44,
      "Naug": 88.64,
      "WALT": 68.42,
