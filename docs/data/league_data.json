@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-11-30 04:00:23 UTC",
-  "last_updated": "2026-11-30T04:00:23.792482+00:00"
+  "updated_at": "2026-11-30 04:10:23 UTC",
+  "last_updated": "2026-11-30T04:10:23.309983+00:00"
  },
  "teams": [
   {
@@ -95,7 +95,7 @@
     122.8,
     131.86,
     118.68,
-    114.12
+    115.04
    ],
    "ranking_points_by_week": [
     8.0,
@@ -485,7 +485,7 @@
     106.08,
     99.28,
     83.74,
-    88.62
+    88.32
    ],
    "ranking_points_by_week": [
     12.0,
@@ -550,7 +550,7 @@
     123.54,
     125.52,
     92.68,
-    75.66
+    76.06
    ],
    "ranking_points_by_week": [
     7.0,
@@ -10585,6 +10585,14 @@
      "score": 15.7
     },
     {
+     "name": "Browns TQB",
+     "pro_team": "CLE",
+     "fantasy_team": "Keyser Soze",
+     "position": "QB",
+     "slot": "QB",
+     "score": 15.24
+    },
+    {
      "name": "49ers D/ST",
      "pro_team": "SF",
      "fantasy_team": "Keyser Soze",
@@ -10607,14 +10615,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 14.8
-    },
-    {
-     "name": "Browns TQB",
-     "pro_team": "CLE",
-     "fantasy_team": "Keyser Soze",
-     "position": "QB",
-     "slot": "QB",
-     "score": 14.32
     },
     {
      "name": "Spencer Shrader",
@@ -10657,14 +10657,6 @@
      "score": 13.0
     },
     {
-     "name": "Ashton Jeanty",
-     "pro_team": "LV",
-     "fantasy_team": "Walt's Warriors",
-     "position": "RB",
-     "slot": "RB",
-     "score": 12.6
-    },
-    {
      "name": "George Kittle",
      "pro_team": "SF",
      "fantasy_team": "I am gay ",
@@ -10681,20 +10673,28 @@
      "score": 12.4
     },
     {
+     "name": "Raiders TQB",
+     "pro_team": "LV",
+     "fantasy_team": "Remeber Bendel",
+     "position": "QB",
+     "slot": "QB",
+     "score": 12.36
+    },
+    {
+     "name": "Ashton Jeanty",
+     "pro_team": "LV",
+     "fantasy_team": "Walt's Warriors",
+     "position": "RB",
+     "slot": "RB",
+     "score": 12.3
+    },
+    {
      "name": "Jason Sanders",
      "pro_team": "NYJ",
      "fantasy_team": "Keyser Soze",
      "position": "K",
      "slot": "K",
      "score": 12.0
-    },
-    {
-     "name": "Raiders TQB",
-     "pro_team": "LV",
-     "fantasy_team": "Remeber Bendel",
-     "position": "QB",
-     "slot": "QB",
-     "score": 11.96
     },
     {
      "name": "Tony Pollard",
@@ -12466,7 +12466,7 @@
     "FLEX": 9.0,
     "D/ST": 2.0,
     "K": 18.0,
-    "QB": 11.96
+    "QB": 12.36
    },
    "SW": {
     "WR": 54.4,
@@ -12483,7 +12483,7 @@
     "RB": 17.6,
     "TE": 12.4,
     "K": 12.0,
-    "QB": 14.32,
+    "QB": 15.24,
     "D/ST": 15.0
    },
    "BW": {
@@ -12505,7 +12505,7 @@
     "D/ST": 8.0
    },
    "WALT": {
-    "RB": 14.9,
+    "RB": 14.6,
     "FLEX": 7.6,
     "WR": 11.2,
     "QB": 16.42,
@@ -12535,11 +12535,11 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-11-30T04:00:23+00:00",
+  "updated_at": "2026-11-30T04:10:23+00:00",
   "teams": {
    "SACK": {
     "score": 49.0,
-    "projected": 49.8,
+    "projected": 49.39,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -12749,7 +12749,7 @@
    },
    "SWSH": {
     "score": 122.74,
-    "projected": 123.38,
+    "projected": 123.06,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -12958,8 +12958,8 @@
     ]
    },
    "BEND": {
-    "score": 75.66,
-    "projected": 97.47,
+    "score": 76.06,
+    "projected": 96.5,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13044,7 +13044,7 @@
       "slot": "QB",
       "pro_team": "LV",
       "opponent": "None",
-      "points": 11.96,
+      "points": 12.36,
       "projected": 15.13,
       "status": "live",
       "kickoff": 1796001600000
@@ -13168,8 +13168,8 @@
     ]
    },
    "CJ": {
-    "score": 114.12,
-    "projected": 135.74,
+    "score": 115.04,
+    "projected": 135.59,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13243,7 +13243,7 @@
       "slot": "QB",
       "pro_team": "CLE",
       "opponent": "None",
-      "points": 14.32,
+      "points": 15.24,
       "projected": 19.04,
       "status": "live",
       "kickoff": 1796001600000
@@ -13483,8 +13483,8 @@
     ]
    },
    "WALT": {
-    "score": 88.62,
-    "projected": 91.79,
+    "score": 88.32,
+    "projected": 89.89,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -13492,7 +13492,7 @@
       "slot": "RB",
       "pro_team": "LV",
       "opponent": "CLE",
-      "points": 12.6,
+      "points": 12.3,
       "projected": 13.68,
       "status": "live",
       "kickoff": 1796001600000
@@ -15121,6 +15121,23 @@
      "BW": 126.44,
      "Naug": 88.64,
      "WALT": 88.62,
+     "MBJG": 113.82,
+     "BING": 78.3
+    }
+   },
+   {
+    "t": "2026-11-30T04:10:23+00:00",
+    "scores": {
+     "SACK": 49.0,
+     "GAY": 109.6,
+     "SWSH": 122.74,
+     "TMOG": 69.4,
+     "BEND": 76.06,
+     "SW": 162.94,
+     "CJ": 115.04,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 88.32,
      "MBJG": 113.82,
      "BING": 78.3
     }
