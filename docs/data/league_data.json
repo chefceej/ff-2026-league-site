@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-01 03:00:25 UTC",
-  "last_updated": "2026-12-01T03:00:25.072873+00:00"
+  "updated_at": "2026-12-01 03:10:17 UTC",
+  "last_updated": "2026-12-01T03:10:17.499516+00:00"
  },
  "teams": [
   {
@@ -30,7 +30,7 @@
     123.98,
     138.72,
     110.26,
-    126.02
+    131.02
    ],
    "ranking_points_by_week": [
     5.0,
@@ -44,7 +44,7 @@
     11.0,
     12.0,
     9.0,
-    9.0
+    10.0
    ],
    "cumulative_points_by_week": [
     5.0,
@@ -58,7 +58,7 @@
     71.0,
     83.0,
     92.0,
-    101.0
+    102.0
    ],
    "normalized_by_week": [
     -2.0,
@@ -72,10 +72,10 @@
     12.0,
     17.0,
     19.0,
-    21.0
+    22.0
    ],
    "rank": 1,
-   "total_ranking_points": 101.0
+   "total_ranking_points": 102.0
   },
   {
    "team_id": 2,
@@ -304,7 +304,7 @@
     2.0,
     6.0,
     7.0,
-    10.0
+    9.0
    ],
    "cumulative_points_by_week": [
     4.0,
@@ -318,7 +318,7 @@
     60.0,
     66.0,
     73.0,
-    83.0
+    82.0
    ],
    "normalized_by_week": [
     -3.0,
@@ -332,10 +332,10 @@
     1.0,
     0.0,
     0.0,
-    3.0
+    2.0
    ],
    "rank": 5,
-   "total_ranking_points": 83.0
+   "total_ranking_points": 82.0
   },
   {
    "team_id": 8,
@@ -355,7 +355,7 @@
     91.86,
     131.76,
     106.56,
-    96.5
+    98.2
    ],
    "ranking_points_by_week": [
     10.0,
@@ -499,7 +499,7 @@
     8.0,
     3.0,
     1.0,
-    4.0
+    3.0
    ],
    "cumulative_points_by_week": [
     12.0,
@@ -513,7 +513,7 @@
     69.0,
     72.0,
     73.0,
-    77.0
+    76.0
    ],
    "normalized_by_week": [
     5.0,
@@ -527,10 +527,10 @@
     10.0,
     6.0,
     0.0,
-    -3.0
+    -4.0
    ],
    "rank": 8,
-   "total_ranking_points": 77.0
+   "total_ranking_points": 76.0
   },
   {
    "team_id": 12,
@@ -550,7 +550,7 @@
     123.54,
     125.52,
     92.68,
-    87.16
+    89.16
    ],
    "ranking_points_by_week": [
     7.0,
@@ -564,7 +564,7 @@
     10.0,
     9.0,
     5.0,
-    3.0
+    5.0
    ],
    "cumulative_points_by_week": [
     7.0,
@@ -578,7 +578,7 @@
     51.0,
     60.0,
     65.0,
-    68.0
+    70.0
    ],
    "normalized_by_week": [
     0.0,
@@ -592,10 +592,10 @@
     -8.0,
     -6.0,
     -8.0,
-    -12.0
+    -10.0
    ],
    "rank": 9,
-   "total_ranking_points": 68.0
+   "total_ranking_points": 70.0
   },
   {
    "team_id": 6,
@@ -629,7 +629,7 @@
     6.0,
     8.0,
     11.0,
-    5.0
+    4.0
    ],
    "cumulative_points_by_week": [
     6.0,
@@ -643,7 +643,7 @@
     42.0,
     50.0,
     61.0,
-    66.0
+    65.0
    ],
    "normalized_by_week": [
     -1.0,
@@ -657,10 +657,10 @@
     -17.0,
     -16.0,
     -12.0,
-    -14.0
+    -15.0
    ],
    "rank": 10,
-   "total_ranking_points": 66.0
+   "total_ranking_points": 65.0
   },
   {
    "team_id": 11,
@@ -10449,6 +10449,14 @@
      "score": 21.0
     },
     {
+     "name": "Chuba Hubbard",
+     "pro_team": "CAR",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "slot": "RB",
+     "score": 19.9
+    },
+    {
      "name": "Zay Flowers",
      "pro_team": "BAL",
      "fantasy_team": "Rock Hard Rhinos ",
@@ -10487,14 +10495,6 @@
      "position": "RB",
      "slot": "FLEX",
      "score": 18.9
-    },
-    {
-     "name": "Chuba Hubbard",
-     "pro_team": "CAR",
-     "fantasy_team": "Bada Bing",
-     "position": "RB",
-     "slot": "RB",
-     "score": 18.2
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -10543,6 +10543,14 @@
      "position": "RB",
      "slot": "RB",
      "score": 17.3
+    },
+    {
+     "name": "Jalen Coker",
+     "pro_team": "CAR",
+     "fantasy_team": "The Lizard Kings",
+     "position": "WR",
+     "slot": "WR",
+     "score": 17.2
     },
     {
      "name": "CeeDee Lamb",
@@ -10703,14 +10711,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 12.3
-    },
-    {
-     "name": "Jalen Coker",
-     "pro_team": "CAR",
-     "fantasy_team": "The Lizard Kings",
-     "position": "WR",
-     "slot": "WR",
-     "score": 12.2
     },
     {
      "name": "Jason Sanders",
@@ -10881,6 +10881,14 @@
      "score": 8.3
     },
     {
+     "name": "Tetairoa McMillan",
+     "pro_team": "CAR",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "slot": "WR",
+     "score": 8.2
+    },
+    {
      "name": "Bengals D/ST",
      "pro_team": "CIN",
      "fantasy_team": "The Garbage Dump",
@@ -10943,14 +10951,6 @@
      "position": "QB",
      "slot": "QB",
      "score": 6.8
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pro_team": "CAR",
-     "fantasy_team": "Remeber Bendel",
-     "position": "WR",
-     "slot": "WR",
-     "score": 6.2
     },
     {
      "name": "Luther Burden III",
@@ -12461,7 +12461,7 @@
    },
    "BEND": {
     "RB": 18.9,
-    "WR": 19.4,
+    "WR": 21.4,
     "TE": 7.9,
     "FLEX": 9.0,
     "D/ST": 2.0,
@@ -12516,14 +12516,14 @@
    "MBJG": {
     "RB": 42.6,
     "TE": 15.7,
-    "WR": 16.6,
+    "WR": 21.6,
     "K": 15.0,
     "D/ST": 19.0,
     "FLEX": 8.5,
     "QB": 8.62
    },
    "BING": {
-    "RB": 21.7,
+    "RB": 23.4,
     "FLEX": 18.9,
     "WR": 21.3,
     "QB": 6.8,
@@ -12535,7 +12535,7 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-12-01T03:00:25+00:00",
+  "updated_at": "2026-12-01T03:10:17+00:00",
   "teams": {
    "SACK": {
     "score": 49.0,
@@ -12644,7 +12644,7 @@
    },
    "GAY": {
     "score": 124.0,
-    "projected": 128.3,
+    "projected": 127.7,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -12854,7 +12854,7 @@
    },
    "TMOG": {
     "score": 75.4,
-    "projected": 81.77,
+    "projected": 80.88,
     "starters": [
      {
       "name": "James Cook III",
@@ -12958,8 +12958,8 @@
     ]
    },
    "BEND": {
-    "score": 87.16,
-    "projected": 96.63,
+    "score": 89.16,
+    "projected": 97.3,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -12989,7 +12989,7 @@
       "slot": "WR",
       "pro_team": "CAR",
       "opponent": "TB",
-      "points": 6.2,
+      "points": 8.2,
       "projected": 11.06,
       "status": "live",
       "kickoff": 1796087700000
@@ -13169,7 +13169,7 @@
    },
    "CJ": {
     "score": 134.5,
-    "projected": 144.18,
+    "projected": 142.82,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13588,8 +13588,8 @@
     ]
    },
    "MBJG": {
-    "score": 126.02,
-    "projected": 129.72,
+    "score": 131.02,
+    "projected": 134.2,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -13619,7 +13619,7 @@
       "slot": "WR",
       "pro_team": "CAR",
       "opponent": "TB",
-      "points": 12.2,
+      "points": 17.2,
       "projected": 7.46,
       "status": "live",
       "kickoff": 1796087700000
@@ -13693,8 +13693,8 @@
     ]
    },
    "BING": {
-    "score": 96.5,
-    "projected": 104.44,
+    "score": 98.2,
+    "projected": 105.02,
     "starters": [
      {
       "name": "Chase Brown",
@@ -13757,7 +13757,7 @@
       "slot": "RB",
       "pro_team": "CAR",
       "opponent": "TB",
-      "points": 18.2,
+      "points": 19.9,
       "projected": 16.0,
       "status": "live",
       "kickoff": 1796087700000
@@ -15361,6 +15361,23 @@
      "WALT": 88.32,
      "MBJG": 126.02,
      "BING": 96.5
+    }
+   },
+   {
+    "t": "2026-12-01T03:10:17+00:00",
+    "scores": {
+     "SACK": 49.0,
+     "GAY": 124.0,
+     "SWSH": 122.74,
+     "TMOG": 75.4,
+     "BEND": 89.16,
+     "SW": 162.94,
+     "CJ": 134.5,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 88.32,
+     "MBJG": 131.02,
+     "BING": 98.2
     }
    }
   ]
