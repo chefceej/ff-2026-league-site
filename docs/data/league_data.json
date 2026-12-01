@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-01 01:30:20 UTC",
-  "last_updated": "2026-12-01T01:30:20.976464+00:00"
+  "updated_at": "2026-12-01 01:40:19 UTC",
+  "last_updated": "2026-12-01T01:40:19.225549+00:00"
  },
  "teams": [
   {
@@ -485,7 +485,7 @@
     91.86,
     131.76,
     106.56,
-    81.5
+    81.2
    ],
    "ranking_points_by_week": [
     10.0,
@@ -550,7 +550,7 @@
     123.54,
     125.52,
     92.68,
-    81.76
+    83.86
    ],
    "ranking_points_by_week": [
     7.0,
@@ -745,7 +745,7 @@
     84.76,
     94.1,
     86.24,
-    79.4
+    77.4
    ],
    "ranking_points_by_week": [
     11.0,
@@ -10753,14 +10753,6 @@
      "score": 10.0
     },
     {
-     "name": "Buccaneers D/ST",
-     "pro_team": "TB",
-     "fantasy_team": "Team Made of Glass",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 10.0
-    },
-    {
      "name": "Jake Bates",
      "pro_team": "DET",
      "fantasy_team": "JSN Derulo ",
@@ -10855,6 +10847,14 @@
      "position": "WR",
      "slot": "WR",
      "score": 8.3
+    },
+    {
+     "name": "Buccaneers D/ST",
+     "pro_team": "TB",
+     "fantasy_team": "Team Made of Glass",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 8.0
     },
     {
      "name": "Bengals D/ST",
@@ -11017,6 +11017,14 @@
      "score": 4.0
     },
     {
+     "name": "Tetairoa McMillan",
+     "pro_team": "CAR",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "slot": "WR",
+     "score": 3.9
+    },
+    {
      "name": "Chargers TQB",
      "pro_team": "LAC",
      "fantasy_team": "R-R-Radio",
@@ -11062,7 +11070,7 @@
      "fantasy_team": "Bada Bing",
      "position": "RB",
      "slot": "RB",
-     "score": 3.2
+     "score": 2.9
     },
     {
      "name": "DJ Moore",
@@ -11119,14 +11127,6 @@
      "position": "TE",
      "slot": "TE",
      "score": 1.9
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pro_team": "CAR",
-     "fantasy_team": "Remeber Bendel",
-     "position": "WR",
-     "slot": "WR",
-     "score": 1.8
     },
     {
      "name": "Mike Gesicki",
@@ -12456,12 +12456,12 @@
     "FLEX": 5.9,
     "QB": 25.3,
     "K": 0.0,
-    "D/ST": 10.0,
+    "D/ST": 8.0,
     "TE": 1.9
    },
    "BEND": {
     "RB": 17.9,
-    "WR": 15.0,
+    "WR": 17.1,
     "TE": 7.9,
     "FLEX": 9.0,
     "D/ST": 2.0,
@@ -12523,7 +12523,7 @@
     "QB": 8.62
    },
    "BING": {
-    "RB": 6.7,
+    "RB": 6.4,
     "FLEX": 18.9,
     "WR": 21.3,
     "QB": 6.8,
@@ -12535,7 +12535,7 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-12-01T01:30:20+00:00",
+  "updated_at": "2026-12-01T01:40:19+00:00",
   "teams": {
    "SACK": {
     "score": 49.0,
@@ -12644,7 +12644,7 @@
    },
    "GAY": {
     "score": 112.0,
-    "projected": 119.57,
+    "projected": 118.83,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -12853,8 +12853,8 @@
     ]
    },
    "TMOG": {
-    "score": 79.4,
-    "projected": 85.39,
+    "score": 77.4,
+    "projected": 84.38,
     "starters": [
      {
       "name": "James Cook III",
@@ -12939,7 +12939,7 @@
       "slot": "D/ST",
       "pro_team": "TB",
       "opponent": "CAR",
-      "points": 10.0,
+      "points": 8.0,
       "projected": 7.31,
       "status": "live",
       "kickoff": 1796087700000
@@ -12958,8 +12958,8 @@
     ]
    },
    "BEND": {
-    "score": 81.76,
-    "projected": 98.44,
+    "score": 83.86,
+    "projected": 98.91,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -12989,7 +12989,7 @@
       "slot": "WR",
       "pro_team": "CAR",
       "opponent": "TB",
-      "points": 1.8,
+      "points": 3.9,
       "projected": 11.06,
       "status": "live",
       "kickoff": 1796087700000
@@ -13169,7 +13169,7 @@
    },
    "CJ": {
     "score": 117.5,
-    "projected": 134.55,
+    "projected": 132.88,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13589,7 +13589,7 @@
    },
    "MBJG": {
     "score": 113.82,
-    "projected": 120.34,
+    "projected": 119.7,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -13693,8 +13693,8 @@
     ]
    },
    "BING": {
-    "score": 81.5,
-    "projected": 95.48,
+    "score": 81.2,
+    "projected": 93.81,
     "starters": [
      {
       "name": "Chase Brown",
@@ -13757,7 +13757,7 @@
       "slot": "RB",
       "pro_team": "CAR",
       "opponent": "TB",
-      "points": 3.2,
+      "points": 2.9,
       "projected": 16.0,
       "status": "live",
       "kickoff": 1796087700000
@@ -15208,6 +15208,23 @@
      "WALT": 88.32,
      "MBJG": 113.82,
      "BING": 81.5
+    }
+   },
+   {
+    "t": "2026-12-01T01:40:19+00:00",
+    "scores": {
+     "SACK": 49.0,
+     "GAY": 112.0,
+     "SWSH": 122.74,
+     "TMOG": 77.4,
+     "BEND": 83.86,
+     "SW": 162.94,
+     "CJ": 117.5,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 88.32,
+     "MBJG": 113.82,
+     "BING": 81.2
     }
    }
   ]
