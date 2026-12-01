@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-01 04:10:19 UTC",
-  "last_updated": "2026-12-01T04:10:19.163307+00:00"
+  "updated_at": "2026-12-01 04:20:19 UTC",
+  "last_updated": "2026-12-01T04:20:19.548217+00:00"
  },
  "teams": [
   {
@@ -304,7 +304,7 @@
     2.0,
     6.0,
     7.0,
-    9.0
+    8.0
    ],
    "cumulative_points_by_week": [
     4.0,
@@ -318,7 +318,7 @@
     60.0,
     66.0,
     73.0,
-    82.0
+    81.0
    ],
    "normalized_by_week": [
     -3.0,
@@ -332,10 +332,10 @@
     1.0,
     0.0,
     0.0,
-    2.0
+    1.0
    ],
    "rank": 5,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 81.0
   },
   {
    "team_id": 8,
@@ -680,7 +680,7 @@
     77.98,
     105.86,
     88.5,
-    124.0
+    126.5
    ],
    "ranking_points_by_week": [
     3.0,
@@ -694,7 +694,7 @@
     1.0,
     5.0,
     3.0,
-    8.0
+    9.0
    ],
    "cumulative_points_by_week": [
     3.0,
@@ -708,7 +708,7 @@
     47.0,
     52.0,
     55.0,
-    63.0
+    64.0
    ],
    "normalized_by_week": [
     -4.0,
@@ -722,10 +722,10 @@
     -12.0,
     -14.0,
     -18.0,
-    -17.0
+    -16.0
    ],
    "rank": 11,
-   "total_ranking_points": 63.0
+   "total_ranking_points": 64.0
   },
   {
    "team_id": 7,
@@ -10553,6 +10553,14 @@
      "score": 17.4
     },
     {
+     "name": "Emeka Egbuka",
+     "pro_team": "TB",
+     "fantasy_team": "I am gay ",
+     "position": "WR",
+     "slot": "WR",
+     "score": 16.9
+    },
+    {
      "name": "CeeDee Lamb",
      "pro_team": "DAL",
      "fantasy_team": "Rock Hard Rhinos ",
@@ -10639,14 +10647,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 14.8
-    },
-    {
-     "name": "Emeka Egbuka",
-     "pro_team": "TB",
-     "fantasy_team": "I am gay ",
-     "position": "WR",
-     "slot": "WR",
-     "score": 14.4
     },
     {
      "name": "Spencer Shrader",
@@ -12433,7 +12433,7 @@
     "QB": 3.7
    },
    "GAY": {
-    "WR": 32.5,
+    "WR": 35.0,
     "RB": 35.1,
     "TE": 12.5,
     "QB": 16.8,
@@ -12535,7 +12535,7 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-12-01T04:10:19+00:00",
+  "updated_at": "2026-12-01T04:20:19+00:00",
   "teams": {
    "SACK": {
     "score": 49.0,
@@ -12643,8 +12643,8 @@
     ]
    },
    "GAY": {
-    "score": 124.0,
-    "projected": 124.29,
+    "score": 126.5,
+    "projected": 126.5,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -12696,7 +12696,7 @@
       "slot": "WR",
       "pro_team": "TB",
       "opponent": "CAR",
-      "points": 14.4,
+      "points": 16.9,
       "projected": 8.67,
       "status": "live",
       "kickoff": 1796087700000
@@ -12854,7 +12854,7 @@
    },
    "TMOG": {
     "score": 72.4,
-    "projected": 72.93,
+    "projected": 72.4,
     "starters": [
      {
       "name": "James Cook III",
@@ -12959,7 +12959,7 @@
    },
    "BEND": {
     "score": 93.66,
-    "projected": 94.3,
+    "projected": 93.66,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13169,7 +13169,7 @@
    },
    "CJ": {
     "score": 145.9,
-    "projected": 146.55,
+    "projected": 145.9,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13589,7 +13589,7 @@
    },
    "MBJG": {
     "score": 139.02,
-    "projected": 139.27,
+    "projected": 139.02,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -13694,7 +13694,7 @@
    },
    "BING": {
     "score": 120.3,
-    "projected": 120.83,
+    "projected": 120.3,
     "starters": [
      {
       "name": "Chase Brown",
@@ -15470,6 +15470,23 @@
     "scores": {
      "SACK": 49.0,
      "GAY": 124.0,
+     "SWSH": 122.74,
+     "TMOG": 72.4,
+     "BEND": 93.66,
+     "SW": 162.94,
+     "CJ": 145.9,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 88.32,
+     "MBJG": 139.02,
+     "BING": 120.3
+    }
+   },
+   {
+    "t": "2026-12-01T04:20:19+00:00",
+    "scores": {
+     "SACK": 49.0,
+     "GAY": 126.5,
      "SWSH": 122.74,
      "TMOG": 72.4,
      "BEND": 93.66,
