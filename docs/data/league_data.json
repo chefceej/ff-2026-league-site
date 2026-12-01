@@ -8,8 +8,8 @@
   "current_matchup_week": 12,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-01 03:30:23 UTC",
-  "last_updated": "2026-12-01T03:30:23.716009+00:00"
+  "updated_at": "2026-12-01 03:40:18 UTC",
+  "last_updated": "2026-12-01T03:40:18.335695+00:00"
  },
  "teams": [
   {
@@ -44,7 +44,7 @@
     11.0,
     12.0,
     9.0,
-    11.0
+    10.0
    ],
    "cumulative_points_by_week": [
     5.0,
@@ -58,7 +58,7 @@
     71.0,
     83.0,
     92.0,
-    103.0
+    102.0
    ],
    "normalized_by_week": [
     -2.0,
@@ -72,10 +72,10 @@
     12.0,
     17.0,
     19.0,
-    23.0
+    22.0
    ],
    "rank": 1,
-   "total_ranking_points": 103.0
+   "total_ranking_points": 102.0
   },
   {
    "team_id": 2,
@@ -95,7 +95,7 @@
     122.8,
     131.86,
     118.68,
-    135.6
+    144.3
    ],
    "ranking_points_by_week": [
     8.0,
@@ -109,7 +109,7 @@
     9.0,
     11.0,
     12.0,
-    10.0
+    11.0
    ],
    "cumulative_points_by_week": [
     8.0,
@@ -123,7 +123,7 @@
     59.0,
     70.0,
     82.0,
-    92.0
+    93.0
    ],
    "normalized_by_week": [
     1.0,
@@ -137,10 +137,10 @@
     0.0,
     4.0,
     9.0,
-    12.0
+    13.0
    ],
    "rank": 2,
-   "total_ranking_points": 92.0
+   "total_ranking_points": 93.0
   },
   {
    "team_id": 10,
@@ -550,7 +550,7 @@
     123.54,
     125.52,
     92.68,
-    90.46
+    91.76
    ],
    "ranking_points_by_week": [
     7.0,
@@ -10393,6 +10393,14 @@
      "score": 28.3
     },
     {
+     "name": "Bucky Irving",
+     "pro_team": "TB",
+     "fantasy_team": "Keyser Soze",
+     "position": "RB",
+     "slot": "RB",
+     "score": 27.1
+    },
+    {
      "name": "D'Andre Swift",
      "pro_team": "CHI",
      "fantasy_team": "I am gay ",
@@ -10503,14 +10511,6 @@
      "position": "RB",
      "slot": "FLEX",
      "score": 18.9
-    },
-    {
-     "name": "Bucky Irving",
-     "pro_team": "TB",
-     "fantasy_team": "Keyser Soze",
-     "position": "RB",
-     "slot": "RB",
-     "score": 18.4
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -11057,6 +11057,14 @@
      "score": 3.7
     },
     {
+     "name": "Kenny Gainwell",
+     "pro_team": "TB",
+     "fantasy_team": "Remeber Bendel",
+     "position": "RB",
+     "slot": "RB",
+     "score": 3.6
+    },
+    {
      "name": "Bills TQB",
      "pro_team": "BUF",
      "fantasy_team": "Swishington Football Team",
@@ -11103,14 +11111,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 2.5
-    },
-    {
-     "name": "Kenny Gainwell",
-     "pro_team": "TB",
-     "fantasy_team": "Remeber Bendel",
-     "position": "RB",
-     "slot": "RB",
-     "score": 2.3
     },
     {
      "name": "Breece Hall",
@@ -12460,7 +12460,7 @@
     "TE": 1.9
    },
    "BEND": {
-    "RB": 18.9,
+    "RB": 20.2,
     "WR": 22.7,
     "TE": 7.9,
     "FLEX": 9.0,
@@ -12480,7 +12480,7 @@
    "CJ": {
     "FLEX": 25.3,
     "WR": 17.5,
-    "RB": 36.0,
+    "RB": 44.7,
     "TE": 12.4,
     "K": 12.0,
     "QB": 17.4,
@@ -12535,7 +12535,7 @@
  ],
  "live": {
   "week": 12,
-  "updated_at": "2026-12-01T03:30:23+00:00",
+  "updated_at": "2026-12-01T03:40:18+00:00",
   "teams": {
    "SACK": {
     "score": 49.0,
@@ -12644,7 +12644,7 @@
    },
    "GAY": {
     "score": 124.0,
-    "projected": 126.58,
+    "projected": 126.17,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -12854,7 +12854,7 @@
    },
    "TMOG": {
     "score": 74.4,
-    "projected": 78.52,
+    "projected": 77.86,
     "starters": [
      {
       "name": "James Cook III",
@@ -12958,8 +12958,8 @@
     ]
    },
    "BEND": {
-    "score": 90.46,
-    "projected": 96.15,
+    "score": 91.76,
+    "projected": 96.53,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13055,7 +13055,7 @@
       "slot": "RB",
       "pro_team": "TB",
       "opponent": "CAR",
-      "points": 2.3,
+      "points": 3.6,
       "projected": 8.03,
       "status": "live",
       "kickoff": 1796087700000
@@ -13168,8 +13168,8 @@
     ]
    },
    "CJ": {
-    "score": 135.6,
-    "projected": 141.41,
+    "score": 144.3,
+    "projected": 149.18,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -13199,7 +13199,7 @@
       "slot": "RB",
       "pro_team": "TB",
       "opponent": "CAR",
-      "points": 18.4,
+      "points": 27.1,
       "projected": 19.51,
       "status": "live",
       "kickoff": 1796087700000
@@ -13589,7 +13589,7 @@
    },
    "MBJG": {
     "score": 139.02,
-    "projected": 141.24,
+    "projected": 140.89,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -13694,7 +13694,7 @@
    },
    "BING": {
     "score": 106.6,
-    "projected": 111.37,
+    "projected": 110.6,
     "starters": [
      {
       "name": "Chase Brown",
@@ -15407,6 +15407,23 @@
      "BEND": 90.46,
      "SW": 162.94,
      "CJ": 135.6,
+     "BW": 126.44,
+     "Naug": 88.64,
+     "WALT": 88.32,
+     "MBJG": 139.02,
+     "BING": 106.6
+    }
+   },
+   {
+    "t": "2026-12-01T03:40:18+00:00",
+    "scores": {
+     "SACK": 49.0,
+     "GAY": 124.0,
+     "SWSH": 122.74,
+     "TMOG": 74.4,
+     "BEND": 91.76,
+     "SW": 162.94,
+     "CJ": 144.3,
      "BW": 126.44,
      "Naug": 88.64,
      "WALT": 88.32,
