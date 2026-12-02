@@ -2,8 +2,8 @@
  "week": 12,
  "season": 2026,
  "is_playoff": false,
- "status": "in-progress",
- "fetched_at": "2026-11-30T20:00:03.329377Z",
+ "status": "final",
+ "fetched_at": "2026-12-02T04:05:23.214661Z",
  "matchups": [
   {
    "home": {
@@ -200,7 +200,7 @@
       "pro_team": "KC",
       "position": "RB",
       "slot": "BE",
-      "injury": "O",
+      "injury": "",
       "opponent": "BUF",
       "kickoff": "2026-11-27T01:20:00Z",
       "on_bye": false,
@@ -214,7 +214,7 @@
       "pro_team": "LAR",
       "position": "RB",
       "slot": "BE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "GB",
       "kickoff": "2026-11-26T01:00:00Z",
       "on_bye": false,
@@ -288,7 +288,7 @@
       "opponent": "TB",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 0.0,
       "actual": 0.0
      }
@@ -305,10 +305,10 @@
      "losses": 6,
      "ties": 0
     },
-    "score": 109.6,
-    "projected_total": 118.27,
-    "played": 8,
-    "to_play": 1,
+    "score": 126.5,
+    "projected_total": 126.5,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
      {
       "player_id": 4259545,
@@ -339,18 +339,18 @@
       "actual": 18.1
      },
      {
-      "player_id": -15025,
-      "name": "49ers TQB",
-      "pro_team": "SF",
-      "position": "QB",
-      "slot": "TQB",
+      "player_id": 4567750,
+      "name": "Emeka Egbuka",
+      "pro_team": "TB",
+      "position": "WR",
+      "slot": "WR",
       "injury": "",
-      "opponent": "",
-      "kickoff": "2026-11-29T21:25:00Z",
+      "opponent": "CAR",
+      "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
       "played": true,
-      "projected": 14.09,
-      "actual": 16.8
+      "projected": 8.67,
+      "actual": 16.9
      }
     ],
     "lineup": [
@@ -420,9 +420,9 @@
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 8.67,
-      "actual": 0.0
+      "actual": 16.9
      },
      {
       "player_id": 4259545,
@@ -520,9 +520,9 @@
       "opponent": "",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 14.17,
-      "actual": 0.0
+      "actual": 20.16
      },
      {
       "player_id": 3054850,
@@ -778,7 +778,7 @@
       "pro_team": "GB",
       "position": "RB",
       "slot": "IR",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "LAR",
       "kickoff": "2026-11-26T01:00:00Z",
       "on_bye": false,
@@ -869,10 +869,10 @@
      "losses": 7,
      "ties": 0
     },
-    "score": 69.4,
-    "projected_total": 86.25,
-    "played": 7,
-    "to_play": 2,
+    "score": 72.4,
+    "projected_total": 72.4,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
      {
       "player_id": -15003,
@@ -1012,9 +1012,9 @@
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 9.54,
-      "actual": 0.0
+      "actual": 2.0
      },
      {
       "player_id": -16027,
@@ -1026,9 +1026,9 @@
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 7.31,
-      "actual": 0.0
+      "actual": 1.0
      },
      {
       "player_id": 2573401,
@@ -1159,10 +1159,10 @@
      "losses": 7,
      "ties": 0
     },
-    "score": 78.66,
-    "projected_total": 97.75,
-    "played": 7,
-    "to_play": 2,
+    "score": 93.66,
+    "projected_total": 93.66,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
      {
       "player_id": 2971573,
@@ -1246,9 +1246,9 @@
       "opponent": "TB",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 11.06,
-      "actual": 0.0
+      "actual": 10.7
      },
      {
       "player_id": 5083076,
@@ -1326,13 +1326,13 @@
       "pro_team": "TB",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 8.03,
-      "actual": 0.0
+      "actual": 4.3
      }
     ],
     "bench": [
@@ -1384,7 +1384,7 @@
       "pro_team": "CLE",
       "position": "WR",
       "slot": "BE",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "LV",
       "kickoff": "2026-11-30T01:20:00Z",
       "on_bye": false,
@@ -1723,11 +1723,25 @@
      "losses": 5,
      "ties": 0
     },
-    "score": 117.2,
-    "projected_total": 136.71,
-    "played": 8,
-    "to_play": 1,
+    "score": 145.9,
+    "projected_total": 145.9,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
+     {
+      "player_id": 4596448,
+      "name": "Bucky Irving",
+      "pro_team": "TB",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "CAR",
+      "kickoff": "2026-12-01T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 19.51,
+      "actual": 28.7
+     },
      {
       "player_id": 4430807,
       "name": "Bijan Robinson",
@@ -1741,20 +1755,6 @@
       "played": true,
       "projected": 16.11,
       "actual": 25.3
-     },
-     {
-      "player_id": 4596448,
-      "name": "Bucky Irving",
-      "pro_team": "TB",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "CAR",
-      "kickoff": "2026-12-01T01:15:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 19.51,
-      "actual": 0.0
      },
      {
       "player_id": 4832955,
@@ -1810,9 +1810,9 @@
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 19.51,
-      "actual": 0.0
+      "actual": 28.7
      },
      {
       "player_id": 4430027,
@@ -1934,7 +1934,7 @@
       "pro_team": "JAX",
       "position": "WR",
       "slot": "BE",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "TEN",
       "kickoff": "2026-11-29T18:00:00Z",
       "on_bye": false,
@@ -2268,9 +2268,9 @@
       "opponent": "TB",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 5.86,
-      "actual": 0.0
+      "actual": 1.9
      },
      {
       "player_id": 3128429,
@@ -2498,7 +2498,7 @@
       "pro_team": "MIN",
       "position": "WR",
       "slot": "IR",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "ATL",
       "kickoff": "2026-11-29T18:00:00Z",
       "on_bye": false,
@@ -2860,9 +2860,9 @@
       "opponent": "CAR",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 4.91,
-      "actual": 0.0
+      "actual": 6.1
      }
     ]
    }
@@ -2879,10 +2879,10 @@
      "losses": 5,
      "ties": 0
     },
-    "score": 113.82,
-    "projected_total": 121.28,
-    "played": 8,
-    "to_play": 1,
+    "score": 139.02,
+    "projected_total": 139.02,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
      {
       "player_id": 4242335,
@@ -2899,6 +2899,20 @@
       "actual": 31.4
      },
      {
+      "player_id": 4695883,
+      "name": "Jalen Coker",
+      "pro_team": "CAR",
+      "position": "WR",
+      "slot": "WR",
+      "injury": "",
+      "opponent": "TB",
+      "kickoff": "2026-12-01T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 7.46,
+      "actual": 25.2
+     },
+     {
       "player_id": -16016,
       "name": "Vikings D/ST",
       "pro_team": "MIN",
@@ -2911,20 +2925,6 @@
       "played": true,
       "projected": 7.87,
       "actual": 19.0
-     },
-     {
-      "player_id": 4361307,
-      "name": "Trey McBride",
-      "pro_team": "ARI",
-      "position": "TE",
-      "slot": "TE",
-      "injury": "",
-      "opponent": "WSH",
-      "kickoff": "2026-11-29T21:25:00Z",
-      "on_bye": false,
-      "played": true,
-      "projected": 11.09,
-      "actual": 15.7
      }
     ],
     "lineup": [
@@ -2966,9 +2966,9 @@
       "opponent": "TB",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 7.46,
-      "actual": 0.0
+      "actual": 25.2
      },
      {
       "player_id": 4686361,
@@ -3062,7 +3062,7 @@
       "pro_team": "CIN",
       "position": "WR",
       "slot": "BE",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "NO",
       "kickoff": "2026-11-29T18:00:00Z",
       "on_bye": false,
@@ -3076,7 +3076,7 @@
       "pro_team": "JAX",
       "position": "RB",
       "slot": "BE",
-      "injury": "O",
+      "injury": "Q",
       "opponent": "TEN",
       "kickoff": "2026-11-29T18:00:00Z",
       "on_bye": false,
@@ -3167,11 +3167,25 @@
      "losses": 2,
      "ties": 0
     },
-    "score": 78.3,
-    "projected_total": 94.3,
-    "played": 8,
-    "to_play": 1,
+    "score": 120.3,
+    "projected_total": 120.3,
+    "played": 9,
+    "to_play": 0,
     "leaders": [
+     {
+      "player_id": 4241416,
+      "name": "Chuba Hubbard",
+      "pro_team": "CAR",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "TB",
+      "kickoff": "2026-12-01T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 16.0,
+      "actual": 42.0
+     },
      {
       "player_id": 4685382,
       "name": "Omarion Hampton",
@@ -3199,20 +3213,6 @@
       "played": true,
       "projected": 10.86,
       "actual": 16.4
-     },
-     {
-      "player_id": 4241416,
-      "name": "Chuba Hubbard",
-      "pro_team": "CAR",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "TB",
-      "kickoff": "2026-12-01T01:15:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 16.0,
-      "actual": 0.0
      }
     ],
     "lineup": [
@@ -3296,9 +3296,9 @@
       "opponent": "TB",
       "kickoff": "2026-12-01T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 16.0,
-      "actual": 0.0
+      "actual": 42.0
      },
      {
       "player_id": 4036133,
@@ -3454,7 +3454,7 @@
    "projected_total": 162.94,
    "projected_ranking_points": 12.0,
    "projected_cumulative": 83.0,
-   "projected_normalized": 2.0,
+   "projected_normalized": 3.0,
    "current_rank": 8,
    "projected_rank": 4
   },
@@ -3462,21 +3462,43 @@
    "team_id": 2,
    "team_name": "Keyser Soze",
    "abbrev": "CJ",
-   "projected_total": 136.71,
+   "projected_total": 145.9,
    "projected_ranking_points": 11.0,
    "projected_cumulative": 93.0,
-   "projected_normalized": 12.0,
+   "projected_normalized": 13.0,
    "current_rank": 3,
    "projected_rank": 2
+  },
+  {
+   "team_id": 5,
+   "team_name": "The Lizard Kings",
+   "abbrev": "MBJG",
+   "projected_total": 139.02,
+   "projected_ranking_points": 10.0,
+   "projected_cumulative": 102.0,
+   "projected_normalized": 22.0,
+   "current_rank": 1,
+   "projected_rank": 1
+  },
+  {
+   "team_id": 11,
+   "team_name": "I am gay ",
+   "abbrev": "GAY",
+   "projected_total": 126.5,
+   "projected_ranking_points": 9.0,
+   "projected_cumulative": 64.0,
+   "projected_normalized": -16.0,
+   "current_rank": 12,
+   "projected_rank": 11
   },
   {
    "team_id": 3,
    "team_name": "JSN Derulo ",
    "abbrev": "BW",
    "projected_total": 126.44,
-   "projected_ranking_points": 10.0,
-   "projected_cumulative": 83.0,
-   "projected_normalized": 2.0,
+   "projected_ranking_points": 8.0,
+   "projected_cumulative": 81.0,
+   "projected_normalized": 1.0,
    "current_rank": 5,
    "projected_rank": 5
   },
@@ -3485,55 +3507,33 @@
    "team_name": "Swishington Football Team",
    "abbrev": "SWSH",
    "projected_total": 122.74,
-   "projected_ranking_points": 9.0,
-   "projected_cumulative": 81.0,
-   "projected_normalized": 0.0,
-   "current_rank": 7,
-   "projected_rank": 6
-  },
-  {
-   "team_id": 5,
-   "team_name": "The Lizard Kings",
-   "abbrev": "MBJG",
-   "projected_total": 121.28,
-   "projected_ranking_points": 8.0,
-   "projected_cumulative": 100.0,
-   "projected_normalized": 19.0,
-   "current_rank": 1,
-   "projected_rank": 1
-  },
-  {
-   "team_id": 11,
-   "team_name": "I am gay ",
-   "abbrev": "GAY",
-   "projected_total": 118.27,
    "projected_ranking_points": 7.0,
-   "projected_cumulative": 62.0,
-   "projected_normalized": -19.0,
-   "current_rank": 12,
-   "projected_rank": 11
-  },
-  {
-   "team_id": 12,
-   "team_name": "Remeber Bendel",
-   "abbrev": "BEND",
-   "projected_total": 97.75,
-   "projected_ranking_points": 6.0,
-   "projected_cumulative": 71.0,
-   "projected_normalized": -10.0,
-   "current_rank": 9,
-   "projected_rank": 9
+   "projected_cumulative": 79.0,
+   "projected_normalized": -1.0,
+   "current_rank": 7,
+   "projected_rank": 7
   },
   {
    "team_id": 8,
    "team_name": "Bada Bing",
    "abbrev": "BING",
-   "projected_total": 94.3,
-   "projected_ranking_points": 5.0,
-   "projected_cumulative": 79.0,
-   "projected_normalized": -2.0,
+   "projected_total": 120.3,
+   "projected_ranking_points": 6.0,
+   "projected_cumulative": 80.0,
+   "projected_normalized": 0.0,
    "current_rank": 4,
-   "projected_rank": 7
+   "projected_rank": 6
+  },
+  {
+   "team_id": 12,
+   "team_name": "Remeber Bendel",
+   "abbrev": "BEND",
+   "projected_total": 93.66,
+   "projected_ranking_points": 5.0,
+   "projected_cumulative": 70.0,
+   "projected_normalized": -10.0,
+   "current_rank": 9,
+   "projected_rank": 9
   },
   {
    "team_id": 6,
@@ -3542,7 +3542,7 @@
    "projected_total": 88.64,
    "projected_ranking_points": 4.0,
    "projected_cumulative": 65.0,
-   "projected_normalized": -16.0,
+   "projected_normalized": -15.0,
    "current_rank": 10,
    "projected_rank": 10
   },
@@ -3553,7 +3553,7 @@
    "projected_total": 88.32,
    "projected_ranking_points": 3.0,
    "projected_cumulative": 76.0,
-   "projected_normalized": -5.0,
+   "projected_normalized": -4.0,
    "current_rank": 6,
    "projected_rank": 8
   },
@@ -3561,10 +3561,10 @@
    "team_id": 7,
    "team_name": "Team Made of Glass",
    "abbrev": "TMOG",
-   "projected_total": 86.25,
+   "projected_total": 72.4,
    "projected_ranking_points": 2.0,
    "projected_cumulative": 58.0,
-   "projected_normalized": -23.0,
+   "projected_normalized": -22.0,
    "current_rank": 11,
    "projected_rank": 12
   },
@@ -3575,7 +3575,7 @@
    "projected_total": 49.0,
    "projected_ranking_points": 1.0,
    "projected_cumulative": 85.0,
-   "projected_normalized": 4.0,
+   "projected_normalized": 5.0,
    "current_rank": 2,
    "projected_rank": 3
   }
