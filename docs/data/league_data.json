@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-04 01:40:20 UTC",
-  "last_updated": "2026-12-04T01:40:20.839478+00:00"
+  "updated_at": "2026-12-04 01:50:25 UTC",
+  "last_updated": "2026-12-04T01:50:25.820782+00:00"
  },
  "teams": [
   {
@@ -100,7 +100,7 @@
     131.86,
     118.68,
     145.9,
-    2.0
+    2.2
    ],
    "ranking_points_by_week": [
     8.0,
@@ -169,7 +169,7 @@
     86.66,
     101.64,
     49.0,
-    4.9
+    5.5
    ],
    "ranking_points_by_week": [
     2.0,
@@ -11274,7 +11274,7 @@
      "fantasy_team": "Keyser Soze",
      "position": "RB",
      "slot": "RB",
-     "score": 2.0
+     "score": 2.2
     },
     {
      "name": "Travis Kelce",
@@ -11283,6 +11283,14 @@
      "position": "TE",
      "slot": "TE",
      "score": 0.8
+    },
+    {
+     "name": "Kyren Williams",
+     "pro_team": "LAR",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "RB",
+     "slot": "RB",
+     "score": 0.6
     },
     {
      "name": "Jahmyr Gibbs",
@@ -11362,14 +11370,6 @@
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "WR",
      "slot": "WR",
-     "score": 0.0
-    },
-    {
-     "name": "Kyren Williams",
-     "pro_team": "LAR",
-     "fantasy_team": "Charmin Ultra Soft D0ng",
-     "position": "RB",
-     "slot": "RB",
      "score": 0.0
     },
     {
@@ -13460,7 +13460,7 @@
    },
    "SACK": {
     "WR": 0.0,
-    "RB": 4.9,
+    "RB": 5.5,
     "FLEX": 0.0,
     "TE": 0.0,
     "K": 0.0,
@@ -13497,7 +13497,7 @@
    "CJ": {
     "FLEX": 0.0,
     "WR": 0.0,
-    "RB": 2.0,
+    "RB": 2.2,
     "TE": 0.0,
     "D/ST": 0.0,
     "QB": 0.0,
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-04T01:40:20+00:00",
+  "updated_at": "2026-12-04T01:50:25+00:00",
   "teams": {
    "SWSH": {
     "score": 0.0,
@@ -13669,8 +13669,8 @@
     ]
    },
    "SACK": {
-    "score": 4.9,
-    "projected": 109.08,
+    "score": 5.5,
+    "projected": 108.11,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -13700,7 +13700,7 @@
       "slot": "RB",
       "pro_team": "LAR",
       "opponent": "KC",
-      "points": 0.0,
+      "points": 0.6,
       "projected": 14.2,
       "status": "live",
       "kickoff": 1796346900000
@@ -14089,8 +14089,8 @@
     ]
    },
    "CJ": {
-    "score": 2.0,
-    "projected": 116.71,
+    "score": 2.2,
+    "projected": 116.19,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14142,7 +14142,7 @@
       "slot": "RB",
       "pro_team": "LAR",
       "opponent": "KC",
-      "points": 2.0,
+      "points": 2.2,
       "projected": 14.12,
       "status": "live",
       "kickoff": 1796346900000
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 0.8,
-    "projected": 113.18,
+    "projected": 112.72,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 0.0,
-    "projected": 70.08,
+    "projected": 69.73,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -14868,6 +14868,23 @@
      "BEND": 0.0,
      "TMOG": 0.0,
      "CJ": 2.0,
+     "SW": 0.0,
+     "Naug": 0.8,
+     "BW": 0.0,
+     "MBJG": 0.0,
+     "WALT": 0.0,
+     "BING": 0.0
+    }
+   },
+   {
+    "t": "2026-12-04T01:50:25+00:00",
+    "scores": {
+     "SWSH": 0.0,
+     "SACK": 5.5,
+     "GAY": 0.0,
+     "BEND": 0.0,
+     "TMOG": 0.0,
+     "CJ": 2.2,
      "SW": 0.0,
      "Naug": 0.8,
      "BW": 0.0,
