@@ -2,8 +2,8 @@
  "week": 13,
  "season": 2026,
  "is_playoff": false,
- "status": "upcoming",
- "fetched_at": "2026-12-03T08:46:07.238022Z",
+ "status": "in-progress",
+ "fetched_at": "2026-12-04T15:43:17.721483Z",
  "matchups": [
   {
    "home": {
@@ -156,7 +156,7 @@
       "pro_team": "SEA",
       "position": "WR",
       "slot": "WR",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DAL",
       "kickoff": "2026-12-08T01:15:00Z",
       "on_bye": false,
@@ -284,7 +284,7 @@
       "pro_team": "PIT",
       "position": "WR",
       "slot": "BE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "HOU",
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
@@ -296,7 +296,7 @@
    },
    "away": {
     "team_id": 10,
-    "team_name": "R-R-Radio",
+    "team_name": "Charmin Ultra Soft D0ng",
     "abbrev": "SACK",
     "owner": "Brendan Ecker",
     "logo_url": "https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
@@ -305,10 +305,10 @@
      "losses": 5,
      "ties": 0
     },
-    "score": 0.0,
-    "projected_total": 90.33,
-    "played": 1,
-    "to_play": 8,
+    "score": 19.5,
+    "projected_total": 98.58,
+    "played": 2,
+    "to_play": 7,
     "leaders": [
      {
       "player_id": 4362628,
@@ -325,6 +325,20 @@
       "actual": 0.0
      },
      {
+      "player_id": 4567048,
+      "name": "Kenneth Walker III",
+      "pro_team": "KC",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "LAR",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 16.54,
+      "actual": 17.5
+     },
+     {
       "player_id": 4595348,
       "name": "Malik Nabers",
       "pro_team": "NYG",
@@ -335,21 +349,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.02,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "pro_team": "PIT",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "HOU",
-      "kickoff": "2026-12-07T01:20:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 12.64,
+      "projected": 13.01,
       "actual": 0.0
      }
     ],
@@ -369,31 +369,59 @@
       "actual": 0.0
      },
      {
-      "player_id": 4426388,
-      "name": "Jameson Williams",
-      "pro_team": "DET",
-      "position": "WR",
-      "slot": "RB/WR/TE",
-      "injury": "",
-      "opponent": "ATL",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 10.78,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "pro_team": "PIT",
+      "player_id": 4567048,
+      "name": "Kenneth Walker III",
+      "pro_team": "KC",
       "position": "RB",
       "slot": "RB",
       "injury": "",
-      "opponent": "HOU",
-      "kickoff": "2026-12-07T01:20:00Z",
+      "opponent": "LAR",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 16.54,
+      "actual": 17.5
+     },
+     {
+      "player_id": 4430737,
+      "name": "Kyren Williams",
+      "pro_team": "LAR",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "KC",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 14.2,
+      "actual": 2.0
+     },
+     {
+      "player_id": 4248528,
+      "name": "Christian Watson",
+      "pro_team": "GB",
+      "position": "WR",
+      "slot": "RB/WR/TE",
+      "injury": "Q",
+      "opponent": "NO",
+      "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.64,
+      "projected": 11.51,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4572680,
+      "name": "Tucker Kraft",
+      "pro_team": "GB",
+      "position": "TE",
+      "slot": "TE",
+      "injury": "",
+      "opponent": "NO",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 7.52,
       "actual": 0.0
      },
      {
@@ -407,7 +435,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.02,
+      "projected": 13.01,
       "actual": 0.0
      },
      {
@@ -439,20 +467,6 @@
       "actual": 0.0
      },
      {
-      "player_id": 3116164,
-      "name": "Mike Gesicki",
-      "pro_team": "CIN",
-      "position": "TE",
-      "slot": "TE",
-      "injury": "",
-      "opponent": "CLE",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 6.85,
-      "actual": 0.0
-     },
-     {
       "player_id": -15024,
       "name": "Chargers TQB",
       "pro_team": "LAC",
@@ -465,49 +479,21 @@
       "played": false,
       "projected": 12.6,
       "actual": 0.0
-     },
-     {
-      "player_id": 4686658,
-      "name": "Mike Washington Jr.",
-      "pro_team": "LV",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "",
-      "kickoff": null,
-      "on_bye": true,
-      "played": true,
-      "projected": 0.0,
-      "actual": 0.0
      }
     ],
     "bench": [
      {
-      "player_id": 4567048,
-      "name": "Kenneth Walker III",
-      "pro_team": "KC",
-      "position": "RB",
+      "player_id": 4426388,
+      "name": "Jameson Williams",
+      "pro_team": "DET",
+      "position": "WR",
       "slot": "BE",
       "injury": "",
-      "opponent": "LAR",
-      "kickoff": "2026-12-04T01:15:00Z",
+      "opponent": "ATL",
+      "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.54,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4430737,
-      "name": "Kyren Williams",
-      "pro_team": "LAR",
-      "position": "RB",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "KC",
-      "kickoff": "2026-12-04T01:15:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 14.2,
+      "projected": 10.78,
       "actual": 0.0
      },
      {
@@ -525,31 +511,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 4248528,
-      "name": "Christian Watson",
-      "pro_team": "GB",
-      "position": "WR",
-      "slot": "BE",
-      "injury": "Q",
-      "opponent": "NO",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 11.51,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4572680,
-      "name": "Tucker Kraft",
-      "pro_team": "GB",
-      "position": "TE",
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "pro_team": "PIT",
+      "position": "RB",
       "slot": "BE",
       "injury": "",
-      "opponent": "NO",
-      "kickoff": "2026-12-06T18:00:00Z",
+      "opponent": "HOU",
+      "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.52,
+      "projected": 12.64,
       "actual": 0.0
      },
      {
@@ -578,6 +550,34 @@
       "on_bye": false,
       "played": false,
       "projected": 3.3,
+      "actual": 0.0
+     },
+     {
+      "player_id": 3116164,
+      "name": "Mike Gesicki",
+      "pro_team": "CIN",
+      "position": "TE",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "CLE",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 6.85,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4686658,
+      "name": "Mike Washington Jr.",
+      "pro_team": "LV",
+      "position": "RB",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "",
+      "kickoff": null,
+      "on_bye": true,
+      "played": true,
+      "projected": 0.0,
       "actual": 0.0
      }
     ]
@@ -782,9 +782,9 @@
       "opponent": "LAR",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 4.89,
-      "actual": 0.0
+      "actual": 7.0
      },
      {
       "player_id": -15029,
@@ -870,7 +870,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 102.28,
+    "projected_total": 102.17,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -943,7 +943,7 @@
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.89,
+      "projected": 10.93,
       "actual": 0.0
      },
      {
@@ -985,7 +985,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.06,
+      "projected": 10.91,
       "actual": 0.0
      },
      {
@@ -1066,7 +1066,7 @@
       "pro_team": "PIT",
       "position": "WR",
       "slot": "BE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "HOU",
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
@@ -1117,20 +1117,6 @@
       "actual": 0.0
      },
      {
-      "player_id": 4371733,
-      "name": "Kenny Gainwell",
-      "pro_team": "TB",
-      "position": "RB",
-      "slot": "BE",
-      "injury": "IR",
-      "opponent": "LAC",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 0.0,
-      "actual": 0.0
-     },
-     {
       "player_id": -16014,
       "name": "Rams D/ST",
       "pro_team": "LAR",
@@ -1140,8 +1126,22 @@
       "opponent": "KC",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 6.95,
+      "actual": 6.0
+     },
+     {
+      "player_id": 2576336,
+      "name": "Ameer Abdullah",
+      "pro_team": "JAX",
+      "position": "RB",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "CHI",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 7.78,
       "actual": 0.0
      }
     ]
@@ -1170,7 +1170,7 @@
       "pro_team": "BUF",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "NE",
       "kickoff": "2026-12-06T21:25:00Z",
       "on_bye": false,
@@ -1198,7 +1198,7 @@
       "pro_team": "MIA",
       "position": "RB",
       "slot": "RB",
-      "injury": "Q",
+      "injury": "",
       "opponent": "DEN",
       "kickoff": "2026-12-06T21:05:00Z",
       "on_bye": false,
@@ -1214,7 +1214,7 @@
       "pro_team": "BUF",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "NE",
       "kickoff": "2026-12-06T21:25:00Z",
       "on_bye": false,
@@ -1242,7 +1242,7 @@
       "pro_team": "MIA",
       "position": "RB",
       "slot": "RB",
-      "injury": "Q",
+      "injury": "",
       "opponent": "DEN",
       "kickoff": "2026-12-06T21:05:00Z",
       "on_bye": false,
@@ -1375,7 +1375,7 @@
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.06,
+      "projected": 8.07,
       "actual": 0.0
      },
      {
@@ -1447,10 +1447,10 @@
      "losses": 5,
      "ties": 0
     },
-    "score": 0.0,
-    "projected_total": 117.43,
-    "played": 0,
-    "to_play": 9,
+    "score": 12.0,
+    "projected_total": 115.19,
+    "played": 1,
+    "to_play": 8,
     "leaders": [
      {
       "player_id": 4596448,
@@ -1562,9 +1562,9 @@
       "opponent": "KC",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 14.12,
-      "actual": 0.0
+      "actual": 12.0
      },
      {
       "player_id": -16025,
@@ -1591,7 +1591,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.03,
+      "projected": 8.91,
       "actual": 0.0
      },
      {
@@ -1644,7 +1644,7 @@
       "pro_team": "SEA",
       "position": "RB",
       "slot": "BE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DAL",
       "kickoff": "2026-12-08T01:15:00Z",
       "on_bye": false,
@@ -1676,9 +1676,9 @@
       "opponent": "LAR",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 5.77,
-      "actual": 0.0
+      "actual": 12.6
      },
      {
       "player_id": 4385690,
@@ -1704,9 +1704,9 @@
       "opponent": "LAR",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 7.99,
-      "actual": 0.0
+      "actual": 7.2
      },
      {
       "player_id": 4832955,
@@ -1718,9 +1718,9 @@
       "opponent": "LAR",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 5.82,
-      "actual": 0.0
+      "actual": 4.5
      }
     ]
    }
@@ -2011,10 +2011,10 @@
      "losses": 8,
      "ties": 0
     },
-    "score": 0.0,
-    "projected_total": 114.0,
-    "played": 0,
-    "to_play": 9,
+    "score": 4.9,
+    "projected_total": 110.04,
+    "played": 1,
+    "to_play": 8,
     "leaders": [
      {
       "player_id": -15004,
@@ -2154,9 +2154,9 @@
       "opponent": "LAR",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 8.86,
-      "actual": 0.0
+      "actual": 4.9
      },
      {
       "player_id": 4426502,
@@ -2227,7 +2227,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.93,
+      "projected": 0.0,
       "actual": 0.0
      },
      {
@@ -2302,7 +2302,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 105.09,
+    "projected_total": 94.84,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2389,7 +2389,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.25,
+      "projected": 0.0,
       "actual": 0.0
      },
      {
@@ -2545,7 +2545,7 @@
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.03,
+      "projected": 6.53,
       "actual": 0.0
      },
      {
@@ -2576,7 +2576,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 91.49,
+    "projected_total": 101.06,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2653,17 +2653,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 4882093,
-      "name": "Bhayshul Tuten",
-      "pro_team": "JAX",
-      "position": "RB",
+      "player_id": 4695883,
+      "name": "Jalen Coker",
+      "pro_team": "CAR",
+      "position": "WR",
       "slot": "RB/WR/TE",
-      "injury": "Q",
-      "opponent": "CHI",
-      "kickoff": "2026-12-06T18:00:00Z",
+      "injury": "",
+      "opponent": "MIN",
+      "kickoff": "2026-12-06T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 0.0,
+      "projected": 9.57,
       "actual": 0.0
      },
      {
@@ -2767,17 +2767,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 4695883,
-      "name": "Jalen Coker",
-      "pro_team": "CAR",
-      "position": "WR",
+      "player_id": 4882093,
+      "name": "Bhayshul Tuten",
+      "pro_team": "JAX",
+      "position": "RB",
       "slot": "BE",
-      "injury": "",
-      "opponent": "MIN",
-      "kickoff": "2026-12-06T21:25:00Z",
+      "injury": "Q",
+      "opponent": "CHI",
+      "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.57,
+      "projected": 0.0,
       "actual": 0.0
      },
      {
@@ -2790,9 +2790,9 @@
       "opponent": "",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 14.56,
-      "actual": 0.0
+      "actual": 13.2
      },
      {
       "player_id": 4597500,
@@ -2832,22 +2832,22 @@
       "opponent": "KC",
       "kickoff": "2026-12-04T01:15:00Z",
       "on_bye": false,
-      "played": false,
+      "played": true,
       "projected": 0.0,
       "actual": 0.0
      },
      {
-      "player_id": 4686612,
-      "name": "Tre' Harris",
-      "pro_team": "LAC",
-      "position": "WR",
+      "player_id": 4040761,
+      "name": "Devin Singletary",
+      "pro_team": "NYG",
+      "position": "RB",
       "slot": "BE",
-      "injury": "Q",
-      "opponent": "TB",
+      "injury": "",
+      "opponent": "SF",
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 5.99,
+      "projected": 7.99,
       "actual": 0.0
      }
     ]
@@ -2865,10 +2865,10 @@
      "losses": 6,
      "ties": 0
     },
-    "score": 0.0,
-    "projected_total": 72.99,
-    "played": 1,
-    "to_play": 8,
+    "score": 4.8,
+    "projected_total": 69.29,
+    "played": 2,
+    "to_play": 7,
     "leaders": [
      {
       "player_id": -15030,
@@ -2967,7 +2967,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.49,
+      "projected": 8.48,
       "actual": 0.0
      },
      {
@@ -3013,20 +3013,6 @@
       "actual": 0.0
      },
      {
-      "player_id": 4682648,
-      "name": "Malachi Fields",
-      "pro_team": "NYG",
-      "position": "WR",
-      "slot": "WR",
-      "injury": "",
-      "opponent": "SF",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 8.49,
-      "actual": 0.0
-     },
-     {
       "player_id": 4431545,
       "name": "Will Shipley",
       "pro_team": "PHI",
@@ -3039,6 +3025,20 @@
       "played": false,
       "projected": 2.16,
       "actual": 0.0
+     },
+     {
+      "player_id": 4710855,
+      "name": "Konata Mumpfield",
+      "pro_team": "LAR",
+      "position": "WR",
+      "slot": "WR",
+      "injury": "",
+      "opponent": "KC",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "on_bye": false,
+      "played": true,
+      "projected": 6.85,
+      "actual": 4.8
      }
     ],
     "bench": [
@@ -3095,7 +3095,7 @@
       "kickoff": "2026-12-07T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.11,
+      "projected": 7.06,
       "actual": 0.0
      },
      {
@@ -3113,6 +3113,20 @@
       "actual": 0.0
      },
      {
+      "player_id": 4682648,
+      "name": "Malachi Fields",
+      "pro_team": "NYG",
+      "position": "WR",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "SF",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 8.49,
+      "actual": 0.0
+     },
+     {
       "player_id": 4360516,
       "name": "Tyrone Tracy Jr.",
       "pro_team": "NYG",
@@ -3123,21 +3137,7 @@
       "kickoff": "2026-12-06T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 0.0,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4710855,
-      "name": "Konata Mumpfield",
-      "pro_team": "LAR",
-      "position": "WR",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "KC",
-      "kickoff": "2026-12-04T01:15:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 6.85,
+      "projected": 7.54,
       "actual": 0.0
      }
     ]
@@ -3154,7 +3154,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 114.51,
+    "projected_total": 116.06,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -3202,20 +3202,6 @@
      }
     ],
     "lineup": [
-     {
-      "player_id": 4362238,
-      "name": "Chase Brown",
-      "pro_team": "CIN",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "CLE",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 11.11,
-      "actual": 0.0
-     },
      {
       "player_id": 4685382,
       "name": "Omarion Hampton",
@@ -3287,6 +3273,20 @@
       "actual": 0.0
      },
      {
+      "player_id": 4575131,
+      "name": "Jacory Croskey-Merritt",
+      "pro_team": "WSH",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "TEN",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 11.69,
+      "actual": 0.0
+     },
+     {
       "player_id": 4036133,
       "name": "T.J. Hockenson",
       "pro_team": "MIN",
@@ -3315,21 +3315,35 @@
       "actual": 0.0
      },
      {
-      "player_id": -16024,
-      "name": "Chargers D/ST",
-      "pro_team": "LAC",
+      "player_id": -16022,
+      "name": "Cardinals D/ST",
+      "pro_team": "ARI",
       "position": "D/ST",
       "slot": "D/ST",
       "injury": "",
-      "opponent": "TB",
-      "kickoff": "2026-12-06T18:00:00Z",
+      "opponent": "PHI",
+      "kickoff": "2026-12-06T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.46,
+      "projected": 7.43,
       "actual": 0.0
      }
     ],
     "bench": [
+     {
+      "player_id": 4362238,
+      "name": "Chase Brown",
+      "pro_team": "CIN",
+      "position": "RB",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "CLE",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 11.11,
+      "actual": 0.0
+     },
      {
       "player_id": 4569618,
       "name": "Garrett Wilson",
@@ -3356,20 +3370,6 @@
       "on_bye": true,
       "played": true,
       "projected": 0.0,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4575131,
-      "name": "Jacory Croskey-Merritt",
-      "pro_team": "WSH",
-      "position": "RB",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "TEN",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 11.69,
       "actual": 0.0
      },
      {
@@ -3420,37 +3420,37 @@
  ],
  "projected_standings": [
   {
-   "team_id": 2,
-   "team_name": "Keyser Soze",
-   "abbrev": "CJ",
-   "projected_total": 117.43,
-   "projected_ranking_points": 12.0,
-   "projected_cumulative": 105.0,
-   "projected_normalized": 18.0,
-   "current_rank": 2,
-   "projected_rank": 1
-  },
-  {
    "team_id": 8,
    "team_name": "Bada Bing",
    "abbrev": "BING",
-   "projected_total": 114.51,
-   "projected_ranking_points": 11.0,
-   "projected_cumulative": 91.0,
-   "projected_normalized": 4.0,
+   "projected_total": 116.06,
+   "projected_ranking_points": 12.0,
+   "projected_cumulative": 92.0,
+   "projected_normalized": 5.0,
    "current_rank": 6,
    "projected_rank": 3
+  },
+  {
+   "team_id": 2,
+   "team_name": "Keyser Soze",
+   "abbrev": "CJ",
+   "projected_total": 115.19,
+   "projected_ranking_points": 11.0,
+   "projected_cumulative": 104.0,
+   "projected_normalized": 17.0,
+   "current_rank": 2,
+   "projected_rank": 2
   },
   {
    "team_id": 6,
    "team_name": "The Garbage Dump",
    "abbrev": "Naug",
-   "projected_total": 114.0,
+   "projected_total": 110.04,
    "projected_ranking_points": 10.0,
    "projected_cumulative": 75.0,
    "projected_normalized": -12.0,
    "current_rank": 10,
-   "projected_rank": 9
+   "projected_rank": 10
   },
   {
    "team_id": 11,
@@ -3475,24 +3475,13 @@
    "projected_rank": 6
   },
   {
-   "team_id": 3,
-   "team_name": "JSN Derulo ",
-   "abbrev": "BW",
-   "projected_total": 105.09,
-   "projected_ranking_points": 7.0,
-   "projected_cumulative": 88.0,
-   "projected_normalized": 1.0,
-   "current_rank": 5,
-   "projected_rank": 5
-  },
-  {
    "team_id": 1,
    "team_name": "Rock Hard Rhinos ",
    "abbrev": "SW",
    "projected_total": 104.24,
-   "projected_ranking_points": 6.0,
-   "projected_cumulative": 89.0,
-   "projected_normalized": 2.0,
+   "projected_ranking_points": 7.0,
+   "projected_cumulative": 90.0,
+   "projected_normalized": 3.0,
    "current_rank": 4,
    "projected_rank": 4
   },
@@ -3500,51 +3489,62 @@
    "team_id": 12,
    "team_name": "Remeber Bendel",
    "abbrev": "BEND",
-   "projected_total": 102.28,
-   "projected_ranking_points": 5.0,
-   "projected_cumulative": 75.0,
-   "projected_normalized": -12.0,
+   "projected_total": 102.17,
+   "projected_ranking_points": 6.0,
+   "projected_cumulative": 76.0,
+   "projected_normalized": -11.0,
    "current_rank": 9,
-   "projected_rank": 10
+   "projected_rank": 9
+  },
+  {
+   "team_id": 5,
+   "team_name": "The Lizard Kings",
+   "abbrev": "MBJG",
+   "projected_total": 101.06,
+   "projected_ranking_points": 5.0,
+   "projected_cumulative": 107.0,
+   "projected_normalized": 20.0,
+   "current_rank": 1,
+   "projected_rank": 1
+  },
+  {
+   "team_id": 10,
+   "team_name": "Charmin Ultra Soft D0ng",
+   "abbrev": "SACK",
+   "projected_total": 98.58,
+   "projected_ranking_points": 4.0,
+   "projected_cumulative": 89.0,
+   "projected_normalized": 2.0,
+   "current_rank": 3,
+   "projected_rank": 5
   },
   {
    "team_id": 7,
    "team_name": "Team Made of Glass",
    "abbrev": "TMOG",
    "projected_total": 98.02,
-   "projected_ranking_points": 4.0,
-   "projected_cumulative": 62.0,
-   "projected_normalized": -25.0,
+   "projected_ranking_points": 3.0,
+   "projected_cumulative": 61.0,
+   "projected_normalized": -26.0,
    "current_rank": 12,
    "projected_rank": 12
   },
   {
-   "team_id": 5,
-   "team_name": "The Lizard Kings",
-   "abbrev": "MBJG",
-   "projected_total": 91.49,
-   "projected_ranking_points": 3.0,
-   "projected_cumulative": 105.0,
-   "projected_normalized": 18.0,
-   "current_rank": 1,
-   "projected_rank": 2
-  },
-  {
-   "team_id": 10,
-   "team_name": "R-R-Radio",
-   "abbrev": "SACK",
-   "projected_total": 90.33,
+   "team_id": 3,
+   "team_name": "JSN Derulo ",
+   "abbrev": "BW",
+   "projected_total": 94.84,
    "projected_ranking_points": 2.0,
-   "projected_cumulative": 87.0,
-   "projected_normalized": 0.0,
-   "current_rank": 3,
+   "projected_cumulative": 83.0,
+   "projected_normalized": -4.0,
+   "current_rank": 5,
    "projected_rank": 7
   },
   {
    "team_id": 9,
    "team_name": "Walt's Warriors",
    "abbrev": "WALT",
-   "projected_total": 72.99,
+   "projected_total": 69.29,
    "projected_ranking_points": 1.0,
    "projected_cumulative": 77.0,
    "projected_normalized": -10.0,
