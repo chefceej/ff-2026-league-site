@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-04 03:30:31 UTC",
-  "last_updated": "2026-12-04T03:30:31.516913+00:00"
+  "updated_at": "2026-12-04 03:40:25 UTC",
+  "last_updated": "2026-12-04T03:40:25.654624+00:00"
  },
  "teams": [
   {
@@ -76,7 +76,7 @@
     17.0,
     19.0,
     22.0,
-    21.0
+    21.5
    ],
    "rank": 1,
    "total_ranking_points": 106.5
@@ -115,7 +115,7 @@
     11.0,
     12.0,
     11.0,
-    12.0
+    11.0
    ],
    "cumulative_points_by_week": [
     8.0,
@@ -130,7 +130,7 @@
     70.0,
     82.0,
     93.0,
-    105.0
+    104.0
    ],
    "normalized_by_week": [
     1.0,
@@ -145,10 +145,10 @@
     4.0,
     9.0,
     13.0,
-    19.5
+    19.0
    ],
    "rank": 2,
-   "total_ranking_points": 105.0
+   "total_ranking_points": 104.0
   },
   {
    "team_id": 10,
@@ -169,7 +169,7 @@
     86.66,
     101.64,
     49.0,
-    9.2
+    17.5
    ],
    "ranking_points_by_week": [
     2.0,
@@ -184,7 +184,7 @@
     1.0,
     6.0,
     1.0,
-    11.0
+    12.0
    ],
    "cumulative_points_by_week": [
     2.0,
@@ -199,7 +199,7 @@
     78.0,
     84.0,
     85.0,
-    96.0
+    97.0
    ],
    "normalized_by_week": [
     -5.0,
@@ -214,10 +214,10 @@
     12.0,
     11.0,
     5.0,
-    10.5
+    12.0
    ],
    "rank": 3,
-   "total_ranking_points": 96.0
+   "total_ranking_points": 97.0
   },
   {
    "team_id": 1,
@@ -283,79 +283,10 @@
     -5.0,
     -2.0,
     3.0,
-    2.0
+    2.5
    ],
    "rank": 4,
    "total_ranking_points": 87.5
-  },
-  {
-   "team_id": 9,
-   "team_name": "Walt's Warriors",
-   "team_abbrev": "WALT",
-   "abbrev": "WALT",
-   "owner": "Matthew  Walter",
-   "scores_by_week": [
-    136.0,
-    55.66,
-    82.28,
-    121.48,
-    142.54,
-    122.24,
-    119.08,
-    99.52,
-    106.08,
-    99.28,
-    83.74,
-    88.32,
-    3.8
-   ],
-   "ranking_points_by_week": [
-    12.0,
-    1.0,
-    2.0,
-    10.0,
-    10.0,
-    11.0,
-    10.0,
-    5.0,
-    8.0,
-    3.0,
-    1.0,
-    3.0,
-    10.0
-   ],
-   "cumulative_points_by_week": [
-    12.0,
-    13.0,
-    15.0,
-    25.0,
-    35.0,
-    46.0,
-    56.0,
-    61.0,
-    69.0,
-    72.0,
-    73.0,
-    76.0,
-    86.0
-   ],
-   "normalized_by_week": [
-    5.0,
-    1.0,
-    -4.0,
-    -2.0,
-    1.0,
-    6.0,
-    9.0,
-    10.0,
-    10.0,
-    6.0,
-    0.0,
-    -4.0,
-    0.5
-   ],
-   "rank": 5,
-   "total_ranking_points": 86.0
   },
   {
    "team_id": 3,
@@ -421,10 +352,79 @@
     0.0,
     0.0,
     1.0,
+    0.5
+   ],
+   "rank": 5,
+   "total_ranking_points": 85.5
+  },
+  {
+   "team_id": 9,
+   "team_name": "Walt's Warriors",
+   "team_abbrev": "WALT",
+   "abbrev": "WALT",
+   "owner": "Matthew  Walter",
+   "scores_by_week": [
+    136.0,
+    55.66,
+    82.28,
+    121.48,
+    142.54,
+    122.24,
+    119.08,
+    99.52,
+    106.08,
+    99.28,
+    83.74,
+    88.32,
+    3.8
+   ],
+   "ranking_points_by_week": [
+    12.0,
+    1.0,
+    2.0,
+    10.0,
+    10.0,
+    11.0,
+    10.0,
+    5.0,
+    8.0,
+    3.0,
+    1.0,
+    3.0,
+    9.0
+   ],
+   "cumulative_points_by_week": [
+    12.0,
+    13.0,
+    15.0,
+    25.0,
+    35.0,
+    46.0,
+    56.0,
+    61.0,
+    69.0,
+    72.0,
+    73.0,
+    76.0,
+    85.0
+   ],
+   "normalized_by_week": [
+    5.0,
+    1.0,
+    -4.0,
+    -2.0,
+    1.0,
+    6.0,
+    9.0,
+    10.0,
+    10.0,
+    6.0,
+    0.0,
+    -4.0,
     0.0
    ],
    "rank": 6,
-   "total_ranking_points": 85.5
+   "total_ranking_points": 85.0
   },
   {
    "team_id": 8,
@@ -490,7 +490,7 @@
     0.0,
     1.0,
     0.0,
-    -1.0
+    -0.5
    ],
    "rank": 7,
    "total_ranking_points": 84.5
@@ -559,10 +559,79 @@
     2.0,
     -1.0,
     -1.0,
-    -2.0
+    -1.5
    ],
    "rank": 8,
    "total_ranking_points": 83.5
+  },
+  {
+   "team_id": 6,
+   "team_name": "The Garbage Dump",
+   "team_abbrev": "Naug",
+   "abbrev": "Naug",
+   "owner": "John Naughton",
+   "scores_by_week": [
+    104.66,
+    80.28,
+    81.58,
+    89.62,
+    92.0,
+    82.12,
+    97.38,
+    132.48,
+    99.24,
+    124.66,
+    113.2,
+    88.64,
+    4.9
+   ],
+   "ranking_points_by_week": [
+    6.0,
+    5.0,
+    1.0,
+    3.0,
+    4.0,
+    2.0,
+    4.0,
+    11.0,
+    6.0,
+    8.0,
+    11.0,
+    4.0,
+    10.0
+   ],
+   "cumulative_points_by_week": [
+    6.0,
+    11.0,
+    12.0,
+    15.0,
+    19.0,
+    21.0,
+    25.0,
+    36.0,
+    42.0,
+    50.0,
+    61.0,
+    65.0,
+    75.0
+   ],
+   "normalized_by_week": [
+    -1.0,
+    -1.0,
+    -7.0,
+    -12.0,
+    -15.0,
+    -19.0,
+    -22.0,
+    -15.0,
+    -17.0,
+    -16.0,
+    -12.0,
+    -15.0,
+    -10.0
+   ],
+   "rank": 9,
+   "total_ranking_points": 75.0
   },
   {
    "team_id": 12,
@@ -628,79 +697,10 @@
     -6.0,
     -8.0,
     -10.0,
-    -11.0
-   ],
-   "rank": 9,
-   "total_ranking_points": 74.5
-  },
-  {
-   "team_id": 6,
-   "team_name": "The Garbage Dump",
-   "team_abbrev": "Naug",
-   "abbrev": "Naug",
-   "owner": "John Naughton",
-   "scores_by_week": [
-    104.66,
-    80.28,
-    81.58,
-    89.62,
-    92.0,
-    82.12,
-    97.38,
-    132.48,
-    99.24,
-    124.66,
-    113.2,
-    88.64,
-    1.6
-   ],
-   "ranking_points_by_week": [
-    6.0,
-    5.0,
-    1.0,
-    3.0,
-    4.0,
-    2.0,
-    4.0,
-    11.0,
-    6.0,
-    8.0,
-    11.0,
-    4.0,
-    9.0
-   ],
-   "cumulative_points_by_week": [
-    6.0,
-    11.0,
-    12.0,
-    15.0,
-    19.0,
-    21.0,
-    25.0,
-    36.0,
-    42.0,
-    50.0,
-    61.0,
-    65.0,
-    74.0
-   ],
-   "normalized_by_week": [
-    -1.0,
-    -1.0,
-    -7.0,
-    -12.0,
-    -15.0,
-    -19.0,
-    -22.0,
-    -15.0,
-    -17.0,
-    -16.0,
-    -12.0,
-    -15.0,
-    -11.5
+    -10.5
    ],
    "rank": 10,
-   "total_ranking_points": 74.0
+   "total_ranking_points": 74.5
   },
   {
    "team_id": 11,
@@ -766,7 +766,7 @@
     -14.0,
     -18.0,
     -16.0,
-    -17.0
+    -16.5
    ],
    "rank": 11,
    "total_ranking_points": 68.5
@@ -835,7 +835,7 @@
     -12.0,
     -17.0,
     -22.0,
-    -23.0
+    -22.5
    ],
    "rank": 12,
    "total_ranking_points": 62.5
@@ -11261,6 +11261,14 @@
   {
    "all": [
     {
+     "name": "Kenneth Walker III",
+     "pro_team": "KC",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "RB",
+     "slot": "RB",
+     "score": 15.8
+    },
+    {
      "name": "Blake Corum",
      "pro_team": "LAR",
      "fantasy_team": "Keyser Soze",
@@ -11269,12 +11277,12 @@
      "score": 9.4
     },
     {
-     "name": "Kenneth Walker III",
+     "name": "Travis Kelce",
      "pro_team": "KC",
-     "fantasy_team": "Charmin Ultra Soft D0ng",
-     "position": "RB",
-     "slot": "RB",
-     "score": 7.5
+     "fantasy_team": "The Garbage Dump",
+     "position": "TE",
+     "slot": "TE",
+     "score": 4.9
     },
     {
      "name": "Konata Mumpfield",
@@ -11291,14 +11299,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 1.7
-    },
-    {
-     "name": "Travis Kelce",
-     "pro_team": "KC",
-     "fantasy_team": "The Garbage Dump",
-     "position": "TE",
-     "slot": "TE",
-     "score": 1.6
     },
     {
      "name": "Jahmyr Gibbs",
@@ -13460,7 +13460,7 @@
    },
    "SACK": {
     "WR": 0.0,
-    "RB": 9.2,
+    "RB": 17.5,
     "FLEX": 0.0,
     "TE": 0.0,
     "K": 0.0,
@@ -13518,7 +13518,7 @@
     "QB": 0.0,
     "K": 0.0,
     "FLEX": 0.0,
-    "TE": 1.6,
+    "TE": 4.9,
     "D/ST": 0.0
    },
    "BW": {
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-04T03:30:31+00:00",
+  "updated_at": "2026-12-04T03:40:25+00:00",
   "teams": {
    "SWSH": {
     "score": 0.0,
@@ -13669,8 +13669,8 @@
     ]
    },
    "SACK": {
-    "score": 9.2,
-    "projected": 95.98,
+    "score": 17.5,
+    "projected": 102.19,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -13689,7 +13689,7 @@
       "slot": "RB",
       "pro_team": "KC",
       "opponent": "LAR",
-      "points": 7.5,
+      "points": 15.8,
       "projected": 16.54,
       "status": "live",
       "kickoff": 1796346900000
@@ -14090,7 +14090,7 @@
    },
    "CJ": {
     "score": 9.4,
-    "projected": 116.11,
+    "projected": 115.15,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14299,8 +14299,8 @@
     ]
    },
    "Naug": {
-    "score": 1.6,
-    "projected": 108.96,
+    "score": 4.9,
+    "projected": 111.66,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14374,7 +14374,7 @@
       "slot": "TE",
       "pro_team": "KC",
       "opponent": "LAR",
-      "points": 1.6,
+      "points": 4.9,
       "projected": 8.86,
       "status": "live",
       "kickoff": 1796346900000
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 3.8,
-    "projected": 70.0,
+    "projected": 69.53,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -15006,6 +15006,23 @@
      "CJ": 9.4,
      "SW": 0.0,
      "Naug": 1.6,
+     "BW": 0.0,
+     "MBJG": 0.0,
+     "WALT": 3.8,
+     "BING": 0.0
+    }
+   },
+   {
+    "t": "2026-12-04T03:40:25+00:00",
+    "scores": {
+     "SWSH": 0.0,
+     "SACK": 17.5,
+     "GAY": 0.0,
+     "BEND": 0.0,
+     "TMOG": 0.0,
+     "CJ": 9.4,
+     "SW": 0.0,
+     "Naug": 4.9,
      "BW": 0.0,
      "MBJG": 0.0,
      "WALT": 3.8,
