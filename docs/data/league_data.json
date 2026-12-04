@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-04 03:10:17 UTC",
-  "last_updated": "2026-12-04T03:10:17.702753+00:00"
+  "updated_at": "2026-12-04 03:20:30 UTC",
+  "last_updated": "2026-12-04T03:20:30.908129+00:00"
  },
  "teams": [
   {
@@ -100,7 +100,7 @@
     131.86,
     118.68,
     145.9,
-    8.5
+    8.1
    ],
    "ranking_points_by_week": [
     8.0,
@@ -115,7 +115,7 @@
     11.0,
     12.0,
     11.0,
-    12.0
+    11.0
    ],
    "cumulative_points_by_week": [
     8.0,
@@ -130,7 +130,7 @@
     70.0,
     82.0,
     93.0,
-    105.0
+    104.0
    ],
    "normalized_by_week": [
     1.0,
@@ -145,10 +145,10 @@
     4.0,
     9.0,
     13.0,
-    19.5
+    18.5
    ],
    "rank": 2,
-   "total_ranking_points": 105.0
+   "total_ranking_points": 104.0
   },
   {
    "team_id": 10,
@@ -169,7 +169,7 @@
     86.66,
     101.64,
     49.0,
-    8.3
+    9.2
    ],
    "ranking_points_by_week": [
     2.0,
@@ -184,7 +184,7 @@
     1.0,
     6.0,
     1.0,
-    11.0
+    12.0
    ],
    "cumulative_points_by_week": [
     2.0,
@@ -199,7 +199,7 @@
     78.0,
     84.0,
     85.0,
-    96.0
+    97.0
    ],
    "normalized_by_week": [
     -5.0,
@@ -214,10 +214,10 @@
     12.0,
     11.0,
     5.0,
-    10.5
+    11.5
    ],
    "rank": 3,
-   "total_ranking_points": 96.0
+   "total_ranking_points": 97.0
   },
   {
    "team_id": 1,
@@ -11266,7 +11266,7 @@
      "fantasy_team": "Keyser Soze",
      "position": "RB",
      "slot": "RB",
-     "score": 8.5
+     "score": 8.1
     },
     {
      "name": "Kenneth Walker III",
@@ -11274,7 +11274,7 @@
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "RB",
      "slot": "RB",
-     "score": 6.6
+     "score": 7.5
     },
     {
      "name": "Konata Mumpfield",
@@ -13460,7 +13460,7 @@
    },
    "SACK": {
     "WR": 0.0,
-    "RB": 8.3,
+    "RB": 9.2,
     "FLEX": 0.0,
     "TE": 0.0,
     "K": 0.0,
@@ -13497,7 +13497,7 @@
    "CJ": {
     "FLEX": 0.0,
     "WR": 0.0,
-    "RB": 8.5,
+    "RB": 8.1,
     "TE": 0.0,
     "D/ST": 0.0,
     "QB": 0.0,
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-04T03:10:17+00:00",
+  "updated_at": "2026-12-04T03:20:30+00:00",
   "teams": {
    "SWSH": {
     "score": 0.0,
@@ -13669,8 +13669,8 @@
     ]
    },
    "SACK": {
-    "score": 8.3,
-    "projected": 99.85,
+    "score": 9.2,
+    "projected": 97.83,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -13689,7 +13689,7 @@
       "slot": "RB",
       "pro_team": "KC",
       "opponent": "LAR",
-      "points": 6.6,
+      "points": 7.5,
       "projected": 16.54,
       "status": "live",
       "kickoff": 1796346900000
@@ -14089,8 +14089,8 @@
     ]
    },
    "CJ": {
-    "score": 8.5,
-    "projected": 117.41,
+    "score": 8.1,
+    "projected": 115.67,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14142,7 +14142,7 @@
       "slot": "RB",
       "pro_team": "LAR",
       "opponent": "KC",
-      "points": 8.5,
+      "points": 8.1,
       "projected": 14.12,
       "status": "live",
       "kickoff": 1796346900000
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 1.6,
-    "projected": 110.34,
+    "projected": 109.49,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 3.8,
-    "projected": 71.06,
+    "projected": 70.41,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -14970,6 +14970,23 @@
      "BEND": 0.0,
      "TMOG": 0.0,
      "CJ": 8.5,
+     "SW": 0.0,
+     "Naug": 1.6,
+     "BW": 0.0,
+     "MBJG": 0.0,
+     "WALT": 3.8,
+     "BING": 0.0
+    }
+   },
+   {
+    "t": "2026-12-04T03:20:30+00:00",
+    "scores": {
+     "SWSH": 0.0,
+     "SACK": 9.2,
+     "GAY": 0.0,
+     "BEND": 0.0,
+     "TMOG": 0.0,
+     "CJ": 8.1,
      "SW": 0.0,
      "Naug": 1.6,
      "BW": 0.0,
