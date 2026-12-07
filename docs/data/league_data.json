@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-07 00:20:19 UTC",
-  "last_updated": "2026-12-07T00:20:19.997246+00:00"
+  "updated_at": "2026-12-07 00:30:21 UTC",
+  "last_updated": "2026-12-07T00:30:21.175146+00:00"
  },
  "teams": [
   {
@@ -31,7 +31,7 @@
     138.72,
     110.26,
     139.02,
-    91.76
+    93.76
    ],
    "ranking_points_by_week": [
     5.0,
@@ -169,7 +169,7 @@
     103.02,
     112.8,
     162.94,
-    84.3
+    89.5
    ],
    "ranking_points_by_week": [
     9.0,
@@ -307,7 +307,7 @@
     131.76,
     106.56,
     120.3,
-    75.4
+    78.0
    ],
    "ranking_points_by_week": [
     10.0,
@@ -514,7 +514,7 @@
     124.66,
     113.2,
     88.64,
-    129.16
+    129.06
    ],
    "ranking_points_by_week": [
     6.0,
@@ -790,7 +790,7 @@
     94.1,
     86.24,
     72.4,
-    84.06
+    84.16
    ],
    "ranking_points_by_week": [
     11.0,
@@ -11266,7 +11266,7 @@
      "fantasy_team": "The Garbage Dump",
      "position": "WR",
      "slot": "WR",
-     "score": 34.5
+     "score": 34.4
     },
     {
      "name": "49ers TQB",
@@ -11421,20 +11421,20 @@
      "score": 17.5
     },
     {
+     "name": "Aaron Jones Sr.",
+     "pro_team": "MIN",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "slot": "FLEX",
+     "score": 15.8
+    },
+    {
      "name": "Jonah Coleman",
      "pro_team": "DEN",
      "fantasy_team": "The Lizard Kings",
      "position": "RB",
      "slot": "RB",
      "score": 15.8
-    },
-    {
-     "name": "Aaron Jones Sr.",
-     "pro_team": "MIN",
-     "fantasy_team": "Team Made of Glass",
-     "position": "RB",
-     "slot": "FLEX",
-     "score": 15.7
     },
     {
      "name": "Isaiah Likely",
@@ -11475,6 +11475,14 @@
      "position": "K",
      "slot": "K",
      "score": 14.0
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pro_team": "NE",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "RB",
+     "slot": "RB",
+     "score": 13.6
     },
     {
      "name": "George Kittle",
@@ -11565,6 +11573,14 @@
      "score": 11.2
     },
     {
+     "name": "Chuba Hubbard",
+     "pro_team": "CAR",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "slot": "RB",
+     "score": 11.2
+    },
+    {
      "name": "Bengals TQB",
      "pro_team": "CIN",
      "fantasy_team": "The Garbage Dump",
@@ -11643,22 +11659,6 @@
      "position": "TE",
      "slot": "TE",
      "score": 8.6
-    },
-    {
-     "name": "Chuba Hubbard",
-     "pro_team": "CAR",
-     "fantasy_team": "Bada Bing",
-     "position": "RB",
-     "slot": "RB",
-     "score": 8.6
-    },
-    {
-     "name": "Rhamondre Stevenson",
-     "pro_team": "NE",
-     "fantasy_team": "Rock Hard Rhinos ",
-     "position": "RB",
-     "slot": "RB",
-     "score": 8.4
     },
     {
      "name": "Emeka Egbuka",
@@ -11768,6 +11768,14 @@
      "name": "49ers D/ST",
      "pro_team": "SF",
      "fantasy_team": "Keyser Soze",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 5.0
+    },
+    {
+     "name": "Vikings D/ST",
+     "pro_team": "MIN",
+     "fantasy_team": "The Lizard Kings",
      "position": "D/ST",
      "slot": "D/ST",
      "score": 5.0
@@ -11890,14 +11898,6 @@
      "fantasy_team": "The Lizard Kings",
      "position": "K",
      "slot": "K",
-     "score": 3.0
-    },
-    {
-     "name": "Vikings D/ST",
-     "pro_team": "MIN",
-     "fantasy_team": "The Lizard Kings",
-     "position": "D/ST",
-     "slot": "D/ST",
      "score": 3.0
     },
     {
@@ -13488,7 +13488,7 @@
    "TMOG": {
     "RB": 17.9,
     "WR": 9.1,
-    "FLEX": 15.7,
+    "FLEX": 15.8,
     "QB": 21.16,
     "D/ST": 10.0,
     "TE": 2.2,
@@ -13505,7 +13505,7 @@
    },
    "SW": {
     "WR": 14.0,
-    "RB": 19.9,
+    "RB": 25.1,
     "TE": 5.9,
     "QB": 0.0,
     "K": 14.0,
@@ -13513,7 +13513,7 @@
     "D/ST": 13.0
    },
    "Naug": {
-    "WR": 53.3,
+    "WR": 53.2,
     "RB": 34.5,
     "QB": 11.16,
     "K": 0.0,
@@ -13534,7 +13534,7 @@
     "TE": 11.9,
     "WR": 24.1,
     "K": 3.0,
-    "D/ST": 3.0,
+    "D/ST": 5.0,
     "FLEX": 0.0,
     "QB": 23.76,
     "RB": 26.0
@@ -13552,7 +13552,7 @@
     "FLEX": 4.9,
     "WR": 8.8,
     "QB": 19.9,
-    "RB": 20.0,
+    "RB": 22.6,
     "TE": 8.8,
     "K": 7.0,
     "D/ST": 6.0
@@ -13561,11 +13561,11 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-07T00:20:19+00:00",
+  "updated_at": "2026-12-07T00:30:21+00:00",
   "teams": {
    "SWSH": {
     "score": 71.68,
-    "projected": 79.44,
+    "projected": 78.77,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -13880,7 +13880,7 @@
    },
    "BEND": {
     "score": 67.8,
-    "projected": 112.35,
+    "projected": 111.95,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13984,8 +13984,8 @@
     ]
    },
    "TMOG": {
-    "score": 84.06,
-    "projected": 85.84,
+    "score": 84.16,
+    "projected": 84.76,
     "starters": [
      {
       "name": "James Cook III",
@@ -14026,7 +14026,7 @@
       "slot": "FLEX",
       "pro_team": "MIN",
       "opponent": "CAR",
-      "points": 15.7,
+      "points": 15.8,
       "projected": 9.88,
       "status": "live",
       "kickoff": 1796592300000
@@ -14194,8 +14194,8 @@
     ]
    },
    "SW": {
-    "score": 84.3,
-    "projected": 120.53,
+    "score": 89.5,
+    "projected": 124.39,
     "starters": [
      {
       "name": "CeeDee Lamb",
@@ -14225,7 +14225,7 @@
       "slot": "RB",
       "pro_team": "NE",
       "opponent": "BUF",
-      "points": 8.4,
+      "points": 13.6,
       "projected": 12.89,
       "status": "live",
       "kickoff": 1796592300000
@@ -14299,8 +14299,8 @@
     ]
    },
    "Naug": {
-    "score": 129.16,
-    "projected": 140.45,
+    "score": 129.06,
+    "projected": 139.82,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14308,7 +14308,7 @@
       "slot": "WR",
       "pro_team": "MIN",
       "opponent": "CAR",
-      "points": 34.5,
+      "points": 34.4,
       "projected": 14.94,
       "status": "live",
       "kickoff": 1796592300000
@@ -14509,8 +14509,8 @@
     ]
    },
    "MBJG": {
-    "score": 91.76,
-    "projected": 107.91,
+    "score": 93.76,
+    "projected": 109.34,
     "starters": [
      {
       "name": "Trey McBride",
@@ -14551,7 +14551,7 @@
       "slot": "D/ST",
       "pro_team": "MIN",
       "opponent": "CAR",
-      "points": 3.0,
+      "points": 5.0,
       "projected": 7.61,
       "status": "live",
       "kickoff": 1796592300000
@@ -14719,8 +14719,8 @@
     ]
    },
    "BING": {
-    "score": 75.4,
-    "projected": 77.7,
+    "score": 78.0,
+    "projected": 79.01,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -14772,7 +14772,7 @@
       "slot": "RB",
       "pro_team": "CAR",
       "opponent": "MIN",
-      "points": 8.6,
+      "points": 11.2,
       "projected": 17.75,
       "status": "live",
       "kickoff": 1796592300000
@@ -15707,6 +15707,23 @@
      "MBJG": 91.76,
      "WALT": 49.36,
      "BING": 75.4
+    }
+   },
+   {
+    "t": "2026-12-07T00:30:21+00:00",
+    "scores": {
+     "SWSH": 71.68,
+     "SACK": 75.36,
+     "GAY": 94.82,
+     "BEND": 67.8,
+     "TMOG": 84.16,
+     "CJ": 89.9,
+     "SW": 89.5,
+     "Naug": 129.06,
+     "BW": 58.8,
+     "MBJG": 93.76,
+     "WALT": 49.36,
+     "BING": 78.0
     }
    }
   ]
