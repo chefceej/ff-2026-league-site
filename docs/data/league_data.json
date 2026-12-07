@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-07 03:00:25 UTC",
-  "last_updated": "2026-12-07T03:00:25.945114+00:00"
+  "updated_at": "2026-12-07 03:10:20 UTC",
+  "last_updated": "2026-12-07T03:10:20.561577+00:00"
  },
  "teams": [
   {
@@ -322,7 +322,7 @@
     10.0,
     8.0,
     6.0,
-    6.0
+    5.0
    ],
    "cumulative_points_by_week": [
     10.0,
@@ -337,7 +337,7 @@
     66.0,
     74.0,
     80.0,
-    86.0
+    85.0
    ],
    "normalized_by_week": [
     3.0,
@@ -352,10 +352,10 @@
     0.0,
     1.0,
     0.0,
-    3.0
+    2.0
    ],
    "rank": 5,
-   "total_ranking_points": 86.0
+   "total_ranking_points": 85.0
   },
   {
    "team_id": 3,
@@ -376,7 +376,7 @@
     107.84,
     103.26,
     126.44,
-    62.98
+    69.58
    ],
    "ranking_points_by_week": [
     4.0,
@@ -634,6 +634,75 @@
    "total_ranking_points": 77.0
   },
   {
+   "team_id": 12,
+   "team_name": "Remeber Bendel",
+   "team_abbrev": "BEND",
+   "abbrev": "BEND",
+   "owner": "Ben Mendel",
+   "scores_by_week": [
+    107.1,
+    66.54,
+    110.12,
+    115.58,
+    81.16,
+    84.02,
+    71.1,
+    100.28,
+    123.54,
+    125.52,
+    92.68,
+    93.66,
+    78.8
+   ],
+   "ranking_points_by_week": [
+    7.0,
+    2.0,
+    10.0,
+    8.0,
+    2.0,
+    4.0,
+    2.0,
+    6.0,
+    10.0,
+    9.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "cumulative_points_by_week": [
+    7.0,
+    9.0,
+    19.0,
+    27.0,
+    29.0,
+    33.0,
+    35.0,
+    41.0,
+    51.0,
+    60.0,
+    65.0,
+    70.0,
+    76.0
+   ],
+   "normalized_by_week": [
+    0.0,
+    -3.0,
+    0.0,
+    0.0,
+    -5.0,
+    -7.0,
+    -12.0,
+    -10.0,
+    -8.0,
+    -6.0,
+    -8.0,
+    -10.0,
+    -7.0
+   ],
+   "rank": 10,
+   "total_ranking_points": 76.0
+  },
+  {
    "team_id": 11,
    "team_name": "I am gay ",
    "team_abbrev": "GAY",
@@ -697,75 +766,6 @@
     -14.0,
     -18.0,
     -16.0,
-    -8.0
-   ],
-   "rank": 10,
-   "total_ranking_points": 75.0
-  },
-  {
-   "team_id": 12,
-   "team_name": "Remeber Bendel",
-   "team_abbrev": "BEND",
-   "abbrev": "BEND",
-   "owner": "Ben Mendel",
-   "scores_by_week": [
-    107.1,
-    66.54,
-    110.12,
-    115.58,
-    81.16,
-    84.02,
-    71.1,
-    100.28,
-    123.54,
-    125.52,
-    92.68,
-    93.66,
-    77.8
-   ],
-   "ranking_points_by_week": [
-    7.0,
-    2.0,
-    10.0,
-    8.0,
-    2.0,
-    4.0,
-    2.0,
-    6.0,
-    10.0,
-    9.0,
-    5.0,
-    5.0,
-    5.0
-   ],
-   "cumulative_points_by_week": [
-    7.0,
-    9.0,
-    19.0,
-    27.0,
-    29.0,
-    33.0,
-    35.0,
-    41.0,
-    51.0,
-    60.0,
-    65.0,
-    70.0,
-    75.0
-   ],
-   "normalized_by_week": [
-    0.0,
-    -3.0,
-    0.0,
-    0.0,
-    -5.0,
-    -7.0,
-    -12.0,
-    -10.0,
-    -8.0,
-    -6.0,
-    -8.0,
-    -10.0,
     -8.0
    ],
    "rank": 11,
@@ -11589,6 +11589,14 @@
      "score": 11.16
     },
     {
+     "name": "Texans TQB",
+     "pro_team": "HOU",
+     "fantasy_team": "JSN Derulo ",
+     "position": "QB",
+     "slot": "QB",
+     "score": 10.98
+    },
+    {
      "name": "Jaguars TQB",
      "pro_team": "JAX",
      "fantasy_team": "Walt's Warriors",
@@ -11701,14 +11709,6 @@
      "score": 8.0
     },
     {
-     "name": "Steelers D/ST",
-     "pro_team": "PIT",
-     "fantasy_team": "Walt's Warriors",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 8.0
-    },
-    {
      "name": "Mike Evans",
      "pro_team": "SF",
      "fantasy_team": "Bada Bing",
@@ -11730,6 +11730,14 @@
      "fantasy_team": "Walt's Warriors",
      "position": "WR",
      "slot": "WR",
+     "score": 6.0
+    },
+    {
+     "name": "Steelers D/ST",
+     "pro_team": "PIT",
+     "fantasy_team": "Walt's Warriors",
+     "position": "D/ST",
+     "slot": "D/ST",
      "score": 6.0
     },
     {
@@ -11755,6 +11763,14 @@
      "position": "WR",
      "slot": "WR",
      "score": 5.5
+    },
+    {
+     "name": "David Montgomery",
+     "pro_team": "HOU",
+     "fantasy_team": "Walt's Warriors",
+     "position": "RB",
+     "slot": "RB",
+     "score": 5.1
     },
     {
      "name": "Bills D/ST",
@@ -11837,14 +11853,6 @@
      "score": 4.5
     },
     {
-     "name": "Texans TQB",
-     "pro_team": "HOU",
-     "fantasy_team": "JSN Derulo ",
-     "position": "QB",
-     "slot": "QB",
-     "score": 4.38
-    },
-    {
      "name": "Austin Ekeler",
      "pro_team": "WSH",
      "fantasy_team": "Remeber Bendel",
@@ -11866,6 +11874,14 @@
      "fantasy_team": "Remeber Bendel",
      "position": "D/ST",
      "slot": "D/ST",
+     "score": 4.0
+    },
+    {
+     "name": "Ka'imi Fairbairn",
+     "pro_team": "HOU",
+     "fantasy_team": "Remeber Bendel",
+     "position": "K",
+     "slot": "K",
      "score": 4.0
     },
     {
@@ -11917,27 +11933,11 @@
      "score": 3.4
     },
     {
-     "name": "David Montgomery",
-     "pro_team": "HOU",
-     "fantasy_team": "Walt's Warriors",
-     "position": "RB",
-     "slot": "RB",
-     "score": 3.1
-    },
-    {
      "name": "Nico Collins",
      "pro_team": "HOU",
      "fantasy_team": "Remeber Bendel",
      "position": "WR",
      "slot": "WR",
-     "score": 3.0
-    },
-    {
-     "name": "Ka'imi Fairbairn",
-     "pro_team": "HOU",
-     "fantasy_team": "Remeber Bendel",
-     "position": "K",
-     "slot": "K",
      "score": 3.0
     },
     {
@@ -13482,7 +13482,7 @@
     "TE": 8.6,
     "FLEX": 12.8,
     "D/ST": 4.0,
-    "K": 3.0,
+    "K": 4.0,
     "QB": 0.0
    },
    "TMOG": {
@@ -13526,7 +13526,7 @@
     "RB": 15.1,
     "FLEX": -0.2,
     "D/ST": 8.0,
-    "QB": 4.38,
+    "QB": 10.98,
     "K": 8.0,
     "TE": 0.0
    },
@@ -13540,11 +13540,11 @@
     "RB": 26.0
    },
    "WALT": {
-    "RB": 12.5,
+    "RB": 14.5,
     "WR": 10.8,
     "QB": 10.56,
     "TE": 15.2,
-    "D/ST": 8.0,
+    "D/ST": 6.0,
     "FLEX": 3.4,
     "K": 0.0
    },
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-07T03:00:25+00:00",
+  "updated_at": "2026-12-07T03:10:20+00:00",
   "teams": {
    "SWSH": {
     "score": 71.68,
@@ -13879,8 +13879,8 @@
     ]
    },
    "BEND": {
-    "score": 77.8,
-    "projected": 106.39,
+    "score": 78.8,
+    "projected": 105.34,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13954,7 +13954,7 @@
       "slot": "K",
       "pro_team": "HOU",
       "opponent": "PIT",
-      "points": 3.0,
+      "points": 4.0,
       "projected": 8.27,
       "status": "live",
       "kickoff": 1796606400000
@@ -14404,8 +14404,8 @@
     ]
    },
    "BW": {
-    "score": 62.98,
-    "projected": 116.46,
+    "score": 69.58,
+    "projected": 121.0,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14479,7 +14479,7 @@
       "slot": "QB",
       "pro_team": "HOU",
       "opponent": "None",
-      "points": 4.38,
+      "points": 10.98,
       "projected": 15.19,
       "status": "live",
       "kickoff": 1796606400000
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 60.46,
-    "projected": 72.83,
+    "projected": 72.92,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -14667,7 +14667,7 @@
       "slot": "D/ST",
       "pro_team": "PIT",
       "opponent": "HOU",
-      "points": 8.0,
+      "points": 6.0,
       "projected": 7.27,
       "status": "live",
       "kickoff": 1796606400000
@@ -14700,7 +14700,7 @@
       "slot": "RB",
       "pro_team": "HOU",
       "opponent": "PIT",
-      "points": 3.1,
+      "points": 5.1,
       "projected": 8.2,
       "status": "live",
       "kickoff": 1796606400000
@@ -15857,6 +15857,23 @@
      "SW": 89.5,
      "Naug": 129.06,
      "BW": 62.98,
+     "MBJG": 93.76,
+     "WALT": 60.46,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-07T03:10:20+00:00",
+    "scores": {
+     "SWSH": 71.68,
+     "SACK": 75.36,
+     "GAY": 94.82,
+     "BEND": 78.8,
+     "TMOG": 84.16,
+     "CJ": 89.9,
+     "SW": 89.5,
+     "Naug": 129.06,
+     "BW": 69.58,
      "MBJG": 93.76,
      "WALT": 60.46,
      "BING": 78.0
