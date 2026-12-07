@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-07 02:30:19 UTC",
-  "last_updated": "2026-12-07T02:30:19.033213+00:00"
+  "updated_at": "2026-12-07 02:40:17 UTC",
+  "last_updated": "2026-12-07T02:40:17.358175+00:00"
  },
  "teams": [
   {
@@ -76,7 +76,7 @@
     17.0,
     19.0,
     22.0,
-    30.0
+    29.0
    ],
    "rank": 1,
    "total_ranking_points": 112.0
@@ -145,7 +145,7 @@
     4.0,
     9.0,
     13.0,
-    20.0
+    19.0
    ],
    "rank": 2,
    "total_ranking_points": 102.0
@@ -214,7 +214,7 @@
     -5.0,
     -2.0,
     3.0,
-    9.0
+    8.0
    ],
    "rank": 3,
    "total_ranking_points": 91.0
@@ -283,7 +283,7 @@
     12.0,
     11.0,
     5.0,
-    7.0
+    6.0
    ],
    "rank": 4,
    "total_ranking_points": 89.0
@@ -352,7 +352,7 @@
     0.0,
     1.0,
     0.0,
-    3.0
+    2.0
    ],
    "rank": 5,
    "total_ranking_points": 85.0
@@ -391,7 +391,7 @@
     6.0,
     7.0,
     8.0,
-    1.0
+    2.0
    ],
    "cumulative_points_by_week": [
     4.0,
@@ -406,7 +406,7 @@
     66.0,
     73.0,
     81.0,
-    82.0
+    83.0
    ],
    "normalized_by_week": [
     -3.0,
@@ -424,7 +424,7 @@
     0.0
    ],
    "rank": 6,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 83.0
   },
   {
    "team_id": 4,
@@ -490,79 +490,10 @@
     2.0,
     -1.0,
     -1.0,
-    0.0
+    -1.0
    ],
    "rank": 7,
    "total_ranking_points": 82.0
-  },
-  {
-   "team_id": 9,
-   "team_name": "Walt's Warriors",
-   "team_abbrev": "WALT",
-   "abbrev": "WALT",
-   "owner": "Matthew  Walter",
-   "scores_by_week": [
-    136.0,
-    55.66,
-    82.28,
-    121.48,
-    142.54,
-    122.24,
-    119.08,
-    99.52,
-    106.08,
-    99.28,
-    83.74,
-    88.32,
-    64.16
-   ],
-   "ranking_points_by_week": [
-    12.0,
-    1.0,
-    2.0,
-    10.0,
-    10.0,
-    11.0,
-    10.0,
-    5.0,
-    8.0,
-    3.0,
-    1.0,
-    3.0,
-    2.0
-   ],
-   "cumulative_points_by_week": [
-    12.0,
-    13.0,
-    15.0,
-    25.0,
-    35.0,
-    46.0,
-    56.0,
-    61.0,
-    69.0,
-    72.0,
-    73.0,
-    76.0,
-    78.0
-   ],
-   "normalized_by_week": [
-    5.0,
-    1.0,
-    -4.0,
-    -2.0,
-    1.0,
-    6.0,
-    9.0,
-    10.0,
-    10.0,
-    6.0,
-    0.0,
-    -4.0,
-    -4.0
-   ],
-   "rank": 8,
-   "total_ranking_points": 78.0
   },
   {
    "team_id": 6,
@@ -628,7 +559,76 @@
     -16.0,
     -12.0,
     -15.0,
-    -5.0
+    -6.0
+   ],
+   "rank": 8,
+   "total_ranking_points": 77.0
+  },
+  {
+   "team_id": 9,
+   "team_name": "Walt's Warriors",
+   "team_abbrev": "WALT",
+   "abbrev": "WALT",
+   "owner": "Matthew  Walter",
+   "scores_by_week": [
+    136.0,
+    55.66,
+    82.28,
+    121.48,
+    142.54,
+    122.24,
+    119.08,
+    99.52,
+    106.08,
+    99.28,
+    83.74,
+    88.32,
+    60.16
+   ],
+   "ranking_points_by_week": [
+    12.0,
+    1.0,
+    2.0,
+    10.0,
+    10.0,
+    11.0,
+    10.0,
+    5.0,
+    8.0,
+    3.0,
+    1.0,
+    3.0,
+    1.0
+   ],
+   "cumulative_points_by_week": [
+    12.0,
+    13.0,
+    15.0,
+    25.0,
+    35.0,
+    46.0,
+    56.0,
+    61.0,
+    69.0,
+    72.0,
+    73.0,
+    76.0,
+    77.0
+   ],
+   "normalized_by_week": [
+    5.0,
+    1.0,
+    -4.0,
+    -2.0,
+    1.0,
+    6.0,
+    9.0,
+    10.0,
+    10.0,
+    6.0,
+    0.0,
+    -4.0,
+    -6.0
    ],
    "rank": 9,
    "total_ranking_points": 77.0
@@ -652,7 +652,7 @@
     125.52,
     92.68,
     93.66,
-    80.8
+    83.8
    ],
    "ranking_points_by_week": [
     7.0,
@@ -697,7 +697,7 @@
     -6.0,
     -8.0,
     -10.0,
-    -6.0
+    -7.0
    ],
    "rank": 10,
    "total_ranking_points": 76.0
@@ -766,7 +766,7 @@
     -14.0,
     -18.0,
     -16.0,
-    -7.0
+    -8.0
    ],
    "rank": 11,
    "total_ranking_points": 75.0
@@ -835,7 +835,7 @@
     -12.0,
     -17.0,
     -22.0,
-    -17.0
+    -18.0
    ],
    "rank": 12,
    "total_ranking_points": 65.0
@@ -11541,14 +11541,6 @@
      "score": 12.0
     },
     {
-     "name": "Steelers D/ST",
-     "pro_team": "PIT",
-     "fantasy_team": "Walt's Warriors",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 12.0
-    },
-    {
      "name": "Trey McBride",
      "pro_team": "ARI",
      "fantasy_team": "The Lizard Kings",
@@ -11714,6 +11706,14 @@
      "fantasy_team": "JSN Derulo ",
      "position": "K",
      "slot": "K",
+     "score": 8.0
+    },
+    {
+     "name": "Steelers D/ST",
+     "pro_team": "PIT",
+     "fantasy_team": "Walt's Warriors",
+     "position": "D/ST",
+     "slot": "D/ST",
      "score": 8.0
     },
     {
@@ -11925,6 +11925,14 @@
      "score": 3.0
     },
     {
+     "name": "Ka'imi Fairbairn",
+     "pro_team": "HOU",
+     "fantasy_team": "Remeber Bendel",
+     "position": "K",
+     "slot": "K",
+     "score": 3.0
+    },
+    {
      "name": "Cam Little",
      "pro_team": "JAX",
      "fantasy_team": "The Lizard Kings",
@@ -12018,14 +12026,6 @@
      "fantasy_team": "I am gay ",
      "position": "D/ST",
      "slot": "D/ST",
-     "score": 0.0
-    },
-    {
-     "name": "Ka'imi Fairbairn",
-     "pro_team": "HOU",
-     "fantasy_team": "Remeber Bendel",
-     "position": "K",
-     "slot": "K",
      "score": 0.0
     },
     {
@@ -13482,7 +13482,7 @@
     "TE": 8.6,
     "FLEX": 12.8,
     "D/ST": 10.0,
-    "K": 0.0,
+    "K": 3.0,
     "QB": 0.0
    },
    "TMOG": {
@@ -13544,7 +13544,7 @@
     "WR": 10.8,
     "QB": 10.56,
     "TE": 15.2,
-    "D/ST": 12.0,
+    "D/ST": 8.0,
     "FLEX": 3.4,
     "K": 0.0
    },
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-07T02:30:19+00:00",
+  "updated_at": "2026-12-07T02:40:17+00:00",
   "teams": {
    "SWSH": {
     "score": 71.68,
@@ -13879,8 +13879,8 @@
     ]
    },
    "BEND": {
-    "score": 80.8,
-    "projected": 106.95,
+    "score": 83.8,
+    "projected": 109.69,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13954,7 +13954,7 @@
       "slot": "K",
       "pro_team": "HOU",
       "opponent": "PIT",
-      "points": 0.0,
+      "points": 3.0,
       "projected": 8.27,
       "status": "live",
       "kickoff": 1796606400000
@@ -14405,7 +14405,7 @@
    },
    "BW": {
     "score": 63.08,
-    "projected": 117.26,
+    "projected": 116.89,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14614,8 +14614,8 @@
     ]
    },
    "WALT": {
-    "score": 64.16,
-    "projected": 74.68,
+    "score": 60.16,
+    "projected": 72.64,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -14667,7 +14667,7 @@
       "slot": "D/ST",
       "pro_team": "PIT",
       "opponent": "HOU",
-      "points": 12.0,
+      "points": 8.0,
       "projected": 7.27,
       "status": "live",
       "kickoff": 1796606400000
@@ -15808,6 +15808,23 @@
      "BW": 63.08,
      "MBJG": 93.76,
      "WALT": 64.16,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-07T02:40:17+00:00",
+    "scores": {
+     "SWSH": 71.68,
+     "SACK": 75.36,
+     "GAY": 94.82,
+     "BEND": 83.8,
+     "TMOG": 84.16,
+     "CJ": 89.9,
+     "SW": 89.5,
+     "Naug": 129.06,
+     "BW": 63.08,
+     "MBJG": 93.76,
+     "WALT": 60.16,
      "BING": 78.0
     }
    }
