@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-07 02:20:19 UTC",
-  "last_updated": "2026-12-07T02:20:19.083823+00:00"
+  "updated_at": "2026-12-07 02:30:19 UTC",
+  "last_updated": "2026-12-07T02:30:19.033213+00:00"
  },
  "teams": [
   {
@@ -376,7 +376,7 @@
     107.84,
     103.26,
     126.44,
-    60.84
+    63.08
    ],
    "ranking_points_by_week": [
     4.0,
@@ -652,7 +652,7 @@
     125.52,
     92.68,
     93.66,
-    79.3
+    80.8
    ],
    "ranking_points_by_week": [
     7.0,
@@ -11845,6 +11845,14 @@
      "score": 4.5
     },
     {
+     "name": "Texans TQB",
+     "pro_team": "HOU",
+     "fantasy_team": "JSN Derulo ",
+     "position": "QB",
+     "slot": "QB",
+     "score": 4.48
+    },
+    {
      "name": "Austin Ekeler",
      "pro_team": "WSH",
      "fantasy_team": "Remeber Bendel",
@@ -11909,6 +11917,14 @@
      "score": 3.4
     },
     {
+     "name": "Nico Collins",
+     "pro_team": "HOU",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "slot": "WR",
+     "score": 3.0
+    },
+    {
      "name": "Cam Little",
      "pro_team": "JAX",
      "fantasy_team": "The Lizard Kings",
@@ -11949,14 +11965,6 @@
      "score": 2.5
     },
     {
-     "name": "Texans TQB",
-     "pro_team": "HOU",
-     "fantasy_team": "JSN Derulo ",
-     "position": "QB",
-     "slot": "QB",
-     "score": 2.24
-    },
-    {
      "name": "Chig Okonkwo",
      "pro_team": "WSH",
      "fantasy_team": "Team Made of Glass",
@@ -11971,14 +11979,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 2.0
-    },
-    {
-     "name": "Nico Collins",
-     "pro_team": "HOU",
-     "fantasy_team": "Remeber Bendel",
-     "position": "WR",
-     "slot": "WR",
-     "score": 1.5
     },
     {
      "name": "Jalen Coker",
@@ -13478,7 +13478,7 @@
    },
    "BEND": {
     "RB": 26.5,
-    "WR": 21.4,
+    "WR": 22.9,
     "TE": 8.6,
     "FLEX": 12.8,
     "D/ST": 10.0,
@@ -13526,7 +13526,7 @@
     "RB": 15.1,
     "FLEX": -0.2,
     "D/ST": 8.0,
-    "QB": 2.24,
+    "QB": 4.48,
     "K": 8.0,
     "TE": 0.0
    },
@@ -13561,7 +13561,7 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-07T02:20:19+00:00",
+  "updated_at": "2026-12-07T02:30:19+00:00",
   "teams": {
    "SWSH": {
     "score": 71.68,
@@ -13879,8 +13879,8 @@
     ]
    },
    "BEND": {
-    "score": 79.3,
-    "projected": 107.21,
+    "score": 80.8,
+    "projected": 106.95,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13899,7 +13899,7 @@
       "slot": "WR",
       "pro_team": "HOU",
       "opponent": "PIT",
-      "points": 1.5,
+      "points": 3.0,
       "projected": 10.31,
       "status": "live",
       "kickoff": 1796606400000
@@ -14404,8 +14404,8 @@
     ]
    },
    "BW": {
-    "score": 60.84,
-    "projected": 117.46,
+    "score": 63.08,
+    "projected": 117.26,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14479,7 +14479,7 @@
       "slot": "QB",
       "pro_team": "HOU",
       "opponent": "None",
-      "points": 2.24,
+      "points": 4.48,
       "projected": 15.19,
       "status": "live",
       "kickoff": 1796606400000
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 64.16,
-    "projected": 75.06,
+    "projected": 74.68,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -15789,6 +15789,23 @@
      "SW": 89.5,
      "Naug": 129.06,
      "BW": 60.84,
+     "MBJG": 93.76,
+     "WALT": 64.16,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-07T02:30:19+00:00",
+    "scores": {
+     "SWSH": 71.68,
+     "SACK": 75.36,
+     "GAY": 94.82,
+     "BEND": 80.8,
+     "TMOG": 84.16,
+     "CJ": 89.9,
+     "SW": 89.5,
+     "Naug": 129.06,
+     "BW": 63.08,
      "MBJG": 93.76,
      "WALT": 64.16,
      "BING": 78.0
