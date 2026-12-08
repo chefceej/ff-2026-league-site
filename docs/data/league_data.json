@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-08 03:30:20 UTC",
-  "last_updated": "2026-12-08T03:30:20.684297+00:00"
+  "updated_at": "2026-12-08 03:40:20 UTC",
+  "last_updated": "2026-12-08T03:40:20.572823+00:00"
  },
  "teams": [
   {
@@ -31,7 +31,7 @@
     138.72,
     110.26,
     139.02,
-    117.96
+    119.26
    ],
    "ranking_points_by_week": [
     5.0,
@@ -583,7 +583,7 @@
     99.28,
     83.74,
     88.32,
-    68.26
+    71.26
    ],
    "ranking_points_by_week": [
     12.0,
@@ -11298,7 +11298,7 @@
      "fantasy_team": "The Lizard Kings",
      "position": "RB",
      "slot": "FLEX",
-     "score": 24.2
+     "score": 25.5
     },
     {
      "name": "Packers TQB",
@@ -11685,6 +11685,14 @@
      "score": 9.0
     },
     {
+     "name": "Jason Myers",
+     "pro_team": "SEA",
+     "fantasy_team": "Walt's Warriors",
+     "position": "K",
+     "slot": "K",
+     "score": 9.0
+    },
+    {
      "name": "Cowboys TQB",
      "pro_team": "DAL",
      "fantasy_team": "Rock Hard Rhinos ",
@@ -11802,14 +11810,6 @@
      "fantasy_team": "Walt's Warriors",
      "position": "WR",
      "slot": "WR",
-     "score": 6.0
-    },
-    {
-     "name": "Jason Myers",
-     "pro_team": "SEA",
-     "fantasy_team": "Walt's Warriors",
-     "position": "K",
-     "slot": "K",
      "score": 6.0
     },
     {
@@ -13535,7 +13535,7 @@
     "WR": 24.1,
     "K": 3.0,
     "D/ST": 5.0,
-    "FLEX": 24.2,
+    "FLEX": 25.5,
     "QB": 23.76,
     "RB": 26.0
    },
@@ -13546,7 +13546,7 @@
     "TE": 15.2,
     "D/ST": 7.0,
     "FLEX": 3.4,
-    "K": 6.0
+    "K": 9.0
    },
    "BING": {
     "FLEX": 4.9,
@@ -13561,11 +13561,11 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-08T03:30:20+00:00",
+  "updated_at": "2026-12-08T03:40:20+00:00",
   "teams": {
    "SWSH": {
     "score": 74.38,
-    "projected": 75.92,
+    "projected": 75.33,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -13775,7 +13775,7 @@
    },
    "GAY": {
     "score": 104.82,
-    "projected": 103.85,
+    "projected": 104.22,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -13880,7 +13880,7 @@
    },
    "BEND": {
     "score": 87.08,
-    "projected": 91.07,
+    "projected": 89.55,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14090,7 +14090,7 @@
    },
    "CJ": {
     "score": 93.7,
-    "projected": 96.43,
+    "projected": 95.39,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14195,7 +14195,7 @@
    },
    "SW": {
     "score": 116.84,
-    "projected": 124.45,
+    "projected": 121.54,
     "starters": [
      {
       "name": "CeeDee Lamb",
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 133.06,
-    "projected": 135.36,
+    "projected": 134.48,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14405,7 +14405,7 @@
    },
    "BW": {
     "score": 93.92,
-    "projected": 103.47,
+    "projected": 99.81,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14509,7 +14509,7 @@
     ]
    },
    "MBJG": {
-    "score": 117.96,
+    "score": 119.26,
     "projected": 121.35,
     "starters": [
      {
@@ -14562,7 +14562,7 @@
       "slot": "FLEX",
       "pro_team": "SEA",
       "opponent": "DAL",
-      "points": 24.2,
+      "points": 25.5,
       "projected": 15.17,
       "status": "live",
       "kickoff": 1796692500000
@@ -14614,8 +14614,8 @@
     ]
    },
    "WALT": {
-    "score": 68.26,
-    "projected": 70.21,
+    "score": 71.26,
+    "projected": 72.46,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -14711,7 +14711,7 @@
       "slot": "K",
       "pro_team": "SEA",
       "opponent": "DAL",
-      "points": 6.0,
+      "points": 9.0,
       "projected": 8.71,
       "status": "live",
       "kickoff": 1796692500000
@@ -16165,6 +16165,23 @@
      "BW": 93.92,
      "MBJG": 117.96,
      "WALT": 68.26,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-08T03:40:20+00:00",
+    "scores": {
+     "SWSH": 74.38,
+     "SACK": 75.36,
+     "GAY": 104.82,
+     "BEND": 87.08,
+     "TMOG": 84.16,
+     "CJ": 93.7,
+     "SW": 116.84,
+     "Naug": 133.06,
+     "BW": 93.92,
+     "MBJG": 119.26,
+     "WALT": 71.26,
      "BING": 78.0
     }
    }
