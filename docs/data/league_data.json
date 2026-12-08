@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-08 04:40:18 UTC",
-  "last_updated": "2026-12-08T04:40:18.898689+00:00"
+  "updated_at": "2026-12-08 04:50:18 UTC",
+  "last_updated": "2026-12-08T04:50:18.803846+00:00"
  },
  "teams": [
   {
@@ -376,7 +376,7 @@
     131.76,
     106.56,
     120.3,
-    78.0
+    76.0
    ],
    "ranking_points_by_week": [
     10.0,
@@ -11821,14 +11821,6 @@
      "score": 6.0
     },
     {
-     "name": "Cardinals D/ST",
-     "pro_team": "ARI",
-     "fantasy_team": "Bada Bing",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 6.0
-    },
-    {
      "name": "Kyle Pitts Sr.",
      "pro_team": "ATL",
      "fantasy_team": "Rock Hard Rhinos ",
@@ -11968,6 +11960,14 @@
      "name": "Bengals D/ST",
      "pro_team": "CIN",
      "fantasy_team": "The Garbage Dump",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 4.0
+    },
+    {
+     "name": "Cardinals D/ST",
+     "pro_team": "ARI",
+     "fantasy_team": "Bada Bing",
      "position": "D/ST",
      "slot": "D/ST",
      "score": 4.0
@@ -13555,13 +13555,13 @@
     "RB": 22.6,
     "TE": 8.8,
     "K": 7.0,
-    "D/ST": 6.0
+    "D/ST": 4.0
    }
   }
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-08T04:40:18+00:00",
+  "updated_at": "2026-12-08T04:50:18+00:00",
   "teams": {
    "SWSH": {
     "score": 74.38,
@@ -13641,7 +13641,7 @@
       "opponent": "DAL",
       "points": 1.7,
       "projected": 6.87,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -13829,7 +13829,7 @@
       "opponent": "DAL",
       "points": 12.0,
       "projected": 5.68,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -13967,7 +13967,7 @@
       "opponent": "None",
       "points": 6.28,
       "projected": 17.86,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14111,7 +14111,7 @@
       "opponent": "SEA",
       "points": 3.8,
       "projected": 12.22,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14205,7 +14205,7 @@
       "opponent": "SEA",
       "points": 18.4,
       "projected": 16.75,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14249,7 +14249,7 @@
       "opponent": "None",
       "points": 8.62,
       "projected": 17.27,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14354,7 +14354,7 @@
       "opponent": "SEA",
       "points": 4.0,
       "projected": 10.27,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14415,7 +14415,7 @@
       "opponent": "DAL",
       "points": 4.2,
       "projected": 20.97,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14426,7 +14426,7 @@
       "opponent": "SEA",
       "points": 6.1,
       "projected": 13.73,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14503,7 +14503,7 @@
       "opponent": "DAL",
       "points": 16.1,
       "projected": 7.98,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      }
     ]
@@ -14564,7 +14564,7 @@
       "opponent": "DAL",
       "points": 25.5,
       "projected": 15.17,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      },
      {
@@ -14713,14 +14713,14 @@
       "opponent": "DAL",
       "points": 13.0,
       "projected": 8.71,
-      "status": "live",
+      "status": "final",
       "kickoff": 1796692500000
      }
     ]
    },
    "BING": {
-    "score": 78.0,
-    "projected": 78.0,
+    "score": 76.0,
+    "projected": 76.0,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -14816,7 +14816,7 @@
       "slot": "D/ST",
       "pro_team": "ARI",
       "opponent": "PHI",
-      "points": 6.0,
+      "points": 4.0,
       "projected": 7.27,
       "status": "final",
       "kickoff": 1796591100000
@@ -16234,6 +16234,23 @@
      "MBJG": 119.26,
      "WALT": 75.26,
      "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-08T04:50:18+00:00",
+    "scores": {
+     "SWSH": 74.38,
+     "SACK": 75.36,
+     "GAY": 106.82,
+     "BEND": 87.08,
+     "TMOG": 84.16,
+     "CJ": 93.7,
+     "SW": 116.52,
+     "Naug": 133.06,
+     "BW": 96.82,
+     "MBJG": 119.26,
+     "WALT": 75.26,
+     "BING": 76.0
     }
    }
   ]
