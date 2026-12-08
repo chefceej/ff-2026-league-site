@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-08 02:20:20 UTC",
-  "last_updated": "2026-12-08T02:20:20.485443+00:00"
+  "updated_at": "2026-12-08 02:30:27 UTC",
+  "last_updated": "2026-12-08T02:30:27.531945+00:00"
  },
  "teams": [
   {
@@ -220,6 +220,75 @@
    "total_ranking_points": 94.0
   },
   {
+   "team_id": 3,
+   "team_name": "JSN Derulo ",
+   "team_abbrev": "BW",
+   "abbrev": "BW",
+   "owner": "Brian Wilson",
+   "scores_by_week": [
+    98.86,
+    99.9,
+    107.1,
+    118.0,
+    88.24,
+    128.08,
+    126.22,
+    68.24,
+    84.5,
+    107.84,
+    103.26,
+    126.44,
+    90.62
+   ],
+   "ranking_points_by_week": [
+    4.0,
+    7.0,
+    8.0,
+    9.0,
+    3.0,
+    12.0,
+    12.0,
+    3.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0,
+    7.0
+   ],
+   "cumulative_points_by_week": [
+    4.0,
+    11.0,
+    19.0,
+    28.0,
+    31.0,
+    43.0,
+    55.0,
+    58.0,
+    60.0,
+    66.0,
+    73.0,
+    81.0,
+    88.0
+   ],
+   "normalized_by_week": [
+    -3.0,
+    -1.0,
+    0.0,
+    1.0,
+    -3.0,
+    3.0,
+    8.0,
+    7.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    4.0
+   ],
+   "rank": 4,
+   "total_ranking_points": 88.0
+  },
+  {
    "team_id": 10,
    "team_name": "Charmin Ultra Soft D0ng",
    "team_abbrev": "SACK",
@@ -285,77 +354,8 @@
     5.0,
     4.0
    ],
-   "rank": 4,
-   "total_ranking_points": 88.0
-  },
-  {
-   "team_id": 3,
-   "team_name": "JSN Derulo ",
-   "team_abbrev": "BW",
-   "abbrev": "BW",
-   "owner": "Brian Wilson",
-   "scores_by_week": [
-    98.86,
-    99.9,
-    107.1,
-    118.0,
-    88.24,
-    128.08,
-    126.22,
-    68.24,
-    84.5,
-    107.84,
-    103.26,
-    126.44,
-    84.42
-   ],
-   "ranking_points_by_week": [
-    4.0,
-    7.0,
-    8.0,
-    9.0,
-    3.0,
-    12.0,
-    12.0,
-    3.0,
-    2.0,
-    6.0,
-    7.0,
-    8.0,
-    6.0
-   ],
-   "cumulative_points_by_week": [
-    4.0,
-    11.0,
-    19.0,
-    28.0,
-    31.0,
-    43.0,
-    55.0,
-    58.0,
-    60.0,
-    66.0,
-    73.0,
-    81.0,
-    87.0
-   ],
-   "normalized_by_week": [
-    -3.0,
-    -1.0,
-    0.0,
-    1.0,
-    -3.0,
-    3.0,
-    8.0,
-    7.0,
-    1.0,
-    0.0,
-    0.0,
-    1.0,
-    3.0
-   ],
    "rank": 5,
-   "total_ranking_points": 87.0
+   "total_ranking_points": 88.0
   },
   {
    "team_id": 8,
@@ -667,7 +667,7 @@
     9.0,
     5.0,
     5.0,
-    7.0
+    6.0
    ],
    "cumulative_points_by_week": [
     7.0,
@@ -682,7 +682,7 @@
     60.0,
     65.0,
     70.0,
-    77.0
+    76.0
    ],
    "normalized_by_week": [
     0.0,
@@ -697,10 +697,10 @@
     -6.0,
     -8.0,
     -10.0,
-    -7.0
+    -8.0
    ],
    "rank": 10,
-   "total_ranking_points": 77.0
+   "total_ranking_points": 76.0
   },
   {
    "team_id": 11,
@@ -11437,6 +11437,14 @@
      "score": 17.4
     },
     {
+     "name": "AJ Barner",
+     "pro_team": "SEA",
+     "fantasy_team": "JSN Derulo ",
+     "position": "TE",
+     "slot": "TE",
+     "score": 16.1
+    },
+    {
      "name": "Aaron Jones Sr.",
      "pro_team": "MIN",
      "fantasy_team": "Team Made of Glass",
@@ -11634,14 +11642,6 @@
      "fantasy_team": "Team Made of Glass",
      "position": "D/ST",
      "slot": "D/ST",
-     "score": 10.0
-    },
-    {
-     "name": "AJ Barner",
-     "pro_team": "SEA",
-     "fantasy_team": "JSN Derulo ",
-     "position": "TE",
-     "slot": "TE",
      "score": 10.0
     },
     {
@@ -12013,6 +12013,14 @@
      "score": 3.0
     },
     {
+     "name": "Javonte Williams",
+     "pro_team": "DAL",
+     "fantasy_team": "JSN Derulo ",
+     "position": "RB",
+     "slot": "RB",
+     "score": 2.8
+    },
+    {
      "name": "Chris Rodriguez Jr.",
      "pro_team": "JAX",
      "fantasy_team": "Swishington Football Team",
@@ -12026,14 +12034,6 @@
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "TE",
      "slot": "TE",
-     "score": 2.7
-    },
-    {
-     "name": "Javonte Williams",
-     "pro_team": "DAL",
-     "fantasy_team": "JSN Derulo ",
-     "position": "RB",
-     "slot": "RB",
      "score": 2.7
     },
     {
@@ -13523,12 +13523,12 @@
    },
    "BW": {
     "WR": 29.0,
-    "RB": 17.8,
+    "RB": 17.9,
     "FLEX": -0.2,
     "D/ST": 8.0,
     "QB": 11.82,
     "K": 8.0,
-    "TE": 10.0
+    "TE": 16.1
    },
    "MBJG": {
     "TE": 11.9,
@@ -13561,11 +13561,11 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-08T02:20:20+00:00",
+  "updated_at": "2026-12-08T02:30:27+00:00",
   "teams": {
    "SWSH": {
     "score": 74.38,
-    "projected": 78.41,
+    "projected": 78.19,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -13775,7 +13775,7 @@
    },
    "GAY": {
     "score": 101.82,
-    "projected": 101.05,
+    "projected": 101.09,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -13880,7 +13880,7 @@
    },
    "BEND": {
     "score": 84.84,
-    "projected": 95.3,
+    "projected": 94.73,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14090,7 +14090,7 @@
    },
    "CJ": {
     "score": 91.0,
-    "projected": 98.16,
+    "projected": 97.77,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14195,7 +14195,7 @@
    },
    "SW": {
     "score": 113.56,
-    "projected": 133.49,
+    "projected": 132.39,
     "starters": [
      {
       "name": "CeeDee Lamb",
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 133.06,
-    "projected": 139.07,
+    "projected": 138.74,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14404,8 +14404,8 @@
     ]
    },
    "BW": {
-    "score": 84.42,
-    "projected": 109.42,
+    "score": 90.62,
+    "projected": 114.25,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14424,7 +14424,7 @@
       "slot": "RB",
       "pro_team": "DAL",
       "opponent": "SEA",
-      "points": 2.7,
+      "points": 2.8,
       "projected": 13.73,
       "status": "live",
       "kickoff": 1796692500000
@@ -14501,7 +14501,7 @@
       "slot": "TE",
       "pro_team": "SEA",
       "opponent": "DAL",
-      "points": 10.0,
+      "points": 16.1,
       "projected": 7.98,
       "status": "live",
       "kickoff": 1796692500000
@@ -14510,7 +14510,7 @@
    },
    "MBJG": {
     "score": 112.86,
-    "projected": 121.75,
+    "projected": 121.26,
     "starters": [
      {
       "name": "Trey McBride",
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 65.26,
-    "projected": 70.36,
+    "projected": 70.08,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -16061,6 +16061,23 @@
      "SW": 113.56,
      "Naug": 133.06,
      "BW": 84.42,
+     "MBJG": 112.86,
+     "WALT": 65.26,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-08T02:30:27+00:00",
+    "scores": {
+     "SWSH": 74.38,
+     "SACK": 75.36,
+     "GAY": 101.82,
+     "BEND": 84.84,
+     "TMOG": 84.16,
+     "CJ": 91.0,
+     "SW": 113.56,
+     "Naug": 133.06,
+     "BW": 90.62,
      "MBJG": 112.86,
      "WALT": 65.26,
      "BING": 78.0
