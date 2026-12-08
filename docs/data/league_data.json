@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-08 02:30:27 UTC",
-  "last_updated": "2026-12-08T02:30:27.531945+00:00"
+  "updated_at": "2026-12-08 02:40:18 UTC",
+  "last_updated": "2026-12-08T02:40:18.814156+00:00"
  },
  "teams": [
   {
@@ -31,7 +31,7 @@
     138.72,
     110.26,
     139.02,
-    112.86
+    117.16
    ],
    "ranking_points_by_week": [
     5.0,
@@ -46,7 +46,7 @@
     12.0,
     9.0,
     10.0,
-    10.0
+    11.0
    ],
    "cumulative_points_by_week": [
     5.0,
@@ -61,7 +61,7 @@
     83.0,
     92.0,
     102.0,
-    112.0
+    113.0
    ],
    "normalized_by_week": [
     -2.0,
@@ -76,10 +76,10 @@
     17.0,
     19.0,
     22.0,
-    28.0
+    29.0
    ],
    "rank": 1,
-   "total_ranking_points": 112.0
+   "total_ranking_points": 113.0
   },
   {
    "team_id": 2,
@@ -184,7 +184,7 @@
     4.0,
     10.0,
     12.0,
-    11.0
+    10.0
    ],
    "cumulative_points_by_week": [
     9.0,
@@ -199,7 +199,7 @@
     61.0,
     71.0,
     83.0,
-    94.0
+    93.0
    ],
    "normalized_by_week": [
     2.0,
@@ -214,10 +214,10 @@
     -5.0,
     -2.0,
     3.0,
-    10.0
+    9.0
    ],
    "rank": 3,
-   "total_ranking_points": 94.0
+   "total_ranking_points": 93.0
   },
   {
    "team_id": 3,
@@ -11301,6 +11301,14 @@
      "score": 23.76
     },
     {
+     "name": "Zach Charbonnet",
+     "pro_team": "SEA",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "slot": "FLEX",
+     "score": 23.4
+    },
+    {
      "name": "Saquon Barkley",
      "pro_team": "PHI",
      "fantasy_team": "The Garbage Dump",
@@ -11387,14 +11395,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 19.3
-    },
-    {
-     "name": "Zach Charbonnet",
-     "pro_team": "SEA",
-     "fantasy_team": "The Lizard Kings",
-     "position": "RB",
-     "slot": "FLEX",
-     "score": 19.1
     },
     {
      "name": "Drake London",
@@ -13535,7 +13535,7 @@
     "WR": 24.1,
     "K": 3.0,
     "D/ST": 5.0,
-    "FLEX": 19.1,
+    "FLEX": 23.4,
     "QB": 23.76,
     "RB": 26.0
    },
@@ -13561,11 +13561,11 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-08T02:30:27+00:00",
+  "updated_at": "2026-12-08T02:40:18+00:00",
   "teams": {
    "SWSH": {
     "score": 74.38,
-    "projected": 78.19,
+    "projected": 77.93,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -13775,7 +13775,7 @@
    },
    "GAY": {
     "score": 101.82,
-    "projected": 101.09,
+    "projected": 101.14,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -13880,7 +13880,7 @@
    },
    "BEND": {
     "score": 84.84,
-    "projected": 94.73,
+    "projected": 94.05,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14090,7 +14090,7 @@
    },
    "CJ": {
     "score": 91.0,
-    "projected": 97.77,
+    "projected": 97.31,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14195,7 +14195,7 @@
    },
    "SW": {
     "score": 113.56,
-    "projected": 132.39,
+    "projected": 131.11,
     "starters": [
      {
       "name": "CeeDee Lamb",
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 133.06,
-    "projected": 138.74,
+    "projected": 138.36,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14405,7 +14405,7 @@
    },
    "BW": {
     "score": 90.62,
-    "projected": 114.25,
+    "projected": 112.64,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14509,8 +14509,8 @@
     ]
    },
    "MBJG": {
-    "score": 112.86,
-    "projected": 121.26,
+    "score": 117.16,
+    "projected": 124.99,
     "starters": [
      {
       "name": "Trey McBride",
@@ -14562,7 +14562,7 @@
       "slot": "FLEX",
       "pro_team": "SEA",
       "opponent": "DAL",
-      "points": 19.1,
+      "points": 23.4,
       "projected": 15.17,
       "status": "live",
       "kickoff": 1796692500000
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 65.26,
-    "projected": 70.08,
+    "projected": 69.75,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -16079,6 +16079,23 @@
      "Naug": 133.06,
      "BW": 90.62,
      "MBJG": 112.86,
+     "WALT": 65.26,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-08T02:40:18+00:00",
+    "scores": {
+     "SWSH": 74.38,
+     "SACK": 75.36,
+     "GAY": 101.82,
+     "BEND": 84.84,
+     "TMOG": 84.16,
+     "CJ": 91.0,
+     "SW": 113.56,
+     "Naug": 133.06,
+     "BW": 90.62,
+     "MBJG": 117.16,
      "WALT": 65.26,
      "BING": 78.0
     }
