@@ -4,8 +4,8 @@
   "season": 2026,
   "num_teams": 12,
   "regular_season_weeks": 14,
-  "completed_weeks": 12,
-  "current_matchup_week": 12,
+  "completed_weeks": 13,
+  "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
   "week_files": [
@@ -21,11 +21,12 @@
    10,
    11,
    12,
-   13
+   13,
+   14
   ],
-  "current_week": 13,
-  "updated_at": "2026-12-07 20:34:50 UTC",
-  "last_updated": "2026-12-07T20:34:50.302445+00:00"
+  "current_week": 14,
+  "updated_at": "2026-12-08 19:22:16 UTC",
+  "last_updated": "2026-12-08T19:22:16.504472+00:00"
  },
  "teams": [
   {
@@ -46,7 +47,8 @@
     123.98,
     138.72,
     110.26,
-    139.02
+    139.02,
+    119.26
    ],
    "ranking_points_by_week": [
     5.0,
@@ -60,7 +62,8 @@
     11.0,
     12.0,
     9.0,
-    10.0
+    10.0,
+    11.0
    ],
    "cumulative_points_by_week": [
     5.0,
@@ -74,7 +77,8 @@
     71.0,
     83.0,
     92.0,
-    102.0
+    102.0,
+    113.0
    ],
    "normalized_by_week": [
     -2.0,
@@ -88,10 +92,11 @@
     12.0,
     17.0,
     19.0,
-    22.0
+    22.0,
+    29.0
    ],
    "rank": 1,
-   "total_ranking_points": 102.0
+   "total_ranking_points": 113.0
   },
   {
    "team_id": 2,
@@ -111,7 +116,8 @@
     122.8,
     131.86,
     118.68,
-    145.9
+    145.9,
+    93.7
    ],
    "ranking_points_by_week": [
     8.0,
@@ -125,7 +131,8 @@
     9.0,
     11.0,
     12.0,
-    11.0
+    11.0,
+    7.0
    ],
    "cumulative_points_by_week": [
     8.0,
@@ -139,7 +146,8 @@
     59.0,
     70.0,
     82.0,
-    93.0
+    93.0,
+    100.0
    ],
    "normalized_by_week": [
     1.0,
@@ -153,75 +161,11 @@
     0.0,
     4.0,
     9.0,
-    13.0
+    13.0,
+    16.0
    ],
    "rank": 2,
-   "total_ranking_points": 93.0
-  },
-  {
-   "team_id": 10,
-   "team_name": "Charmin Ultra Soft D0ng",
-   "team_abbrev": "SACK",
-   "abbrev": "SACK",
-   "owner": "Brendan Ecker",
-   "scores_by_week": [
-    92.02,
-    107.08,
-    109.7,
-    128.88,
-    175.42,
-    103.38,
-    103.6,
-    113.08,
-    140.42,
-    86.66,
-    101.64,
-    49.0
-   ],
-   "ranking_points_by_week": [
-    2.0,
-    9.0,
-    9.0,
-    11.0,
-    11.0,
-    8.0,
-    6.0,
-    9.0,
-    12.0,
-    1.0,
-    6.0,
-    1.0
-   ],
-   "cumulative_points_by_week": [
-    2.0,
-    11.0,
-    20.0,
-    31.0,
-    42.0,
-    50.0,
-    56.0,
-    65.0,
-    77.0,
-    78.0,
-    84.0,
-    85.0
-   ],
-   "normalized_by_week": [
-    -5.0,
-    -1.0,
-    1.0,
-    4.0,
-    8.0,
-    10.0,
-    9.0,
-    14.0,
-    18.0,
-    12.0,
-    11.0,
-    5.0
-   ],
-   "rank": 3,
-   "total_ranking_points": 85.0
+   "total_ranking_points": 100.0
   },
   {
    "team_id": 1,
@@ -241,7 +185,8 @@
     103.48,
     103.02,
     112.8,
-    162.94
+    162.94,
+    116.52
    ],
    "ranking_points_by_week": [
     9.0,
@@ -255,7 +200,8 @@
     7.0,
     4.0,
     10.0,
-    12.0
+    12.0,
+    10.0
    ],
    "cumulative_points_by_week": [
     9.0,
@@ -269,7 +215,8 @@
     57.0,
     61.0,
     71.0,
-    83.0
+    83.0,
+    93.0
    ],
    "normalized_by_week": [
     2.0,
@@ -283,10 +230,11 @@
     -2.0,
     -5.0,
     -2.0,
-    3.0
+    3.0,
+    9.0
    ],
-   "rank": 4,
-   "total_ranking_points": 83.0
+   "rank": 3,
+   "total_ranking_points": 93.0
   },
   {
    "team_id": 3,
@@ -306,7 +254,8 @@
     84.5,
     107.84,
     103.26,
-    126.44
+    126.44,
+    96.82
    ],
    "ranking_points_by_week": [
     4.0,
@@ -320,6 +269,7 @@
     2.0,
     6.0,
     7.0,
+    8.0,
     8.0
    ],
    "cumulative_points_by_week": [
@@ -334,7 +284,8 @@
     60.0,
     66.0,
     73.0,
-    81.0
+    81.0,
+    89.0
    ],
    "normalized_by_week": [
     -3.0,
@@ -348,10 +299,80 @@
     1.0,
     0.0,
     0.0,
-    1.0
+    1.0,
+    5.0
+   ],
+   "rank": 4,
+   "total_ranking_points": 89.0
+  },
+  {
+   "team_id": 10,
+   "team_name": "Charmin Ultra Soft D0ng",
+   "team_abbrev": "SACK",
+   "abbrev": "SACK",
+   "owner": "Brendan Ecker",
+   "scores_by_week": [
+    92.02,
+    107.08,
+    109.7,
+    128.88,
+    175.42,
+    103.38,
+    103.6,
+    113.08,
+    140.42,
+    86.66,
+    101.64,
+    49.0,
+    75.36
+   ],
+   "ranking_points_by_week": [
+    2.0,
+    9.0,
+    9.0,
+    11.0,
+    11.0,
+    8.0,
+    6.0,
+    9.0,
+    12.0,
+    1.0,
+    6.0,
+    1.0,
+    3.0
+   ],
+   "cumulative_points_by_week": [
+    2.0,
+    11.0,
+    20.0,
+    31.0,
+    42.0,
+    50.0,
+    56.0,
+    65.0,
+    77.0,
+    78.0,
+    84.0,
+    85.0,
+    88.0
+   ],
+   "normalized_by_week": [
+    -5.0,
+    -1.0,
+    1.0,
+    4.0,
+    8.0,
+    10.0,
+    9.0,
+    14.0,
+    18.0,
+    12.0,
+    11.0,
+    5.0,
+    4.0
    ],
    "rank": 5,
-   "total_ranking_points": 81.0
+   "total_ranking_points": 88.0
   },
   {
    "team_id": 8,
@@ -371,7 +392,8 @@
     91.86,
     131.76,
     106.56,
-    120.3
+    120.3,
+    76.0
    ],
    "ranking_points_by_week": [
     10.0,
@@ -385,7 +407,8 @@
     5.0,
     10.0,
     8.0,
-    6.0
+    6.0,
+    4.0
    ],
    "cumulative_points_by_week": [
     10.0,
@@ -399,7 +422,8 @@
     56.0,
     66.0,
     74.0,
-    80.0
+    80.0,
+    84.0
    ],
    "normalized_by_week": [
     3.0,
@@ -413,10 +437,11 @@
     -3.0,
     0.0,
     1.0,
+    0.0,
     0.0
    ],
    "rank": 6,
-   "total_ranking_points": 80.0
+   "total_ranking_points": 84.0
   },
   {
    "team_id": 4,
@@ -436,7 +461,8 @@
     88.06,
     118.14,
     89.86,
-    122.74
+    122.74,
+    74.38
    ],
    "ranking_points_by_week": [
     1.0,
@@ -450,7 +476,8 @@
     4.0,
     7.0,
     4.0,
-    7.0
+    7.0,
+    1.0
    ],
    "cumulative_points_by_week": [
     1.0,
@@ -464,7 +491,8 @@
     61.0,
     68.0,
     72.0,
-    79.0
+    79.0,
+    80.0
    ],
    "normalized_by_week": [
     -6.0,
@@ -478,10 +506,11 @@
     2.0,
     2.0,
     -1.0,
-    -1.0
+    -1.0,
+    -4.0
    ],
    "rank": 7,
-   "total_ranking_points": 79.0
+   "total_ranking_points": 80.0
   },
   {
    "team_id": 9,
@@ -501,7 +530,8 @@
     106.08,
     99.28,
     83.74,
-    88.32
+    88.32,
+    75.26
    ],
    "ranking_points_by_week": [
     12.0,
@@ -515,7 +545,8 @@
     8.0,
     3.0,
     1.0,
-    3.0
+    3.0,
+    2.0
    ],
    "cumulative_points_by_week": [
     12.0,
@@ -529,7 +560,8 @@
     69.0,
     72.0,
     73.0,
-    76.0
+    76.0,
+    78.0
    ],
    "normalized_by_week": [
     5.0,
@@ -543,75 +575,11 @@
     10.0,
     6.0,
     0.0,
-    -4.0
+    -4.0,
+    -6.0
    ],
    "rank": 8,
-   "total_ranking_points": 76.0
-  },
-  {
-   "team_id": 12,
-   "team_name": "Remeber Bendel",
-   "team_abbrev": "BEND",
-   "abbrev": "BEND",
-   "owner": "Ben Mendel",
-   "scores_by_week": [
-    107.1,
-    66.54,
-    110.12,
-    115.58,
-    81.16,
-    84.02,
-    71.1,
-    100.28,
-    123.54,
-    125.52,
-    92.68,
-    93.66
-   ],
-   "ranking_points_by_week": [
-    7.0,
-    2.0,
-    10.0,
-    8.0,
-    2.0,
-    4.0,
-    2.0,
-    6.0,
-    10.0,
-    9.0,
-    5.0,
-    5.0
-   ],
-   "cumulative_points_by_week": [
-    7.0,
-    9.0,
-    19.0,
-    27.0,
-    29.0,
-    33.0,
-    35.0,
-    41.0,
-    51.0,
-    60.0,
-    65.0,
-    70.0
-   ],
-   "normalized_by_week": [
-    0.0,
-    -3.0,
-    0.0,
-    0.0,
-    -5.0,
-    -7.0,
-    -12.0,
-    -10.0,
-    -8.0,
-    -6.0,
-    -8.0,
-    -10.0
-   ],
-   "rank": 9,
-   "total_ranking_points": 70.0
+   "total_ranking_points": 78.0
   },
   {
    "team_id": 6,
@@ -631,7 +599,8 @@
     99.24,
     124.66,
     113.2,
-    88.64
+    88.64,
+    133.06
    ],
    "ranking_points_by_week": [
     6.0,
@@ -645,7 +614,8 @@
     6.0,
     8.0,
     11.0,
-    4.0
+    4.0,
+    12.0
    ],
    "cumulative_points_by_week": [
     6.0,
@@ -659,7 +629,8 @@
     42.0,
     50.0,
     61.0,
-    65.0
+    65.0,
+    77.0
    ],
    "normalized_by_week": [
     -1.0,
@@ -673,10 +644,80 @@
     -17.0,
     -16.0,
     -12.0,
-    -15.0
+    -15.0,
+    -7.0
+   ],
+   "rank": 9,
+   "total_ranking_points": 77.0
+  },
+  {
+   "team_id": 12,
+   "team_name": "Remeber Bendel",
+   "team_abbrev": "BEND",
+   "abbrev": "BEND",
+   "owner": "Ben Mendel",
+   "scores_by_week": [
+    107.1,
+    66.54,
+    110.12,
+    115.58,
+    81.16,
+    84.02,
+    71.1,
+    100.28,
+    123.54,
+    125.52,
+    92.68,
+    93.66,
+    87.08
+   ],
+   "ranking_points_by_week": [
+    7.0,
+    2.0,
+    10.0,
+    8.0,
+    2.0,
+    4.0,
+    2.0,
+    6.0,
+    10.0,
+    9.0,
+    5.0,
+    5.0,
+    6.0
+   ],
+   "cumulative_points_by_week": [
+    7.0,
+    9.0,
+    19.0,
+    27.0,
+    29.0,
+    33.0,
+    35.0,
+    41.0,
+    51.0,
+    60.0,
+    65.0,
+    70.0,
+    76.0
+   ],
+   "normalized_by_week": [
+    0.0,
+    -3.0,
+    0.0,
+    0.0,
+    -5.0,
+    -7.0,
+    -12.0,
+    -10.0,
+    -8.0,
+    -6.0,
+    -8.0,
+    -10.0,
+    -8.0
    ],
    "rank": 10,
-   "total_ranking_points": 65.0
+   "total_ranking_points": 76.0
   },
   {
    "team_id": 11,
@@ -696,7 +737,8 @@
     77.98,
     105.86,
     88.5,
-    126.5
+    126.5,
+    106.82
    ],
    "ranking_points_by_week": [
     3.0,
@@ -710,6 +752,7 @@
     1.0,
     5.0,
     3.0,
+    9.0,
     9.0
    ],
    "cumulative_points_by_week": [
@@ -724,7 +767,8 @@
     47.0,
     52.0,
     55.0,
-    64.0
+    64.0,
+    73.0
    ],
    "normalized_by_week": [
     -4.0,
@@ -738,10 +782,11 @@
     -12.0,
     -14.0,
     -18.0,
-    -16.0
+    -16.0,
+    -11.0
    ],
    "rank": 11,
-   "total_ranking_points": 64.0
+   "total_ranking_points": 73.0
   },
   {
    "team_id": 7,
@@ -761,7 +806,8 @@
     84.76,
     94.1,
     86.24,
-    72.4
+    72.4,
+    84.16
    ],
    "ranking_points_by_week": [
     11.0,
@@ -775,7 +821,8 @@
     3.0,
     2.0,
     2.0,
-    2.0
+    2.0,
+    5.0
    ],
    "cumulative_points_by_week": [
     11.0,
@@ -789,7 +836,8 @@
     52.0,
     54.0,
     56.0,
-    58.0
+    58.0,
+    63.0
    ],
    "normalized_by_week": [
     4.0,
@@ -803,10 +851,11 @@
     -7.0,
     -12.0,
     -17.0,
-    -22.0
+    -22.0,
+    -21.0
    ],
    "rank": 12,
-   "total_ranking_points": 58.0
+   "total_ranking_points": 63.0
   }
  ],
  "top_players_by_week": [
@@ -9297,6 +9346,711 @@
      "score": -1.0
     }
    ]
+  },
+  {
+   "all": [
+    {
+     "name": "Justin Jefferson",
+     "pro_team": "MIN",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "score": 34.4
+    },
+    {
+     "name": "49ers TQB",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "QB",
+     "score": 29.32
+    },
+    {
+     "name": "Carnell Tate",
+     "pro_team": "TEN",
+     "fantasy_team": "JSN Derulo ",
+     "position": "WR",
+     "score": 27.7
+    },
+    {
+     "name": "Titans TQB",
+     "pro_team": "TEN",
+     "fantasy_team": "Keyser Soze",
+     "position": "QB",
+     "score": 26.1
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pro_team": "SEA",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "score": 25.5
+    },
+    {
+     "name": "Packers TQB",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "QB",
+     "score": 23.76
+    },
+    {
+     "name": "Saquon Barkley",
+     "pro_team": "PHI",
+     "fantasy_team": "The Garbage Dump",
+     "position": "RB",
+     "score": 23.3
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pro_team": "CIN",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "score": 23.2
+    },
+    {
+     "name": "Matthew Golden",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "WR",
+     "score": 22.6
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pro_team": "SF",
+     "fantasy_team": "Remeber Bendel",
+     "position": "RB",
+     "score": 22.3
+    },
+    {
+     "name": "Bills TQB",
+     "pro_team": "BUF",
+     "fantasy_team": "Swishington Football Team",
+     "position": "QB",
+     "score": 21.68
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pro_team": "ARI",
+     "fantasy_team": "The Garbage Dump",
+     "position": "RB",
+     "score": 21.3
+    },
+    {
+     "name": "Bears TQB",
+     "pro_team": "CHI",
+     "fantasy_team": "Team Made of Glass",
+     "position": "QB",
+     "score": 21.16
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pro_team": "DET",
+     "fantasy_team": "Swishington Football Team",
+     "position": "RB",
+     "score": 21.0
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pro_team": "CAR",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "score": 19.9
+    },
+    {
+     "name": "Commanders TQB",
+     "pro_team": "WSH",
+     "fantasy_team": "Bada Bing",
+     "position": "QB",
+     "score": 19.9
+    },
+    {
+     "name": "Bucky Irving",
+     "pro_team": "TB",
+     "fantasy_team": "Keyser Soze",
+     "position": "RB",
+     "score": 19.3
+    },
+    {
+     "name": "Drake London",
+     "pro_team": "ATL",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "score": 18.8
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pro_team": "DAL",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "WR",
+     "score": 18.4
+    },
+    {
+     "name": "Christian Watson",
+     "pro_team": "GB",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "score": 18.3
+    },
+    {
+     "name": "Kenneth Walker III",
+     "pro_team": "KC",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "RB",
+     "score": 17.5
+    },
+    {
+     "name": "Khalil Shakir",
+     "pro_team": "BUF",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "WR",
+     "score": 17.5
+    },
+    {
+     "name": "AJ Barner",
+     "pro_team": "SEA",
+     "fantasy_team": "JSN Derulo ",
+     "position": "TE",
+     "score": 16.1
+    },
+    {
+     "name": "Aaron Jones Sr.",
+     "pro_team": "MIN",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "score": 15.8
+    },
+    {
+     "name": "Jonah Coleman",
+     "pro_team": "DEN",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "score": 15.8
+    }
+   ],
+   "QB": [
+    {
+     "name": "49ers TQB",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "QB",
+     "score": 29.32
+    },
+    {
+     "name": "Titans TQB",
+     "pro_team": "TEN",
+     "fantasy_team": "Keyser Soze",
+     "position": "QB",
+     "score": 26.1
+    },
+    {
+     "name": "Packers TQB",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "QB",
+     "score": 23.76
+    },
+    {
+     "name": "Bills TQB",
+     "pro_team": "BUF",
+     "fantasy_team": "Swishington Football Team",
+     "position": "QB",
+     "score": 21.68
+    },
+    {
+     "name": "Bears TQB",
+     "pro_team": "CHI",
+     "fantasy_team": "Team Made of Glass",
+     "position": "QB",
+     "score": 21.16
+    },
+    {
+     "name": "Commanders TQB",
+     "pro_team": "WSH",
+     "fantasy_team": "Bada Bing",
+     "position": "QB",
+     "score": 19.9
+    },
+    {
+     "name": "Texans TQB",
+     "pro_team": "HOU",
+     "fantasy_team": "JSN Derulo ",
+     "position": "QB",
+     "score": 11.82
+    },
+    {
+     "name": "Bengals TQB",
+     "pro_team": "CIN",
+     "fantasy_team": "The Garbage Dump",
+     "position": "QB",
+     "score": 11.16
+    },
+    {
+     "name": "Jaguars TQB",
+     "pro_team": "JAX",
+     "fantasy_team": "Walt's Warriors",
+     "position": "QB",
+     "score": 10.56
+    },
+    {
+     "name": "Cowboys TQB",
+     "pro_team": "DAL",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "QB",
+     "score": 8.62
+    },
+    {
+     "name": "Seahawks TQB",
+     "pro_team": "SEA",
+     "fantasy_team": "Remeber Bendel",
+     "position": "QB",
+     "score": 6.28
+    },
+    {
+     "name": "Chargers TQB",
+     "pro_team": "LAC",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "QB",
+     "score": 4.96
+    }
+   ],
+   "RB": [
+    {
+     "name": "Zach Charbonnet",
+     "pro_team": "SEA",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "score": 25.5
+    },
+    {
+     "name": "Saquon Barkley",
+     "pro_team": "PHI",
+     "fantasy_team": "The Garbage Dump",
+     "position": "RB",
+     "score": 23.3
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pro_team": "SF",
+     "fantasy_team": "Remeber Bendel",
+     "position": "RB",
+     "score": 22.3
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pro_team": "ARI",
+     "fantasy_team": "The Garbage Dump",
+     "position": "RB",
+     "score": 21.3
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pro_team": "DET",
+     "fantasy_team": "Swishington Football Team",
+     "position": "RB",
+     "score": 21.0
+    },
+    {
+     "name": "Bucky Irving",
+     "pro_team": "TB",
+     "fantasy_team": "Keyser Soze",
+     "position": "RB",
+     "score": 19.3
+    },
+    {
+     "name": "Kenneth Walker III",
+     "pro_team": "KC",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "RB",
+     "score": 17.5
+    },
+    {
+     "name": "Aaron Jones Sr.",
+     "pro_team": "MIN",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "score": 15.8
+    },
+    {
+     "name": "Jonah Coleman",
+     "pro_team": "DEN",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "score": 15.8
+    },
+    {
+     "name": "RJ Harvey",
+     "pro_team": "DEN",
+     "fantasy_team": "JSN Derulo ",
+     "position": "RB",
+     "score": 15.1
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pro_team": "NE",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "RB",
+     "score": 13.6
+    },
+    {
+     "name": "James Cook III",
+     "pro_team": "BUF",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "score": 13.3
+    },
+    {
+     "name": "Travis Etienne Jr.",
+     "pro_team": "NO",
+     "fantasy_team": "I am gay ",
+     "position": "RB",
+     "score": 12.9
+    },
+    {
+     "name": "Bijan Robinson",
+     "pro_team": "ATL",
+     "fantasy_team": "Keyser Soze",
+     "position": "RB",
+     "score": 12.2
+    },
+    {
+     "name": "Blake Corum",
+     "pro_team": "LAR",
+     "fantasy_team": "Keyser Soze",
+     "position": "RB",
+     "score": 12.0
+    },
+    {
+     "name": "Jordan Mason",
+     "pro_team": "MIN",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "RB",
+     "score": 11.5
+    },
+    {
+     "name": "Jacory Croskey-Merritt",
+     "pro_team": "WSH",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "score": 11.4
+    },
+    {
+     "name": "Tony Pollard",
+     "pro_team": "TEN",
+     "fantasy_team": "The Garbage Dump",
+     "position": "RB",
+     "score": 11.2
+    },
+    {
+     "name": "Chuba Hubbard",
+     "pro_team": "CAR",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "score": 11.2
+    },
+    {
+     "name": "Devin Singletary",
+     "pro_team": "NYG",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "score": 10.2
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pro_team": "CLE",
+     "fantasy_team": "Walt's Warriors",
+     "position": "RB",
+     "score": 9.4
+    },
+    {
+     "name": "Josh Jacobs",
+     "pro_team": "GB",
+     "fantasy_team": "Swishington Football Team",
+     "position": "RB",
+     "score": 9.2
+    },
+    {
+     "name": "Javonte Williams",
+     "pro_team": "DAL",
+     "fantasy_team": "JSN Derulo ",
+     "position": "RB",
+     "score": 6.1
+    },
+    {
+     "name": "David Montgomery",
+     "pro_team": "HOU",
+     "fantasy_team": "Walt's Warriors",
+     "position": "RB",
+     "score": 5.9
+    },
+    {
+     "name": "Omarion Hampton",
+     "pro_team": "LAC",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "score": 4.9
+    }
+   ],
+   "WR": [
+    {
+     "name": "Justin Jefferson",
+     "pro_team": "MIN",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "score": 34.4
+    },
+    {
+     "name": "Carnell Tate",
+     "pro_team": "TEN",
+     "fantasy_team": "JSN Derulo ",
+     "position": "WR",
+     "score": 27.7
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pro_team": "CIN",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "score": 23.2
+    },
+    {
+     "name": "Matthew Golden",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "WR",
+     "score": 22.6
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pro_team": "CAR",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "score": 19.9
+    },
+    {
+     "name": "Drake London",
+     "pro_team": "ATL",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "score": 18.8
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pro_team": "DAL",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "WR",
+     "score": 18.4
+    },
+    {
+     "name": "Christian Watson",
+     "pro_team": "GB",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "score": 18.3
+    },
+    {
+     "name": "Khalil Shakir",
+     "pro_team": "BUF",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "WR",
+     "score": 17.5
+    },
+    {
+     "name": "DeVonta Smith",
+     "pro_team": "PHI",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "WR",
+     "score": 14.0
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pro_team": "JAX",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "score": 12.8
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "pro_team": "DET",
+     "fantasy_team": "I am gay ",
+     "position": "WR",
+     "score": 9.1
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pro_team": "TB",
+     "fantasy_team": "I am gay ",
+     "position": "WR",
+     "score": 8.2
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pro_team": "DEN",
+     "fantasy_team": "Swishington Football Team",
+     "position": "WR",
+     "score": 8.1
+    },
+    {
+     "name": "Mike Evans",
+     "pro_team": "SF",
+     "fantasy_team": "Bada Bing",
+     "position": "WR",
+     "score": 7.4
+    },
+    {
+     "name": "Luther Burden III",
+     "pro_team": "CHI",
+     "fantasy_team": "Walt's Warriors",
+     "position": "WR",
+     "score": 6.0
+    },
+    {
+     "name": "DJ Moore",
+     "pro_team": "BUF",
+     "fantasy_team": "Team Made of Glass",
+     "position": "WR",
+     "score": 5.5
+    },
+    {
+     "name": "Konata Mumpfield",
+     "pro_team": "LAR",
+     "fantasy_team": "Walt's Warriors",
+     "position": "WR",
+     "score": 4.8
+    },
+    {
+     "name": "Stefon Diggs",
+     "pro_team": "WSH",
+     "fantasy_team": "I am gay ",
+     "position": "WR",
+     "score": 4.5
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pro_team": "SEA",
+     "fantasy_team": "JSN Derulo ",
+     "position": "WR",
+     "score": 4.2
+    },
+    {
+     "name": "George Pickens",
+     "pro_team": "DAL",
+     "fantasy_team": "Keyser Soze",
+     "position": "WR",
+     "score": 3.8
+    },
+    {
+     "name": "Malik Nabers",
+     "pro_team": "NYG",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "score": 3.7
+    },
+    {
+     "name": "Makai Lemon",
+     "pro_team": "PHI",
+     "fantasy_team": "Team Made of Glass",
+     "position": "WR",
+     "score": 3.6
+    },
+    {
+     "name": "Malachi Fields",
+     "pro_team": "NYG",
+     "fantasy_team": "Walt's Warriors",
+     "position": "WR",
+     "score": 3.4
+    },
+    {
+     "name": "Nico Collins",
+     "pro_team": "HOU",
+     "fantasy_team": "Remeber Bendel",
+     "position": "WR",
+     "score": 3.0
+    }
+   ],
+   "TE": [
+    {
+     "name": "AJ Barner",
+     "pro_team": "SEA",
+     "fantasy_team": "JSN Derulo ",
+     "position": "TE",
+     "score": 16.1
+    },
+    {
+     "name": "Isaiah Likely",
+     "pro_team": "NYG",
+     "fantasy_team": "Walt's Warriors",
+     "position": "TE",
+     "score": 15.2
+    },
+    {
+     "name": "George Kittle",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "TE",
+     "score": 13.3
+    },
+    {
+     "name": "Trey McBride",
+     "pro_team": "ARI",
+     "fantasy_team": "The Lizard Kings",
+     "position": "TE",
+     "score": 11.9
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pro_team": "MIN",
+     "fantasy_team": "Bada Bing",
+     "position": "TE",
+     "score": 8.8
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "pro_team": "CLE",
+     "fantasy_team": "Remeber Bendel",
+     "position": "TE",
+     "score": 8.6
+    },
+    {
+     "name": "Kyle Pitts Sr.",
+     "pro_team": "ATL",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "TE",
+     "score": 5.9
+    },
+    {
+     "name": "Travis Kelce",
+     "pro_team": "KC",
+     "fantasy_team": "The Garbage Dump",
+     "position": "TE",
+     "score": 4.9
+    },
+    {
+     "name": "Sam LaPorta",
+     "pro_team": "DET",
+     "fantasy_team": "Keyser Soze",
+     "position": "TE",
+     "score": 3.8
+    },
+    {
+     "name": "Tucker Kraft",
+     "pro_team": "GB",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "TE",
+     "score": 2.7
+    },
+    {
+     "name": "Chig Okonkwo",
+     "pro_team": "WSH",
+     "fantasy_team": "Team Made of Glass",
+     "position": "TE",
+     "score": 2.2
+    },
+    {
+     "name": "Sam Roush",
+     "pro_team": "CHI",
+     "fantasy_team": "Swishington Football Team",
+     "position": "TE",
+     "score": 0.0
+    }
+   ]
   }
  ],
  "position_scores_by_week": [
@@ -10618,6 +11372,116 @@
     "TE": 15.8,
     "K": 11.0,
     "D/ST": 1.0
+   }
+  },
+  {
+   "SWSH": {
+    "RB": 30.2,
+    "QB": 21.68,
+    "WR": 9.8,
+    "FLEX": 2.7,
+    "K": 4.0,
+    "TE": 0.0,
+    "D/ST": 6.0
+   },
+   "SACK": {
+    "WR": 26.9,
+    "RB": 19.5,
+    "FLEX": 18.3,
+    "TE": 2.7,
+    "K": 5.0,
+    "D/ST": -2.0,
+    "QB": 4.96
+   },
+   "GAY": {
+    "WR": 17.3,
+    "RB": 16.4,
+    "TE": 13.3,
+    "QB": 29.32,
+    "D/ST": 12.0,
+    "K": 14.0,
+    "FLEX": 4.5
+   },
+   "BEND": {
+    "RB": 26.5,
+    "WR": 22.9,
+    "TE": 8.6,
+    "FLEX": 12.8,
+    "D/ST": 6.0,
+    "K": 4.0,
+    "QB": 6.28
+   },
+   "TMOG": {
+    "RB": 17.9,
+    "WR": 9.1,
+    "FLEX": 15.8,
+    "QB": 21.16,
+    "D/ST": 10.0,
+    "TE": 2.2,
+    "K": 8.0
+   },
+   "CJ": {
+    "FLEX": 12.2,
+    "WR": 6.3,
+    "RB": 31.3,
+    "TE": 3.8,
+    "D/ST": 5.0,
+    "QB": 26.1,
+    "K": 9.0
+   },
+   "SW": {
+    "WR": 32.4,
+    "RB": 25.1,
+    "TE": 5.9,
+    "QB": 8.62,
+    "K": 14.0,
+    "FLEX": 17.5,
+    "D/ST": 13.0
+   },
+   "Naug": {
+    "WR": 53.2,
+    "RB": 34.5,
+    "QB": 11.16,
+    "K": 4.0,
+    "TE": 4.9,
+    "FLEX": 21.3,
+    "D/ST": 4.0
+   },
+   "BW": {
+    "WR": 31.9,
+    "RB": 21.2,
+    "FLEX": -0.2,
+    "D/ST": 8.0,
+    "QB": 11.82,
+    "K": 8.0,
+    "TE": 16.1
+   },
+   "MBJG": {
+    "TE": 11.9,
+    "WR": 24.1,
+    "K": 3.0,
+    "D/ST": 5.0,
+    "FLEX": 25.5,
+    "QB": 23.76,
+    "RB": 26.0
+   },
+   "WALT": {
+    "RB": 15.3,
+    "WR": 10.8,
+    "QB": 10.56,
+    "TE": 15.2,
+    "D/ST": 7.0,
+    "FLEX": 3.4,
+    "K": 13.0
+   },
+   "BING": {
+    "FLEX": 4.9,
+    "WR": 8.8,
+    "QB": 19.9,
+    "RB": 22.6,
+    "TE": 8.8,
+    "K": 7.0,
+    "D/ST": 4.0
    }
   }
  ]
