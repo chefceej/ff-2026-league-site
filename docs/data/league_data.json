@@ -8,8 +8,8 @@
   "current_matchup_week": 13,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-08 01:40:19 UTC",
-  "last_updated": "2026-12-08T01:40:19.086642+00:00"
+  "updated_at": "2026-12-08 01:50:17 UTC",
+  "last_updated": "2026-12-08T01:50:17.260463+00:00"
  },
  "teams": [
   {
@@ -31,7 +31,7 @@
     138.72,
     110.26,
     139.02,
-    100.46
+    102.46
    ],
    "ranking_points_by_week": [
     5.0,
@@ -652,7 +652,7 @@
     125.52,
     92.68,
     93.66,
-    81.44
+    82.2
    ],
    "ranking_points_by_week": [
     7.0,
@@ -11669,6 +11669,14 @@
      "score": 8.8
     },
     {
+     "name": "Zach Charbonnet",
+     "pro_team": "SEA",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "slot": "FLEX",
+     "score": 8.7
+    },
+    {
      "name": "Harold Fannin Jr.",
      "pro_team": "CLE",
      "fantasy_team": "Remeber Bendel",
@@ -11747,14 +11755,6 @@
      "position": "K",
      "slot": "K",
      "score": 7.0
-    },
-    {
-     "name": "Zach Charbonnet",
-     "pro_team": "SEA",
-     "fantasy_team": "The Lizard Kings",
-     "position": "RB",
-     "slot": "FLEX",
-     "score": 6.7
     },
     {
      "name": "Bills D/ST",
@@ -12045,6 +12045,14 @@
      "score": 1.5
     },
     {
+     "name": "Seahawks TQB",
+     "pro_team": "SEA",
+     "fantasy_team": "Remeber Bendel",
+     "position": "QB",
+     "slot": "QB",
+     "score": 1.4
+    },
+    {
      "name": "Chris Olave",
      "pro_team": "NO",
      "fantasy_team": "Bada Bing",
@@ -12075,14 +12083,6 @@
      "position": "K",
      "slot": "K",
      "score": 1.0
-    },
-    {
-     "name": "Seahawks TQB",
-     "pro_team": "SEA",
-     "fantasy_team": "Remeber Bendel",
-     "position": "QB",
-     "slot": "QB",
-     "score": 0.64
     },
     {
      "name": "Cooper Kupp",
@@ -13483,7 +13483,7 @@
     "FLEX": 12.8,
     "D/ST": 6.0,
     "K": 4.0,
-    "QB": 0.64
+    "QB": 1.4
    },
    "TMOG": {
     "RB": 17.9,
@@ -13535,7 +13535,7 @@
     "WR": 24.1,
     "K": 3.0,
     "D/ST": 5.0,
-    "FLEX": 6.7,
+    "FLEX": 8.7,
     "QB": 23.76,
     "RB": 26.0
    },
@@ -13561,11 +13561,11 @@
  ],
  "live": {
   "week": 13,
-  "updated_at": "2026-12-08T01:40:19+00:00",
+  "updated_at": "2026-12-08T01:50:17+00:00",
   "teams": {
    "SWSH": {
     "score": 72.68,
-    "projected": 78.42,
+    "projected": 77.93,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -13775,7 +13775,7 @@
    },
    "GAY": {
     "score": 98.82,
-    "projected": 100.23,
+    "projected": 100.11,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -13879,8 +13879,8 @@
     ]
    },
    "BEND": {
-    "score": 81.44,
-    "projected": 96.34,
+    "score": 82.2,
+    "projected": 95.85,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -13965,7 +13965,7 @@
       "slot": "QB",
       "pro_team": "SEA",
       "opponent": "None",
-      "points": 0.64,
+      "points": 1.4,
       "projected": 17.86,
       "status": "live",
       "kickoff": 1796692500000
@@ -14090,7 +14090,7 @@
    },
    "CJ": {
     "score": 91.0,
-    "projected": 101.2,
+    "projected": 100.35,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14195,7 +14195,7 @@
    },
    "SW": {
     "score": 114.54,
-    "projected": 142.93,
+    "projected": 140.55,
     "starters": [
      {
       "name": "CeeDee Lamb",
@@ -14300,7 +14300,7 @@
    },
    "Naug": {
     "score": 133.06,
-    "projected": 141.63,
+    "projected": 140.91,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -14405,7 +14405,7 @@
    },
    "BW": {
     "score": 74.42,
-    "projected": 110.03,
+    "projected": 107.04,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -14509,8 +14509,8 @@
     ]
    },
    "MBJG": {
-    "score": 100.46,
-    "projected": 113.12,
+    "score": 102.46,
+    "projected": 114.06,
     "starters": [
      {
       "name": "Trey McBride",
@@ -14562,7 +14562,7 @@
       "slot": "FLEX",
       "pro_team": "SEA",
       "opponent": "DAL",
-      "points": 6.7,
+      "points": 8.7,
       "projected": 15.17,
       "status": "live",
       "kickoff": 1796692500000
@@ -14615,7 +14615,7 @@
    },
    "WALT": {
     "score": 63.26,
-    "projected": 70.53,
+    "projected": 69.92,
     "starters": [
      {
       "name": "Quinshon Judkins",
@@ -15994,6 +15994,23 @@
      "Naug": 133.06,
      "BW": 74.42,
      "MBJG": 100.46,
+     "WALT": 63.26,
+     "BING": 78.0
+    }
+   },
+   {
+    "t": "2026-12-08T01:50:17+00:00",
+    "scores": {
+     "SWSH": 72.68,
+     "SACK": 75.36,
+     "GAY": 98.82,
+     "BEND": 82.2,
+     "TMOG": 84.16,
+     "CJ": 91.0,
+     "SW": 114.54,
+     "Naug": 133.06,
+     "BW": 74.42,
+     "MBJG": 102.46,
      "WALT": 63.26,
      "BING": 78.0
     }
