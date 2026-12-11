@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-11 03:10:20 UTC",
-  "last_updated": "2026-12-11T03:10:20.658622+00:00"
+  "updated_at": "2026-12-11 03:20:18 UTC",
+  "last_updated": "2026-12-11T03:20:18.813123+00:00"
  },
  "teams": [
   {
@@ -451,79 +451,6 @@
    "total_ranking_points": 91.5
   },
   {
-   "team_id": 4,
-   "team_name": "Tommys Least Favorite Parent",
-   "team_abbrev": "SWSH",
-   "abbrev": "SWSH",
-   "owner": "Matt Stern",
-   "scores_by_week": [
-    84.76,
-    106.42,
-    119.86,
-    90.12,
-    133.0,
-    91.2,
-    108.38,
-    118.56,
-    88.06,
-    118.14,
-    89.86,
-    122.74,
-    74.38,
-    5.4
-   ],
-   "ranking_points_by_week": [
-    1.0,
-    8.0,
-    12.0,
-    4.0,
-    9.0,
-    6.0,
-    7.0,
-    10.0,
-    4.0,
-    7.0,
-    4.0,
-    7.0,
-    1.0,
-    9.0
-   ],
-   "cumulative_points_by_week": [
-    1.0,
-    9.0,
-    21.0,
-    25.0,
-    34.0,
-    40.0,
-    47.0,
-    57.0,
-    61.0,
-    68.0,
-    72.0,
-    79.0,
-    80.0,
-    89.0
-   ],
-   "normalized_by_week": [
-    -6.0,
-    -3.0,
-    2.0,
-    -2.0,
-    0.0,
-    0.0,
-    0.0,
-    6.0,
-    2.0,
-    2.0,
-    -1.0,
-    -1.0,
-    -4.0,
-    -2.5
-   ],
-   "rank": 7,
-   "total_ranking_points": 89.0
-  },
-  {
    "team_id": 6,
    "team_name": "The Garbage Dump",
    "team_abbrev": "Naug",
@@ -593,8 +520,81 @@
     -7.0,
     -2.5
    ],
-   "rank": 8,
+   "rank": 7,
    "total_ranking_points": 89.0
+  },
+  {
+   "team_id": 4,
+   "team_name": "Tommys Least Favorite Parent",
+   "team_abbrev": "SWSH",
+   "abbrev": "SWSH",
+   "owner": "Matt Stern",
+   "scores_by_week": [
+    84.76,
+    106.42,
+    119.86,
+    90.12,
+    133.0,
+    91.2,
+    108.38,
+    118.56,
+    88.06,
+    118.14,
+    89.86,
+    122.74,
+    74.38,
+    5.4
+   ],
+   "ranking_points_by_week": [
+    1.0,
+    8.0,
+    12.0,
+    4.0,
+    9.0,
+    6.0,
+    7.0,
+    10.0,
+    4.0,
+    7.0,
+    4.0,
+    7.0,
+    1.0,
+    8.0
+   ],
+   "cumulative_points_by_week": [
+    1.0,
+    9.0,
+    21.0,
+    25.0,
+    34.0,
+    40.0,
+    47.0,
+    57.0,
+    61.0,
+    68.0,
+    72.0,
+    79.0,
+    80.0,
+    88.0
+   ],
+   "normalized_by_week": [
+    -6.0,
+    -3.0,
+    2.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0,
+    6.0,
+    2.0,
+    2.0,
+    -1.0,
+    -1.0,
+    -4.0,
+    -3.5
+   ],
+   "rank": 8,
+   "total_ranking_points": 88.0
   },
   {
    "team_id": 9,
@@ -835,7 +835,7 @@
     86.24,
     72.4,
     84.16,
-    5.0
+    5.9
    ],
    "ranking_points_by_week": [
     11.0,
@@ -851,7 +851,7 @@
     2.0,
     2.0,
     5.0,
-    8.0
+    9.0
    ],
    "cumulative_points_by_week": [
     11.0,
@@ -867,7 +867,7 @@
     56.0,
     58.0,
     63.0,
-    71.0
+    72.0
    ],
    "normalized_by_week": [
     4.0,
@@ -883,10 +883,10 @@
     -17.0,
     -22.0,
     -21.0,
-    -20.5
+    -19.5
    ],
    "rank": 12,
-   "total_ranking_points": 71.0
+   "total_ranking_points": 72.0
   }
  ],
  "top_players_by_week": [
@@ -12201,20 +12201,20 @@
      "score": 7.3
     },
     {
+     "name": "Aaron Jones Sr.",
+     "pro_team": "MIN",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "slot": "RB",
+     "score": 5.9
+    },
+    {
      "name": "Romeo Doubs",
      "pro_team": "NE",
      "fantasy_team": "Tommys Least Favorite Parent",
      "position": "WR",
      "slot": "WR",
      "score": 5.4
-    },
-    {
-     "name": "Aaron Jones Sr.",
-     "pro_team": "MIN",
-     "fantasy_team": "Team Made of Glass",
-     "position": "RB",
-     "slot": "RB",
-     "score": 5.0
     },
     {
      "name": "Rhamondre Stevenson",
@@ -14539,7 +14539,7 @@
     "TE": 0.0
    },
    "TMOG": {
-    "RB": 5.0,
+    "RB": 5.9,
     "WR": 0.0,
     "QB": 0.0,
     "D/ST": 0.0,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-11T03:10:20+00:00",
+  "updated_at": "2026-12-11T03:20:18+00:00",
   "teams": {
    "SACK": {
     "score": 0.0,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 5.4,
-    "projected": 111.06,
+    "projected": 110.71,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -15011,7 +15011,7 @@
    },
    "Naug": {
     "score": 10.7,
-    "projected": 112.94,
+    "projected": 112.19,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 9.0,
-    "projected": 115.67,
+    "projected": 115.7,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15325,8 +15325,8 @@
     ]
    },
    "TMOG": {
-    "score": 5.0,
-    "projected": 91.35,
+    "score": 5.9,
+    "projected": 91.8,
     "starters": [
      {
       "name": "James Cook III",
@@ -15356,7 +15356,7 @@
       "slot": "RB",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 5.0,
+      "points": 5.9,
       "projected": 9.67,
       "status": "live",
       "kickoff": 1796951700000
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 7.3,
-    "projected": 115.92,
+    "projected": 115.5,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 3.8,
-    "projected": 92.78,
+    "projected": 91.64,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -16015,6 +16015,23 @@
      "GAY": 0.0,
      "MBJG": 9.0,
      "TMOG": 5.0,
+     "BING": 7.3,
+     "SW": 3.8,
+     "WALT": 0.0,
+     "BW": 0.0
+    }
+   },
+   {
+    "t": "2026-12-11T03:20:18+00:00",
+    "scores": {
+     "SACK": 0.0,
+     "BEND": 0.0,
+     "CJ": 0.0,
+     "SWSH": 5.4,
+     "Naug": 10.7,
+     "GAY": 0.0,
+     "MBJG": 9.0,
+     "TMOG": 5.9,
      "BING": 7.3,
      "SW": 3.8,
      "WALT": 0.0,
