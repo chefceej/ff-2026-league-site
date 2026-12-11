@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-11 01:30:23 UTC",
-  "last_updated": "2026-12-11T01:30:23.166427+00:00"
+  "updated_at": "2026-12-11 01:40:16 UTC",
+  "last_updated": "2026-12-11T01:40:16.393116+00:00"
  },
  "teams": [
   {
@@ -80,7 +80,7 @@
     19.0,
     22.0,
     29.0,
-    33.0
+    33.5
    ],
    "rank": 1,
    "total_ranking_points": 125.0
@@ -121,7 +121,7 @@
     12.0,
     11.0,
     7.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     8.0,
@@ -137,7 +137,7 @@
     82.0,
     93.0,
     100.0,
-    104.0
+    103.5
    ],
    "normalized_by_week": [
     1.0,
@@ -156,7 +156,7 @@
     12.0
    ],
    "rank": 2,
-   "total_ranking_points": 104.0
+   "total_ranking_points": 103.5
   },
   {
    "team_id": 1,
@@ -194,7 +194,7 @@
     10.0,
     12.0,
     10.0,
-    10.0
+    8.0
    ],
    "cumulative_points_by_week": [
     9.0,
@@ -210,7 +210,7 @@
     71.0,
     83.0,
     93.0,
-    103.0
+    101.0
    ],
    "normalized_by_week": [
     2.0,
@@ -226,10 +226,83 @@
     -2.0,
     3.0,
     9.0,
-    11.0
+    9.5
    ],
    "rank": 3,
-   "total_ranking_points": 103.0
+   "total_ranking_points": 101.0
+  },
+  {
+   "team_id": 8,
+   "team_name": "Bada Bing",
+   "team_abbrev": "BING",
+   "abbrev": "BING",
+   "owner": "Kyle  Disch",
+   "scores_by_week": [
+    127.36,
+    131.28,
+    106.96,
+    108.18,
+    111.04,
+    97.2,
+    66.52,
+    99.18,
+    91.86,
+    131.76,
+    106.56,
+    120.3,
+    76.0,
+    2.0
+   ],
+   "ranking_points_by_week": [
+    10.0,
+    10.0,
+    7.0,
+    6.0,
+    6.0,
+    7.0,
+    1.0,
+    4.0,
+    5.0,
+    10.0,
+    8.0,
+    6.0,
+    4.0,
+    9.0
+   ],
+   "cumulative_points_by_week": [
+    10.0,
+    20.0,
+    27.0,
+    33.0,
+    39.0,
+    46.0,
+    47.0,
+    51.0,
+    56.0,
+    66.0,
+    74.0,
+    80.0,
+    84.0,
+    93.0
+   ],
+   "normalized_by_week": [
+    3.0,
+    8.0,
+    8.0,
+    6.0,
+    5.0,
+    6.0,
+    0.0,
+    0.0,
+    -3.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.5
+   ],
+   "rank": 4,
+   "total_ranking_points": 93.0
   },
   {
    "team_id": 3,
@@ -267,7 +340,7 @@
     7.0,
     8.0,
     8.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     4.0,
@@ -283,7 +356,7 @@
     73.0,
     81.0,
     89.0,
-    93.0
+    92.5
    ],
    "normalized_by_week": [
     -3.0,
@@ -301,81 +374,8 @@
     5.0,
     1.0
    ],
-   "rank": 4,
-   "total_ranking_points": 93.0
-  },
-  {
-   "team_id": 8,
-   "team_name": "Bada Bing",
-   "team_abbrev": "BING",
-   "abbrev": "BING",
-   "owner": "Kyle  Disch",
-   "scores_by_week": [
-    127.36,
-    131.28,
-    106.96,
-    108.18,
-    111.04,
-    97.2,
-    66.52,
-    99.18,
-    91.86,
-    131.76,
-    106.56,
-    120.3,
-    76.0,
-    1.0
-   ],
-   "ranking_points_by_week": [
-    10.0,
-    10.0,
-    7.0,
-    6.0,
-    6.0,
-    7.0,
-    1.0,
-    4.0,
-    5.0,
-    10.0,
-    8.0,
-    6.0,
-    4.0,
-    8.0
-   ],
-   "cumulative_points_by_week": [
-    10.0,
-    20.0,
-    27.0,
-    33.0,
-    39.0,
-    46.0,
-    47.0,
-    51.0,
-    56.0,
-    66.0,
-    74.0,
-    80.0,
-    84.0,
-    92.0
-   ],
-   "normalized_by_week": [
-    3.0,
-    8.0,
-    8.0,
-    6.0,
-    5.0,
-    6.0,
-    0.0,
-    0.0,
-    -3.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0
-   ],
    "rank": 5,
-   "total_ranking_points": 92.0
+   "total_ranking_points": 92.5
   },
   {
    "team_id": 10,
@@ -413,7 +413,7 @@
     6.0,
     1.0,
     3.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     2.0,
@@ -429,7 +429,7 @@
     84.0,
     85.0,
     88.0,
-    92.0
+    91.5
    ],
    "normalized_by_week": [
     -5.0,
@@ -448,80 +448,7 @@
     0.0
    ],
    "rank": 6,
-   "total_ranking_points": 92.0
-  },
-  {
-   "team_id": 4,
-   "team_name": "Tommys Least Favorite Parent",
-   "team_abbrev": "SWSH",
-   "abbrev": "SWSH",
-   "owner": "Matt Stern",
-   "scores_by_week": [
-    84.76,
-    106.42,
-    119.86,
-    90.12,
-    133.0,
-    91.2,
-    108.38,
-    118.56,
-    88.06,
-    118.14,
-    89.86,
-    122.74,
-    74.38,
-    1.4
-   ],
-   "ranking_points_by_week": [
-    1.0,
-    8.0,
-    12.0,
-    4.0,
-    9.0,
-    6.0,
-    7.0,
-    10.0,
-    4.0,
-    7.0,
-    4.0,
-    7.0,
-    1.0,
-    9.0
-   ],
-   "cumulative_points_by_week": [
-    1.0,
-    9.0,
-    21.0,
-    25.0,
-    34.0,
-    40.0,
-    47.0,
-    57.0,
-    61.0,
-    68.0,
-    72.0,
-    79.0,
-    80.0,
-    89.0
-   ],
-   "normalized_by_week": [
-    -6.0,
-    -3.0,
-    2.0,
-    -2.0,
-    0.0,
-    0.0,
-    0.0,
-    6.0,
-    2.0,
-    2.0,
-    -1.0,
-    -1.0,
-    -4.0,
-    -3.0
-   ],
-   "rank": 7,
-   "total_ranking_points": 89.0
+   "total_ranking_points": 91.5
   },
   {
    "team_id": 6,
@@ -543,7 +470,7 @@
     113.2,
     88.64,
     133.06,
-    2.0
+    3.0
    ],
    "ranking_points_by_week": [
     6.0,
@@ -591,10 +518,83 @@
     -12.0,
     -15.0,
     -7.0,
-    -4.0
+    -3.5
+   ],
+   "rank": 7,
+   "total_ranking_points": 88.0
+  },
+  {
+   "team_id": 4,
+   "team_name": "Tommys Least Favorite Parent",
+   "team_abbrev": "SWSH",
+   "abbrev": "SWSH",
+   "owner": "Matt Stern",
+   "scores_by_week": [
+    84.76,
+    106.42,
+    119.86,
+    90.12,
+    133.0,
+    91.2,
+    108.38,
+    118.56,
+    88.06,
+    118.14,
+    89.86,
+    122.74,
+    74.38,
+    1.4
+   ],
+   "ranking_points_by_week": [
+    1.0,
+    8.0,
+    12.0,
+    4.0,
+    9.0,
+    6.0,
+    7.0,
+    10.0,
+    4.0,
+    7.0,
+    4.0,
+    7.0,
+    1.0,
+    7.0
+   ],
+   "cumulative_points_by_week": [
+    1.0,
+    9.0,
+    21.0,
+    25.0,
+    34.0,
+    40.0,
+    47.0,
+    57.0,
+    61.0,
+    68.0,
+    72.0,
+    79.0,
+    80.0,
+    87.0
+   ],
+   "normalized_by_week": [
+    -6.0,
+    -3.0,
+    2.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0,
+    6.0,
+    2.0,
+    2.0,
+    -1.0,
+    -1.0,
+    -4.0,
+    -4.5
    ],
    "rank": 8,
-   "total_ranking_points": 88.0
+   "total_ranking_points": 87.0
   },
   {
    "team_id": 9,
@@ -632,7 +632,7 @@
     1.0,
     3.0,
     2.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     12.0,
@@ -648,7 +648,7 @@
     73.0,
     76.0,
     78.0,
-    82.0
+    81.5
    ],
    "normalized_by_week": [
     5.0,
@@ -667,7 +667,7 @@
     -10.0
    ],
    "rank": 9,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 81.5
   },
   {
    "team_id": 12,
@@ -705,7 +705,7 @@
     5.0,
     5.0,
     6.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     7.0,
@@ -721,7 +721,7 @@
     65.0,
     70.0,
     76.0,
-    80.0
+    79.5
    ],
    "normalized_by_week": [
     0.0,
@@ -740,7 +740,7 @@
     -12.0
    ],
    "rank": 10,
-   "total_ranking_points": 80.0
+   "total_ranking_points": 79.5
   },
   {
    "team_id": 11,
@@ -778,7 +778,7 @@
     3.0,
     9.0,
     9.0,
-    4.0
+    3.5
    ],
    "cumulative_points_by_week": [
     3.0,
@@ -794,7 +794,7 @@
     55.0,
     64.0,
     73.0,
-    77.0
+    76.5
    ],
    "normalized_by_week": [
     -4.0,
@@ -813,7 +813,7 @@
     -15.0
    ],
    "rank": 11,
-   "total_ranking_points": 77.0
+   "total_ranking_points": 76.5
   },
   {
    "team_id": 7,
@@ -835,7 +835,7 @@
     86.24,
     72.4,
     84.16,
-    0.0
+    2.2
    ],
    "ranking_points_by_week": [
     11.0,
@@ -851,7 +851,7 @@
     2.0,
     2.0,
     5.0,
-    4.0
+    10.0
    ],
    "cumulative_points_by_week": [
     11.0,
@@ -867,7 +867,7 @@
     56.0,
     58.0,
     63.0,
-    67.0
+    73.0
    ],
    "normalized_by_week": [
     4.0,
@@ -883,10 +883,10 @@
     -17.0,
     -22.0,
     -21.0,
-    -25.0
+    -18.5
    ],
    "rank": 12,
-   "total_ranking_points": 67.0
+   "total_ranking_points": 73.0
   }
  ],
  "top_players_by_week": [
@@ -12190,6 +12190,22 @@
      "fantasy_team": "The Garbage Dump",
      "position": "WR",
      "slot": "WR",
+     "score": 3.0
+    },
+    {
+     "name": "Aaron Jones Sr.",
+     "pro_team": "MIN",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "slot": "RB",
+     "score": 2.2
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pro_team": "MIN",
+     "fantasy_team": "Bada Bing",
+     "position": "TE",
+     "slot": "TE",
      "score": 2.0
     },
     {
@@ -12207,14 +12223,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 1.4
-    },
-    {
-     "name": "T.J. Hockenson",
-     "pro_team": "MIN",
-     "fantasy_team": "Bada Bing",
-     "position": "TE",
-     "slot": "TE",
-     "score": 1.0
     },
     {
      "name": "Ja'Marr Chase",
@@ -12710,14 +12718,6 @@
      "fantasy_team": "Team Made of Glass",
      "position": "WR",
      "slot": "WR",
-     "score": 0.0
-    },
-    {
-     "name": "Aaron Jones Sr.",
-     "pro_team": "MIN",
-     "fantasy_team": "Team Made of Glass",
-     "position": "RB",
-     "slot": "RB",
      "score": 0.0
     },
     {
@@ -14512,7 +14512,7 @@
     "D/ST": 0.0
    },
    "Naug": {
-    "WR": 2.0,
+    "WR": 3.0,
     "RB": 0.0,
     "QB": 0.0,
     "FLEX": 0.0,
@@ -14539,7 +14539,7 @@
     "TE": 0.0
    },
    "TMOG": {
-    "RB": 0.0,
+    "RB": 2.2,
     "WR": 0.0,
     "QB": 0.0,
     "D/ST": 0.0,
@@ -14552,7 +14552,7 @@
     "WR": 0.0,
     "QB": 0.0,
     "FLEX": 0.0,
-    "TE": 1.0,
+    "TE": 2.0,
     "K": 0.0,
     "D/ST": 0.0
    },
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-11T01:30:23+00:00",
+  "updated_at": "2026-12-11T01:40:16+00:00",
   "teams": {
    "SACK": {
     "score": 0.0,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 1.4,
-    "projected": 110.85,
+    "projected": 110.11,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -15010,8 +15010,8 @@
     ]
    },
    "Naug": {
-    "score": 2.0,
-    "projected": 112.3,
+    "score": 3.0,
+    "projected": 111.73,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15019,7 +15019,7 @@
       "slot": "WR",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 2.0,
+      "points": 3.0,
       "projected": 16.32,
       "status": "live",
       "kickoff": 1796951700000
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 10.0,
-    "projected": 115.56,
+    "projected": 115.71,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15325,8 +15325,8 @@
     ]
    },
    "TMOG": {
-    "score": 0.0,
-    "projected": 91.12,
+    "score": 2.2,
+    "projected": 92.39,
     "starters": [
      {
       "name": "James Cook III",
@@ -15356,7 +15356,7 @@
       "slot": "RB",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 0.0,
+      "points": 2.2,
       "projected": 9.67,
       "status": "live",
       "kickoff": 1796951700000
@@ -15430,8 +15430,8 @@
     ]
    },
    "BING": {
-    "score": 1.0,
-    "projected": 114.11,
+    "score": 2.0,
+    "projected": 114.23,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15505,7 +15505,7 @@
       "slot": "TE",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 1.0,
+      "points": 2.0,
       "projected": 9.08,
       "status": "live",
       "kickoff": 1796951700000
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 1.6,
-    "projected": 102.87,
+    "projected": 100.47,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -15880,6 +15880,23 @@
      "MBJG": 10.0,
      "TMOG": 0.0,
      "BING": 1.0,
+     "SW": 1.6,
+     "WALT": 0.0,
+     "BW": 0.0
+    }
+   },
+   {
+    "t": "2026-12-11T01:40:16+00:00",
+    "scores": {
+     "SACK": 0.0,
+     "BEND": 0.0,
+     "CJ": 0.0,
+     "SWSH": 1.4,
+     "Naug": 3.0,
+     "GAY": 0.0,
+     "MBJG": 10.0,
+     "TMOG": 2.2,
+     "BING": 2.0,
      "SW": 1.6,
      "WALT": 0.0,
      "BW": 0.0
