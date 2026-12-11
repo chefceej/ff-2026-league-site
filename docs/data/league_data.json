@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-11 02:50:21 UTC",
-  "last_updated": "2026-12-11T02:50:21.598656+00:00"
+  "updated_at": "2026-12-11 03:00:29 UTC",
+  "last_updated": "2026-12-11T03:00:29.944400+00:00"
  },
  "teams": [
   {
@@ -32,7 +32,7 @@
     110.26,
     139.02,
     119.26,
-    8.0
+    9.0
    ],
    "ranking_points_by_week": [
     5.0,
@@ -324,7 +324,7 @@
     106.56,
     120.3,
     76.0,
-    3.5
+    4.0
    ],
    "ranking_points_by_week": [
     10.0,
@@ -486,7 +486,7 @@
     4.0,
     7.0,
     1.0,
-    11.0
+    10.0
    ],
    "cumulative_points_by_week": [
     1.0,
@@ -502,7 +502,7 @@
     72.0,
     79.0,
     80.0,
-    91.0
+    90.0
    ],
    "normalized_by_week": [
     -6.0,
@@ -518,10 +518,10 @@
     -1.0,
     -1.0,
     -4.0,
-    -0.5
+    -1.5
    ],
    "rank": 7,
-   "total_ranking_points": 91.0
+   "total_ranking_points": 90.0
   },
   {
    "team_id": 6,
@@ -543,7 +543,7 @@
     113.2,
     88.64,
     133.06,
-    5.3
+    8.5
    ],
    "ranking_points_by_week": [
     6.0,
@@ -559,7 +559,7 @@
     11.0,
     4.0,
     12.0,
-    10.0
+    11.0
    ],
    "cumulative_points_by_week": [
     6.0,
@@ -575,7 +575,7 @@
     61.0,
     65.0,
     77.0,
-    87.0
+    88.0
    ],
    "normalized_by_week": [
     -1.0,
@@ -591,10 +591,10 @@
     -12.0,
     -15.0,
     -7.0,
-    -4.5
+    -3.5
    ],
    "rank": 8,
-   "total_ranking_points": 87.0
+   "total_ranking_points": 88.0
   },
   {
    "team_id": 9,
@@ -835,7 +835,7 @@
     86.24,
     72.4,
     84.16,
-    5.1
+    5.0
    ],
    "ranking_points_by_week": [
     11.0,
@@ -12182,7 +12182,15 @@
      "fantasy_team": "The Lizard Kings",
      "position": "D/ST",
      "slot": "D/ST",
-     "score": 8.0
+     "score": 9.0
+    },
+    {
+     "name": "Justin Jefferson",
+     "pro_team": "MIN",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "slot": "WR",
+     "score": 8.5
     },
     {
      "name": "Romeo Doubs",
@@ -12193,20 +12201,12 @@
      "score": 5.4
     },
     {
-     "name": "Justin Jefferson",
-     "pro_team": "MIN",
-     "fantasy_team": "The Garbage Dump",
-     "position": "WR",
-     "slot": "WR",
-     "score": 5.3
-    },
-    {
      "name": "Aaron Jones Sr.",
      "pro_team": "MIN",
      "fantasy_team": "Team Made of Glass",
      "position": "RB",
      "slot": "RB",
-     "score": 5.1
+     "score": 5.0
     },
     {
      "name": "T.J. Hockenson",
@@ -12214,7 +12214,7 @@
      "fantasy_team": "Bada Bing",
      "position": "TE",
      "slot": "TE",
-     "score": 3.5
+     "score": 4.0
     },
     {
      "name": "Rhamondre Stevenson",
@@ -14512,7 +14512,7 @@
     "D/ST": 0.0
    },
    "Naug": {
-    "WR": 5.3,
+    "WR": 8.5,
     "RB": 0.0,
     "QB": 0.0,
     "FLEX": 0.0,
@@ -14533,13 +14533,13 @@
     "RB": 0.0,
     "WR": 0.0,
     "K": 0.0,
-    "D/ST": 8.0,
+    "D/ST": 9.0,
     "QB": 0.0,
     "FLEX": 0.0,
     "TE": 0.0
    },
    "TMOG": {
-    "RB": 5.1,
+    "RB": 5.0,
     "WR": 0.0,
     "QB": 0.0,
     "D/ST": 0.0,
@@ -14552,7 +14552,7 @@
     "WR": 0.0,
     "QB": 0.0,
     "FLEX": 0.0,
-    "TE": 3.5,
+    "TE": 4.0,
     "K": 0.0,
     "D/ST": 0.0
    },
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-11T02:50:21+00:00",
+  "updated_at": "2026-12-11T03:00:29+00:00",
   "teams": {
    "SACK": {
     "score": 0.0,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 5.4,
-    "projected": 111.99,
+    "projected": 111.56,
     "starters": [
      {
       "name": "Jahmyr Gibbs",
@@ -15010,8 +15010,8 @@
     ]
    },
    "Naug": {
-    "score": 5.3,
-    "projected": 109.52,
+    "score": 8.5,
+    "projected": 111.81,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15019,7 +15019,7 @@
       "slot": "WR",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 5.3,
+      "points": 8.5,
       "projected": 16.32,
       "status": "live",
       "kickoff": 1796951700000
@@ -15220,8 +15220,8 @@
     ]
    },
    "MBJG": {
-    "score": 8.0,
-    "projected": 115.08,
+    "score": 9.0,
+    "projected": 115.64,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15262,7 +15262,7 @@
       "slot": "D/ST",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 8.0,
+      "points": 9.0,
       "projected": 8.46,
       "status": "live",
       "kickoff": 1796951700000
@@ -15325,8 +15325,8 @@
     ]
    },
    "TMOG": {
-    "score": 5.1,
-    "projected": 92.62,
+    "score": 5.0,
+    "projected": 91.98,
     "starters": [
      {
       "name": "James Cook III",
@@ -15356,7 +15356,7 @@
       "slot": "RB",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 5.1,
+      "points": 5.0,
       "projected": 9.67,
       "status": "live",
       "kickoff": 1796951700000
@@ -15430,8 +15430,8 @@
     ]
    },
    "BING": {
-    "score": 3.5,
-    "projected": 113.22,
+    "score": 4.0,
+    "projected": 113.21,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15505,7 +15505,7 @@
       "slot": "TE",
       "pro_team": "MIN",
       "opponent": "NE",
-      "points": 3.5,
+      "points": 4.0,
       "projected": 9.08,
       "status": "live",
       "kickoff": 1796951700000
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 2.8,
-    "projected": 94.8,
+    "projected": 93.41,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -15982,6 +15982,23 @@
      "MBJG": 8.0,
      "TMOG": 5.1,
      "BING": 3.5,
+     "SW": 2.8,
+     "WALT": 0.0,
+     "BW": 0.0
+    }
+   },
+   {
+    "t": "2026-12-11T03:00:29+00:00",
+    "scores": {
+     "SACK": 0.0,
+     "BEND": 0.0,
+     "CJ": 0.0,
+     "SWSH": 5.4,
+     "Naug": 8.5,
+     "GAY": 0.0,
+     "MBJG": 9.0,
+     "TMOG": 5.0,
+     "BING": 4.0,
      "SW": 2.8,
      "WALT": 0.0,
      "BW": 0.0
