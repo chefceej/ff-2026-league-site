@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-13 23:20:18 UTC",
-  "last_updated": "2026-12-13T23:20:18.053690+00:00"
+  "updated_at": "2026-12-13 23:30:21 UTC",
+  "last_updated": "2026-12-13T23:30:21.585097+00:00"
  },
  "teams": [
   {
@@ -105,7 +105,7 @@
     118.68,
     145.9,
     93.7,
-    73.44
+    73.54
    ],
    "ranking_points_by_week": [
     8.0,
@@ -397,7 +397,7 @@
     101.64,
     49.0,
     75.36,
-    68.72
+    69.88
    ],
    "ranking_points_by_week": [
     2.0,
@@ -470,7 +470,7 @@
     113.2,
     88.64,
     133.06,
-    131.58
+    132.48
    ],
    "ranking_points_by_week": [
     6.0,
@@ -616,7 +616,7 @@
     92.68,
     93.66,
     87.08,
-    90.56
+    92.28
    ],
    "ranking_points_by_week": [
     7.0,
@@ -689,7 +689,7 @@
     88.5,
     126.5,
     106.82,
-    91.34
+    92.34
    ],
    "ranking_points_by_week": [
     3.0,
@@ -12190,7 +12190,7 @@
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "QB",
      "slot": "QB",
-     "score": 31.82
+     "score": 32.88
     },
     {
      "name": "Lions TQB",
@@ -12345,20 +12345,20 @@
      "score": 15.0
     },
     {
+     "name": "Ladd McConkey",
+     "pro_team": "LAC",
+     "fantasy_team": "The Garbage Dump",
+     "position": "WR",
+     "slot": "FLEX",
+     "score": 15.0
+    },
+    {
      "name": "Bengals TQB",
      "pro_team": "CIN",
      "fantasy_team": "The Garbage Dump",
      "position": "QB",
      "slot": "QB",
      "score": 14.68
-    },
-    {
-     "name": "Ladd McConkey",
-     "pro_team": "LAC",
-     "fantasy_team": "The Garbage Dump",
-     "position": "WR",
-     "slot": "FLEX",
-     "score": 14.1
     },
     {
      "name": "Matt Gay",
@@ -12494,7 +12494,7 @@
      "fantasy_team": "Keyser Soze",
      "position": "RB",
      "slot": "RB",
-     "score": 11.2
+     "score": 11.3
     },
     {
      "name": "Vikings D/ST",
@@ -12513,12 +12513,28 @@
      "score": 10.4
     },
     {
+     "name": "Seahawks D/ST",
+     "pro_team": "SEA",
+     "fantasy_team": "I am gay ",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 10.0
+    },
+    {
      "name": "Wil Lutz",
      "pro_team": "DEN",
      "fantasy_team": "I am gay ",
      "position": "K",
      "slot": "K",
      "score": 10.0
+    },
+    {
+     "name": "Raiders TQB",
+     "pro_team": "LV",
+     "fantasy_team": "Remeber Bendel",
+     "position": "QB",
+     "slot": "QB",
+     "score": 9.98
     },
     {
      "name": "Christian McCaffrey",
@@ -12553,14 +12569,6 @@
      "score": 9.0
     },
     {
-     "name": "Seahawks D/ST",
-     "pro_team": "SEA",
-     "fantasy_team": "I am gay ",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 9.0
-    },
-    {
      "name": "Spencer Shrader",
      "pro_team": "IND",
      "fantasy_team": "Walt's Warriors",
@@ -12583,14 +12591,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 8.6
-    },
-    {
-     "name": "Raiders TQB",
-     "pro_team": "LV",
-     "fantasy_team": "Remeber Bendel",
-     "position": "QB",
-     "slot": "QB",
-     "score": 8.26
     },
     {
      "name": "Aaron Jones Sr.",
@@ -12838,7 +12838,7 @@
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "RB",
      "slot": "RB",
-     "score": 3.1
+     "score": 3.2
     },
     {
      "name": "Raiders D/ST",
@@ -14477,12 +14477,12 @@
   {
    "SACK": {
     "WR": 18.8,
-    "RB": 12.1,
+    "RB": 12.2,
     "FLEX": 0.0,
     "TE": 0.0,
     "K": 4.0,
     "D/ST": 2.0,
-    "QB": 31.82
+    "QB": 32.88
    },
    "BEND": {
     "RB": 19.2,
@@ -14491,11 +14491,11 @@
     "D/ST": 5.0,
     "FLEX": 2.2,
     "K": 15.0,
-    "QB": 8.26
+    "QB": 9.98
    },
    "CJ": {
     "FLEX": 12.9,
-    "RB": 19.0,
+    "RB": 19.1,
     "TE": 4.3,
     "WR": 6.7,
     "QB": 21.54,
@@ -14515,7 +14515,7 @@
     "WR": 34.4,
     "RB": 27.9,
     "QB": 14.68,
-    "FLEX": 14.1,
+    "FLEX": 15.0,
     "TE": 19.5,
     "D/ST": 2.0,
     "K": 19.0
@@ -14525,7 +14525,7 @@
     "RB": 13.4,
     "TE": 7.8,
     "QB": 17.74,
-    "D/ST": 9.0,
+    "D/ST": 10.0,
     "K": 10.0,
     "FLEX": 6.8
    },
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-13T23:20:18+00:00",
+  "updated_at": "2026-12-13T23:30:21+00:00",
   "teams": {
    "SACK": {
-    "score": 68.72,
-    "projected": 101.65,
+    "score": 69.88,
+    "projected": 100.85,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14621,7 +14621,7 @@
       "slot": "RB",
       "pro_team": "LAR",
       "opponent": "SF",
-      "points": 3.1,
+      "points": 3.2,
       "projected": 10.59,
       "status": "live",
       "kickoff": 1797197100000
@@ -14687,7 +14687,7 @@
       "slot": "QB",
       "pro_team": "LAC",
       "opponent": "None",
-      "points": 31.82,
+      "points": 32.88,
       "projected": 14.63,
       "status": "live",
       "kickoff": 1797195900000
@@ -14695,8 +14695,8 @@
     ]
    },
    "BEND": {
-    "score": 90.56,
-    "projected": 100.74,
+    "score": 92.28,
+    "projected": 100.91,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14781,7 +14781,7 @@
       "slot": "QB",
       "pro_team": "LV",
       "opponent": "None",
-      "points": 8.26,
+      "points": 9.98,
       "projected": 18.01,
       "status": "live",
       "kickoff": 1797195900000
@@ -14800,8 +14800,8 @@
     ]
    },
    "CJ": {
-    "score": 73.44,
-    "projected": 80.29,
+    "score": 73.54,
+    "projected": 79.65,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14842,7 +14842,7 @@
       "slot": "RB",
       "pro_team": "LAR",
       "opponent": "SF",
-      "points": 11.2,
+      "points": 11.3,
       "projected": 15.9,
       "status": "live",
       "kickoff": 1797197100000
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 50.5,
-    "projected": 94.47,
+    "projected": 93.65,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15010,8 +15010,8 @@
     ]
    },
    "Naug": {
-    "score": 131.58,
-    "projected": 134.02,
+    "score": 132.48,
+    "projected": 134.31,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15063,7 +15063,7 @@
       "slot": "FLEX",
       "pro_team": "LAC",
       "opponent": "LV",
-      "points": 14.1,
+      "points": 15.0,
       "projected": 9.81,
       "status": "live",
       "kickoff": 1797195900000
@@ -15115,8 +15115,8 @@
     ]
    },
    "GAY": {
-    "score": 91.34,
-    "projected": 101.95,
+    "score": 92.34,
+    "projected": 101.83,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -15168,7 +15168,7 @@
       "slot": "D/ST",
       "pro_team": "SEA",
       "opponent": "NYG",
-      "points": 9.0,
+      "points": 10.0,
       "projected": 8.64,
       "status": "live",
       "kickoff": 1797197100000
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 95.02,
-    "projected": 126.17,
+    "projected": 125.53,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15326,7 +15326,7 @@
    },
    "TMOG": {
     "score": 60.68,
-    "projected": 91.81,
+    "projected": 90.79,
     "starters": [
      {
       "name": "James Cook III",
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 120.64,
-    "projected": 138.91,
+    "projected": 137.66,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15641,7 +15641,7 @@
    },
    "WALT": {
     "score": 75.4,
-    "projected": 100.41,
+    "projected": 98.97,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15746,7 +15746,7 @@
    },
    "BW": {
     "score": 77.16,
-    "projected": 91.63,
+    "projected": 90.24,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -16693,6 +16693,23 @@
      "SWSH": 50.5,
      "Naug": 131.58,
      "GAY": 91.34,
+     "MBJG": 95.02,
+     "TMOG": 60.68,
+     "BING": 120.64,
+     "SW": 58.64,
+     "WALT": 75.4,
+     "BW": 77.16
+    }
+   },
+   {
+    "t": "2026-12-13T23:30:21+00:00",
+    "scores": {
+     "SACK": 69.88,
+     "BEND": 92.28,
+     "CJ": 73.54,
+     "SWSH": 50.5,
+     "Naug": 132.48,
+     "GAY": 92.34,
      "MBJG": 95.02,
      "TMOG": 60.68,
      "BING": 120.64,
