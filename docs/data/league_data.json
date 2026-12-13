@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-13 22:00:30 UTC",
-  "last_updated": "2026-12-13T22:00:30.591949+00:00"
+  "updated_at": "2026-12-13 22:10:20 UTC",
+  "last_updated": "2026-12-13T22:10:20.239698+00:00"
  },
  "teams": [
   {
@@ -32,7 +32,7 @@
     110.26,
     139.02,
     119.26,
-    89.12
+    90.32
    ],
    "ranking_points_by_week": [
     5.0,
@@ -80,7 +80,7 @@
     19.0,
     22.0,
     29.0,
-    34.0
+    32.0
    ],
    "rank": 1,
    "total_ranking_points": 123.0
@@ -105,7 +105,7 @@
     118.68,
     145.9,
     93.7,
-    70.34
+    69.34
    ],
    "ranking_points_by_week": [
     8.0,
@@ -153,7 +153,7 @@
     9.0,
     13.0,
     16.0,
-    18.0
+    16.0
    ],
    "rank": 2,
    "total_ranking_points": 107.0
@@ -226,7 +226,7 @@
     -2.0,
     3.0,
     9.0,
-    8.0
+    6.0
    ],
    "rank": 3,
    "total_ranking_points": 97.0
@@ -251,7 +251,7 @@
     106.56,
     120.3,
     76.0,
-    116.24
+    116.64
    ],
    "ranking_points_by_week": [
     10.0,
@@ -299,7 +299,7 @@
     1.0,
     0.0,
     0.0,
-    6.0
+    4.0
    ],
    "rank": 4,
    "total_ranking_points": 95.0
@@ -324,7 +324,7 @@
     103.26,
     126.44,
     96.82,
-    63.76
+    65.36
    ],
    "ranking_points_by_week": [
     4.0,
@@ -372,10 +372,83 @@
     0.0,
     1.0,
     5.0,
-    5.0
+    3.0
    ],
    "rank": 5,
    "total_ranking_points": 94.0
+  },
+  {
+   "team_id": 10,
+   "team_name": "Charmin Ultra Soft D0ng",
+   "team_abbrev": "SACK",
+   "abbrev": "SACK",
+   "owner": "Brendan Ecker",
+   "scores_by_week": [
+    92.02,
+    107.08,
+    109.7,
+    128.88,
+    175.42,
+    103.38,
+    103.6,
+    113.08,
+    140.42,
+    86.66,
+    101.64,
+    49.0,
+    75.36,
+    50.44
+   ],
+   "ranking_points_by_week": [
+    2.0,
+    9.0,
+    9.0,
+    11.0,
+    11.0,
+    8.0,
+    6.0,
+    9.0,
+    12.0,
+    1.0,
+    6.0,
+    1.0,
+    3.0,
+    3.0
+   ],
+   "cumulative_points_by_week": [
+    2.0,
+    11.0,
+    20.0,
+    31.0,
+    42.0,
+    50.0,
+    56.0,
+    65.0,
+    77.0,
+    78.0,
+    84.0,
+    85.0,
+    88.0,
+    91.0
+   ],
+   "normalized_by_week": [
+    -5.0,
+    -1.0,
+    1.0,
+    4.0,
+    8.0,
+    10.0,
+    9.0,
+    14.0,
+    18.0,
+    12.0,
+    11.0,
+    5.0,
+    4.0,
+    0.0
+   ],
+   "rank": 6,
+   "total_ranking_points": 91.0
   },
   {
    "team_id": 6,
@@ -445,80 +518,7 @@
     -12.0,
     -15.0,
     -7.0,
-    0.0
-   ],
-   "rank": 6,
-   "total_ranking_points": 89.0
-  },
-  {
-   "team_id": 10,
-   "team_name": "Charmin Ultra Soft D0ng",
-   "team_abbrev": "SACK",
-   "abbrev": "SACK",
-   "owner": "Brendan Ecker",
-   "scores_by_week": [
-    92.02,
-    107.08,
-    109.7,
-    128.88,
-    175.42,
-    103.38,
-    103.6,
-    113.08,
-    140.42,
-    86.66,
-    101.64,
-    49.0,
-    75.36,
-    43.58
-   ],
-   "ranking_points_by_week": [
-    2.0,
-    9.0,
-    9.0,
-    11.0,
-    11.0,
-    8.0,
-    6.0,
-    9.0,
-    12.0,
-    1.0,
-    6.0,
-    1.0,
-    3.0,
-    1.0
-   ],
-   "cumulative_points_by_week": [
-    2.0,
-    11.0,
-    20.0,
-    31.0,
-    42.0,
-    50.0,
-    56.0,
-    65.0,
-    77.0,
-    78.0,
-    84.0,
-    85.0,
-    88.0,
-    89.0
-   ],
-   "normalized_by_week": [
-    -5.0,
-    -1.0,
-    1.0,
-    4.0,
-    8.0,
-    10.0,
-    9.0,
-    14.0,
-    18.0,
-    12.0,
-    11.0,
-    5.0,
-    4.0,
-    0.0
+    -2.0
    ],
    "rank": 7,
    "total_ranking_points": 89.0
@@ -591,7 +591,7 @@
     0.0,
     -4.0,
     -6.0,
-    -5.0
+    -7.0
    ],
    "rank": 8,
    "total_ranking_points": 84.0
@@ -616,7 +616,7 @@
     92.68,
     93.66,
     87.08,
-    75.14
+    77.38
    ],
    "ranking_points_by_week": [
     7.0,
@@ -664,83 +664,10 @@
     -8.0,
     -10.0,
     -8.0,
-    -5.0
+    -7.0
    ],
    "rank": 9,
    "total_ranking_points": 84.0
-  },
-  {
-   "team_id": 4,
-   "team_name": "Tommys Least Favorite Parent",
-   "team_abbrev": "SWSH",
-   "abbrev": "SWSH",
-   "owner": "Matt Stern",
-   "scores_by_week": [
-    84.76,
-    106.42,
-    119.86,
-    90.12,
-    133.0,
-    91.2,
-    108.38,
-    118.56,
-    88.06,
-    118.14,
-    89.86,
-    122.74,
-    74.38,
-    45.5
-   ],
-   "ranking_points_by_week": [
-    1.0,
-    8.0,
-    12.0,
-    4.0,
-    9.0,
-    6.0,
-    7.0,
-    10.0,
-    4.0,
-    7.0,
-    4.0,
-    7.0,
-    1.0,
-    2.0
-   ],
-   "cumulative_points_by_week": [
-    1.0,
-    9.0,
-    21.0,
-    25.0,
-    34.0,
-    40.0,
-    47.0,
-    57.0,
-    61.0,
-    68.0,
-    72.0,
-    79.0,
-    80.0,
-    82.0
-   ],
-   "normalized_by_week": [
-    -6.0,
-    -3.0,
-    2.0,
-    -2.0,
-    0.0,
-    0.0,
-    0.0,
-    6.0,
-    2.0,
-    2.0,
-    -1.0,
-    -1.0,
-    -4.0,
-    -7.0
-   ],
-   "rank": 10,
-   "total_ranking_points": 82.0
   },
   {
    "team_id": 11,
@@ -762,7 +689,7 @@
     88.5,
     126.5,
     106.82,
-    79.16
+    81.38
    ],
    "ranking_points_by_week": [
     3.0,
@@ -810,10 +737,83 @@
     -18.0,
     -16.0,
     -11.0,
-    -7.0
+    -9.0
+   ],
+   "rank": 10,
+   "total_ranking_points": 82.0
+  },
+  {
+   "team_id": 4,
+   "team_name": "Tommys Least Favorite Parent",
+   "team_abbrev": "SWSH",
+   "abbrev": "SWSH",
+   "owner": "Matt Stern",
+   "scores_by_week": [
+    84.76,
+    106.42,
+    119.86,
+    90.12,
+    133.0,
+    91.2,
+    108.38,
+    118.56,
+    88.06,
+    118.14,
+    89.86,
+    122.74,
+    74.38,
+    45.5
+   ],
+   "ranking_points_by_week": [
+    1.0,
+    8.0,
+    12.0,
+    4.0,
+    9.0,
+    6.0,
+    7.0,
+    10.0,
+    4.0,
+    7.0,
+    4.0,
+    7.0,
+    1.0,
+    1.0
+   ],
+   "cumulative_points_by_week": [
+    1.0,
+    9.0,
+    21.0,
+    25.0,
+    34.0,
+    40.0,
+    47.0,
+    57.0,
+    61.0,
+    68.0,
+    72.0,
+    79.0,
+    80.0,
+    81.0
+   ],
+   "normalized_by_week": [
+    -6.0,
+    -3.0,
+    2.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0,
+    6.0,
+    2.0,
+    2.0,
+    -1.0,
+    -1.0,
+    -4.0,
+    -10.0
    ],
    "rank": 11,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 81.0
   },
   {
    "team_id": 7,
@@ -851,7 +851,7 @@
     2.0,
     2.0,
     5.0,
-    3.0
+    2.0
    ],
    "cumulative_points_by_week": [
     11.0,
@@ -867,7 +867,7 @@
     56.0,
     58.0,
     63.0,
-    66.0
+    65.0
    ],
    "normalized_by_week": [
     4.0,
@@ -883,10 +883,10 @@
     -17.0,
     -22.0,
     -21.0,
-    -23.0
+    -26.0
    ],
    "rank": 12,
-   "total_ranking_points": 66.0
+   "total_ranking_points": 65.0
   }
  ],
  "top_players_by_week": [
@@ -12201,6 +12201,14 @@
      "score": 24.1
     },
     {
+     "name": "Chargers TQB",
+     "pro_team": "LAC",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "QB",
+     "slot": "QB",
+     "score": 23.54
+    },
+    {
      "name": "Drake London",
      "pro_team": "ATL",
      "fantasy_team": "The Garbage Dump",
@@ -12287,14 +12295,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 16.8
-    },
-    {
-     "name": "Chargers TQB",
-     "pro_team": "LAC",
-     "fantasy_team": "Charmin Ultra Soft D0ng",
-     "position": "QB",
-     "slot": "QB",
-     "score": 16.68
     },
     {
      "name": "Evan McPherson",
@@ -12457,6 +12457,14 @@
      "score": 10.9
     },
     {
+     "name": "Zach Charbonnet",
+     "pro_team": "SEA",
+     "fantasy_team": "The Lizard Kings",
+     "position": "RB",
+     "slot": "FLEX",
+     "score": 10.4
+    },
+    {
      "name": "Jonah Coleman",
      "pro_team": "DEN",
      "fantasy_team": "The Lizard Kings",
@@ -12473,6 +12481,14 @@
      "score": 10.0
     },
     {
+     "name": "49ers TQB",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "QB",
+     "slot": "QB",
+     "score": 9.78
+    },
+    {
      "name": "Ladd McConkey",
      "pro_team": "LAC",
      "fantasy_team": "The Garbage Dump",
@@ -12487,14 +12503,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 9.3
-    },
-    {
-     "name": "Zach Charbonnet",
-     "pro_team": "SEA",
-     "fantasy_team": "The Lizard Kings",
-     "position": "RB",
-     "slot": "FLEX",
-     "score": 9.2
     },
     {
      "name": "Blake Corum",
@@ -12567,14 +12575,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 7.7
-    },
-    {
-     "name": "49ers TQB",
-     "pro_team": "SF",
-     "fantasy_team": "I am gay ",
-     "position": "QB",
-     "slot": "QB",
-     "score": 7.56
     },
     {
      "name": "Romeo Doubs",
@@ -12761,12 +12761,28 @@
      "score": 3.6
     },
     {
+     "name": "Keenan Allen",
+     "pro_team": "SF",
+     "fantasy_team": "JSN Derulo ",
+     "position": "WR",
+     "slot": "FLEX",
+     "score": 3.5
+    },
+    {
      "name": "Cam Skattebo",
      "pro_team": "NYG",
      "fantasy_team": "JSN Derulo ",
      "position": "RB",
      "slot": "RB",
      "score": 3.1
+    },
+    {
+     "name": "Omarion Hampton",
+     "pro_team": "LAC",
+     "fantasy_team": "Bada Bing",
+     "position": "RB",
+     "slot": "RB",
+     "score": 3.0
     },
     {
      "name": "Josh Downs",
@@ -12785,9 +12801,9 @@
      "score": 2.7
     },
     {
-     "name": "Omarion Hampton",
-     "pro_team": "LAC",
-     "fantasy_team": "Bada Bing",
+     "name": "Christian McCaffrey",
+     "pro_team": "SF",
+     "fantasy_team": "Remeber Bendel",
      "position": "RB",
      "slot": "RB",
      "score": 2.6
@@ -12798,15 +12814,7 @@
      "fantasy_team": "Remeber Bendel",
      "position": "QB",
      "slot": "QB",
-     "score": 2.34
-    },
-    {
-     "name": "Jaxon Smith-Njigba",
-     "pro_team": "SEA",
-     "fantasy_team": "JSN Derulo ",
-     "position": "WR",
-     "slot": "WR",
-     "score": 2.3
+     "score": 2.38
     },
     {
      "name": "Denzel Boston",
@@ -12814,6 +12822,14 @@
      "fantasy_team": "Remeber Bendel",
      "position": "WR",
      "slot": "FLEX",
+     "score": 2.2
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pro_team": "SEA",
+     "fantasy_team": "JSN Derulo ",
+     "position": "WR",
+     "slot": "WR",
      "score": 2.2
     },
     {
@@ -12833,14 +12849,6 @@
      "score": 2.0
     },
     {
-     "name": "Raiders D/ST",
-     "pro_team": "LV",
-     "fantasy_team": "Keyser Soze",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 2.0
-    },
-    {
      "name": "Brock Bowers",
      "pro_team": "LV",
      "fantasy_team": "Tommys Least Favorite Parent",
@@ -12855,14 +12863,6 @@
      "position": "D/ST",
      "slot": "D/ST",
      "score": 2.0
-    },
-    {
-     "name": "Keenan Allen",
-     "pro_team": "SF",
-     "fantasy_team": "JSN Derulo ",
-     "position": "WR",
-     "slot": "FLEX",
-     "score": 1.8
     },
     {
      "name": "AJ Barner",
@@ -12889,20 +12889,20 @@
      "score": 1.0
     },
     {
+     "name": "Raiders D/ST",
+     "pro_team": "LV",
+     "fantasy_team": "Keyser Soze",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 1.0
+    },
+    {
      "name": "Broncos D/ST",
      "pro_team": "DEN",
      "fantasy_team": "JSN Derulo ",
      "position": "D/ST",
      "slot": "D/ST",
      "score": 1.0
-    },
-    {
-     "name": "Christian McCaffrey",
-     "pro_team": "SF",
-     "fantasy_team": "Remeber Bendel",
-     "position": "RB",
-     "slot": "RB",
-     "score": 0.4
     },
     {
      "name": "Christian Watson",
@@ -14482,16 +14482,16 @@
     "TE": 0.0,
     "K": 1.0,
     "D/ST": 2.0,
-    "QB": 16.68
+    "QB": 23.54
    },
    "BEND": {
-    "RB": 9.7,
+    "RB": 11.9,
     "WR": 27.4,
     "TE": 13.5,
     "D/ST": 5.0,
     "FLEX": 2.2,
     "K": 15.0,
-    "QB": 2.34
+    "QB": 2.38
    },
    "CJ": {
     "FLEX": 12.9,
@@ -14500,7 +14500,7 @@
     "WR": 6.7,
     "QB": 21.54,
     "K": 6.0,
-    "D/ST": 2.0
+    "D/ST": 1.0
    },
    "SWSH": {
     "TE": 2.0,
@@ -14524,7 +14524,7 @@
     "WR": 26.6,
     "RB": 13.4,
     "TE": 7.8,
-    "QB": 7.56,
+    "QB": 9.78,
     "D/ST": 7.0,
     "K": 10.0,
     "FLEX": 6.8
@@ -14535,7 +14535,7 @@
     "K": 0.0,
     "D/ST": 11.0,
     "QB": 13.92,
-    "FLEX": 9.2,
+    "FLEX": 10.4,
     "TE": 17.0
    },
    "TMOG": {
@@ -14548,7 +14548,7 @@
     "K": 6.0
    },
    "BING": {
-    "RB": 41.1,
+    "RB": 41.5,
     "WR": 24.1,
     "FLEX": 13.9,
     "QB": 25.84,
@@ -14575,10 +14575,10 @@
     "D/ST": 7.0
    },
    "BW": {
-    "WR": 22.5,
+    "WR": 22.4,
     "RB": 14.7,
     "D/ST": 1.0,
-    "FLEX": 1.8,
+    "FLEX": 3.5,
     "QB": 13.26,
     "K": 9.0,
     "TE": 1.5
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-13T22:00:30+00:00",
+  "updated_at": "2026-12-13T22:10:20+00:00",
   "teams": {
    "SACK": {
-    "score": 43.58,
-    "projected": 94.11,
+    "score": 50.44,
+    "projected": 98.92,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14687,7 +14687,7 @@
       "slot": "QB",
       "pro_team": "LAC",
       "opponent": "None",
-      "points": 16.68,
+      "points": 23.54,
       "projected": 14.63,
       "status": "live",
       "kickoff": 1797195900000
@@ -14695,8 +14695,8 @@
     ]
    },
    "BEND": {
-    "score": 75.14,
-    "projected": 99.45,
+    "score": 77.38,
+    "projected": 99.84,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14704,7 +14704,7 @@
       "slot": "RB",
       "pro_team": "SF",
       "opponent": "LAR",
-      "points": 0.4,
+      "points": 2.6,
       "projected": 16.48,
       "status": "live",
       "kickoff": 1797197100000
@@ -14781,7 +14781,7 @@
       "slot": "QB",
       "pro_team": "LV",
       "opponent": "None",
-      "points": 2.34,
+      "points": 2.38,
       "projected": 18.01,
       "status": "live",
       "kickoff": 1797195900000
@@ -14800,8 +14800,8 @@
     ]
    },
    "CJ": {
-    "score": 70.34,
-    "projected": 86.55,
+    "score": 69.34,
+    "projected": 84.86,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14897,7 +14897,7 @@
       "slot": "D/ST",
       "pro_team": "LV",
       "opponent": "LAC",
-      "points": 2.0,
+      "points": 1.0,
       "projected": 8.46,
       "status": "live",
       "kickoff": 1797195900000
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 45.5,
-    "projected": 94.89,
+    "projected": 94.32,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15011,7 +15011,7 @@
    },
    "Naug": {
     "score": 126.98,
-    "projected": 133.48,
+    "projected": 133.05,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15115,8 +15115,8 @@
     ]
    },
    "GAY": {
-    "score": 79.16,
-    "projected": 103.72,
+    "score": 81.38,
+    "projected": 103.87,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -15157,7 +15157,7 @@
       "slot": "QB",
       "pro_team": "SF",
       "opponent": "None",
-      "points": 7.56,
+      "points": 9.78,
       "projected": 19.97,
       "status": "live",
       "kickoff": 1797197100000
@@ -15220,8 +15220,8 @@
     ]
    },
    "MBJG": {
-    "score": 89.12,
-    "projected": 126.3,
+    "score": 90.32,
+    "projected": 126.9,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15284,7 +15284,7 @@
       "slot": "FLEX",
       "pro_team": "SEA",
       "opponent": "NYG",
-      "points": 9.2,
+      "points": 10.4,
       "projected": 16.57,
       "status": "live",
       "kickoff": 1797197100000
@@ -15326,7 +15326,7 @@
    },
    "TMOG": {
     "score": 50.28,
-    "projected": 88.19,
+    "projected": 87.47,
     "starters": [
      {
       "name": "James Cook III",
@@ -15430,8 +15430,8 @@
     ]
    },
    "BING": {
-    "score": 116.24,
-    "projected": 145.66,
+    "score": 116.64,
+    "projected": 144.62,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15439,7 +15439,7 @@
       "slot": "RB",
       "pro_team": "LAC",
       "opponent": "LV",
-      "points": 2.6,
+      "points": 3.0,
       "projected": 15.13,
       "status": "live",
       "kickoff": 1797195900000
@@ -15641,7 +15641,7 @@
    },
    "WALT": {
     "score": 66.6,
-    "projected": 103.88,
+    "projected": 102.44,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15745,8 +15745,8 @@
     ]
    },
    "BW": {
-    "score": 63.76,
-    "projected": 92.4,
+    "score": 65.36,
+    "projected": 92.41,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -15754,7 +15754,7 @@
       "slot": "WR",
       "pro_team": "SEA",
       "opponent": "NYG",
-      "points": 2.3,
+      "points": 2.2,
       "projected": 16.54,
       "status": "live",
       "kickoff": 1797197100000
@@ -15809,7 +15809,7 @@
       "slot": "FLEX",
       "pro_team": "SF",
       "opponent": "LAR",
-      "points": 1.8,
+      "points": 3.5,
       "projected": 6.74,
       "status": "live",
       "kickoff": 1797197100000
@@ -16563,6 +16563,23 @@
      "SW": 58.64,
      "WALT": 66.6,
      "BW": 63.76
+    }
+   },
+   {
+    "t": "2026-12-13T22:10:20+00:00",
+    "scores": {
+     "SACK": 50.44,
+     "BEND": 77.38,
+     "CJ": 69.34,
+     "SWSH": 45.5,
+     "Naug": 126.98,
+     "GAY": 81.38,
+     "MBJG": 90.32,
+     "TMOG": 50.28,
+     "BING": 116.64,
+     "SW": 58.64,
+     "WALT": 66.6,
+     "BW": 65.36
     }
    }
   ]
