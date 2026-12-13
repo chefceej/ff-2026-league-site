@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-13 21:20:17 UTC",
-  "last_updated": "2026-12-13T21:20:17.385585+00:00"
+  "updated_at": "2026-12-13 21:21:26 UTC",
+  "last_updated": "2026-12-13T21:21:26.082906+00:00"
  },
  "teams": [
   {
@@ -689,7 +689,7 @@
     83.74,
     88.32,
     75.26,
-    52.1
+    52.6
    ],
    "ranking_points_by_week": [
     12.0,
@@ -12769,6 +12769,14 @@
      "score": 1.0
     },
     {
+     "name": "Ashton Jeanty",
+     "pro_team": "LV",
+     "fantasy_team": "Walt's Warriors",
+     "position": "RB",
+     "slot": "RB",
+     "score": 0.5
+    },
+    {
      "name": "Kyren Williams",
      "pro_team": "LAR",
      "fantasy_team": "Charmin Ultra Soft D0ng",
@@ -12974,14 +12982,6 @@
      "fantasy_team": "Rock Hard Rhinos ",
      "position": "D/ST",
      "slot": "D/ST",
-     "score": 0.0
-    },
-    {
-     "name": "Ashton Jeanty",
-     "pro_team": "LV",
-     "fantasy_team": "Walt's Warriors",
-     "position": "RB",
-     "slot": "RB",
      "score": 0.0
     },
     {
@@ -14566,7 +14566,7 @@
     "D/ST": 0.0
    },
    "WALT": {
-    "RB": 7.1,
+    "RB": 7.6,
     "WR": 29.0,
     "QB": 0.0,
     "TE": 0.0,
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-13T21:20:17+00:00",
+  "updated_at": "2026-12-13T21:21:26+00:00",
   "teams": {
    "SACK": {
     "score": 29.86,
-    "projected": 91.27,
+    "projected": 91.13,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14696,7 +14696,7 @@
    },
    "BEND": {
     "score": 73.74,
-    "projected": 106.17,
+    "projected": 106.0,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14801,7 +14801,7 @@
    },
    "CJ": {
     "score": 63.24,
-    "projected": 83.15,
+    "projected": 83.08,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 43.5,
-    "projected": 95.85,
+    "projected": 95.71,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15011,7 +15011,7 @@
    },
    "Naug": {
     "score": 126.98,
-    "projected": 135.74,
+    "projected": 135.62,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15116,7 +15116,7 @@
    },
    "GAY": {
     "score": 53.8,
-    "projected": 93.65,
+    "projected": 93.6,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 72.42,
-    "projected": 113.89,
+    "projected": 113.83,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15326,7 +15326,7 @@
    },
    "TMOG": {
     "score": 44.28,
-    "projected": 85.8,
+    "projected": 85.65,
     "starters": [
      {
       "name": "James Cook III",
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 115.84,
-    "projected": 151.62,
+    "projected": 151.48,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 58.64,
-    "projected": 65.05,
+    "projected": 65.01,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 52.1,
-    "projected": 96.84,
+    "score": 52.6,
+    "projected": 97.14,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15649,7 +15649,7 @@
       "slot": "RB",
       "pro_team": "LV",
       "opponent": "LAC",
-      "points": 0.0,
+      "points": 0.5,
       "projected": 14.49,
       "status": "live",
       "kickoff": 1797195900000
@@ -15746,7 +15746,7 @@
    },
    "BW": {
     "score": 55.06,
-    "projected": 93.36,
+    "projected": 93.32,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -16477,6 +16477,23 @@
      "BING": 115.84,
      "SW": 58.64,
      "WALT": 52.1,
+     "BW": 55.06
+    }
+   },
+   {
+    "t": "2026-12-13T21:21:26+00:00",
+    "scores": {
+     "SACK": 29.86,
+     "BEND": 73.74,
+     "CJ": 63.24,
+     "SWSH": 43.5,
+     "Naug": 126.98,
+     "GAY": 53.8,
+     "MBJG": 72.42,
+     "TMOG": 44.28,
+     "BING": 115.84,
+     "SW": 58.64,
+     "WALT": 52.6,
      "BW": 55.06
     }
    }
