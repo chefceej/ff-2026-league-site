@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-14 04:00:25 UTC",
-  "last_updated": "2026-12-14T04:00:25.179938+00:00"
+  "updated_at": "2026-12-14 04:10:21 UTC",
+  "last_updated": "2026-12-14T04:10:21.256258+00:00"
  },
  "teams": [
   {
@@ -32,7 +32,7 @@
     110.26,
     139.02,
     119.26,
-    109.72
+    119.22
    ],
    "ranking_points_by_week": [
     5.0,
@@ -48,7 +48,7 @@
     9.0,
     10.0,
     11.0,
-    9.0
+    10.0
    ],
    "cumulative_points_by_week": [
     5.0,
@@ -64,7 +64,7 @@
     92.0,
     102.0,
     113.0,
-    122.0
+    123.0
    ],
    "normalized_by_week": [
     -2.0,
@@ -80,10 +80,10 @@
     19.0,
     22.0,
     29.0,
-    29.0
+    30.0
    ],
    "rank": 1,
-   "total_ranking_points": 122.0
+   "total_ranking_points": 123.0
   },
   {
    "team_id": 2,
@@ -397,7 +397,7 @@
     101.64,
     49.0,
     75.36,
-    91.98
+    93.18
    ],
    "ranking_points_by_week": [
     2.0,
@@ -543,7 +543,7 @@
     89.86,
     122.74,
     74.38,
-    85.76
+    87.08
    ],
    "ranking_points_by_week": [
     1.0,
@@ -559,7 +559,7 @@
     4.0,
     7.0,
     1.0,
-    3.0
+    4.0
    ],
    "cumulative_points_by_week": [
     1.0,
@@ -575,7 +575,7 @@
     72.0,
     79.0,
     80.0,
-    83.0
+    84.0
    ],
    "normalized_by_week": [
     -6.0,
@@ -591,10 +591,10 @@
     -1.0,
     -1.0,
     -4.0,
-    -10.0
+    -9.0
    ],
    "rank": 8,
-   "total_ranking_points": 83.0
+   "total_ranking_points": 84.0
   },
   {
    "team_id": 12,
@@ -705,7 +705,7 @@
     1.0,
     3.0,
     2.0,
-    4.0
+    3.0
    ],
    "cumulative_points_by_week": [
     12.0,
@@ -721,7 +721,7 @@
     73.0,
     76.0,
     78.0,
-    82.0
+    81.0
    ],
    "normalized_by_week": [
     5.0,
@@ -737,10 +737,10 @@
     0.0,
     -4.0,
     -6.0,
-    -11.0
+    -12.0
    ],
    "rank": 10,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 81.0
   },
   {
    "team_id": 11,
@@ -835,7 +835,7 @@
     86.24,
     72.4,
     84.16,
-    111.38
+    113.18
    ],
    "ranking_points_by_week": [
     11.0,
@@ -851,7 +851,7 @@
     2.0,
     2.0,
     5.0,
-    10.0
+    9.0
    ],
    "cumulative_points_by_week": [
     11.0,
@@ -867,7 +867,7 @@
     56.0,
     58.0,
     63.0,
-    73.0
+    72.0
    ],
    "normalized_by_week": [
     4.0,
@@ -883,10 +883,10 @@
     -17.0,
     -22.0,
     -21.0,
-    -20.0
+    -21.0
    ],
    "rank": 12,
-   "total_ranking_points": 73.0
+   "total_ranking_points": 72.0
   }
  ],
  "top_players_by_week": [
@@ -12209,6 +12209,14 @@
      "score": 25.84
     },
     {
+     "name": "James Cook III",
+     "pro_team": "BUF",
+     "fantasy_team": "Team Made of Glass",
+     "position": "RB",
+     "slot": "RB",
+     "score": 24.6
+    },
+    {
      "name": "Chris Olave",
      "pro_team": "NO",
      "fantasy_team": "Bada Bing",
@@ -12217,12 +12225,12 @@
      "score": 24.1
     },
     {
-     "name": "James Cook III",
-     "pro_team": "BUF",
-     "fantasy_team": "Team Made of Glass",
-     "position": "RB",
-     "slot": "RB",
-     "score": 22.8
+     "name": "Matthew Golden",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "WR",
+     "slot": "WR",
+     "score": 23.4
     },
     {
      "name": "Drake London",
@@ -12273,6 +12281,14 @@
      "score": 20.2
     },
     {
+     "name": "Bills TQB",
+     "pro_team": "BUF",
+     "fantasy_team": "Tommys Least Favorite Parent",
+     "position": "QB",
+     "slot": "QB",
+     "score": 20.08
+    },
+    {
      "name": "Travis Kelce",
      "pro_team": "KC",
      "fantasy_team": "The Garbage Dump",
@@ -12295,14 +12311,6 @@
      "position": "K",
      "slot": "K",
      "score": 19.0
-    },
-    {
-     "name": "Bills TQB",
-     "pro_team": "BUF",
-     "fantasy_team": "Tommys Least Favorite Parent",
-     "position": "QB",
-     "slot": "QB",
-     "score": 18.96
     },
     {
      "name": "Raiders TQB",
@@ -12350,7 +12358,7 @@
      "fantasy_team": "Tommys Least Favorite Parent",
      "position": "RB",
      "slot": "RB",
-     "score": 16.3
+     "score": 16.5
     },
     {
      "name": "Isaiah Likely",
@@ -12441,20 +12449,20 @@
      "score": 13.92
     },
     {
-     "name": "Matthew Golden",
-     "pro_team": "GB",
-     "fantasy_team": "The Lizard Kings",
-     "position": "WR",
-     "slot": "WR",
-     "score": 13.9
-    },
-    {
      "name": "Jacory Croskey-Merritt",
      "pro_team": "WSH",
      "fantasy_team": "Bada Bing",
      "position": "RB",
      "slot": "FLEX",
      "score": 13.9
+    },
+    {
+     "name": "Christian Watson",
+     "pro_team": "GB",
+     "fantasy_team": "Charmin Ultra Soft D0ng",
+     "position": "WR",
+     "slot": "FLEX",
+     "score": 13.8
     },
     {
      "name": "Harold Fannin Jr.",
@@ -12511,14 +12519,6 @@
      "position": "RB",
      "slot": "FLEX",
      "score": 12.9
-    },
-    {
-     "name": "Christian Watson",
-     "pro_team": "GB",
-     "fantasy_team": "Charmin Ultra Soft D0ng",
-     "position": "WR",
-     "slot": "FLEX",
-     "score": 12.6
     },
     {
      "name": "Omarion Hampton",
@@ -14478,7 +14478,7 @@
    "SACK": {
     "WR": 21.6,
     "RB": 12.5,
-    "FLEX": 12.6,
+    "FLEX": 13.8,
     "TE": 6.7,
     "K": 4.0,
     "D/ST": 2.0,
@@ -14504,9 +14504,9 @@
    },
    "SWSH": {
     "TE": 7.0,
-    "QB": 18.96,
+    "QB": 20.08,
     "WR": 15.1,
-    "RB": 21.7,
+    "RB": 21.9,
     "FLEX": 7.0,
     "K": 16.0,
     "D/ST": 0.0
@@ -14531,7 +14531,7 @@
    },
    "MBJG": {
     "RB": 31.9,
-    "WR": 20.0,
+    "WR": 29.5,
     "K": 0.0,
     "D/ST": 11.0,
     "QB": 13.92,
@@ -14539,7 +14539,7 @@
     "TE": 17.0
    },
    "TMOG": {
-    "RB": 31.0,
+    "RB": 32.8,
     "WR": 30.3,
     "QB": 16.88,
     "D/ST": 12.0,
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-14T04:00:25+00:00",
+  "updated_at": "2026-12-14T04:10:21+00:00",
   "teams": {
    "SACK": {
-    "score": 91.98,
-    "projected": 94.39,
+    "score": 93.18,
+    "projected": 94.88,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14632,7 +14632,7 @@
       "slot": "FLEX",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 12.6,
+      "points": 13.8,
       "projected": 11.8,
       "status": "live",
       "kickoff": 1797211200000
@@ -14905,8 +14905,8 @@
     ]
    },
    "SWSH": {
-    "score": 85.76,
-    "projected": 100.18,
+    "score": 87.08,
+    "projected": 99.49,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -14925,7 +14925,7 @@
       "slot": "QB",
       "pro_team": "BUF",
       "opponent": "None",
-      "points": 18.96,
+      "points": 20.08,
       "projected": 19.26,
       "status": "live",
       "kickoff": 1797211200000
@@ -14947,7 +14947,7 @@
       "slot": "RB",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 16.3,
+      "points": 16.5,
       "projected": 13.81,
       "status": "live",
       "kickoff": 1797211200000
@@ -15220,8 +15220,8 @@
     ]
    },
    "MBJG": {
-    "score": 109.72,
-    "projected": 123.28,
+    "score": 119.22,
+    "projected": 131.92,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15295,7 +15295,7 @@
       "slot": "WR",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 13.9,
+      "points": 23.4,
       "projected": 14.07,
       "status": "live",
       "kickoff": 1797211200000
@@ -15325,8 +15325,8 @@
     ]
    },
    "TMOG": {
-    "score": 111.38,
-    "projected": 116.91,
+    "score": 113.18,
+    "projected": 117.07,
     "starters": [
      {
       "name": "James Cook III",
@@ -15334,7 +15334,7 @@
       "slot": "RB",
       "pro_team": "BUF",
       "opponent": "GB",
-      "points": 22.8,
+      "points": 24.6,
       "projected": 16.88,
       "status": "live",
       "kickoff": 1797211200000
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 131.34,
-    "projected": 133.45,
+    "projected": 132.83,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 62.64,
-    "projected": 63.11,
+    "projected": 62.97,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -17052,6 +17052,23 @@
      "GAY": 101.78,
      "MBJG": 109.72,
      "TMOG": 111.38,
+     "BING": 131.34,
+     "SW": 62.64,
+     "WALT": 85.9,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-14T04:10:21+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 87.08,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 119.22,
+     "TMOG": 113.18,
      "BING": 131.34,
      "SW": 62.64,
      "WALT": 85.9,
