@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-14 00:10:18 UTC",
-  "last_updated": "2026-12-14T00:10:18.600191+00:00"
+  "updated_at": "2026-12-14 00:20:19 UTC",
+  "last_updated": "2026-12-14T00:20:19.324847+00:00"
  },
  "teams": [
   {
@@ -616,7 +616,7 @@
     83.74,
     88.32,
     75.26,
-    82.6
+    85.9
    ],
    "ranking_points_by_week": [
     12.0,
@@ -762,7 +762,7 @@
     88.5,
     126.5,
     106.82,
-    99.88
+    101.78
    ],
    "ranking_points_by_week": [
     3.0,
@@ -12265,20 +12265,20 @@
      "score": 20.2
     },
     {
-     "name": "49ers TQB",
-     "pro_team": "SF",
-     "fantasy_team": "I am gay ",
-     "position": "QB",
-     "slot": "QB",
-     "score": 19.58
-    },
-    {
      "name": "Travis Kelce",
      "pro_team": "KC",
      "fantasy_team": "The Garbage Dump",
      "position": "TE",
      "slot": "TE",
      "score": 19.5
+    },
+    {
+     "name": "49ers TQB",
+     "pro_team": "SF",
+     "fantasy_team": "I am gay ",
+     "position": "QB",
+     "slot": "QB",
+     "score": 19.48
     },
     {
      "name": "Jason Sanders",
@@ -12345,6 +12345,14 @@
      "score": 16.0
     },
     {
+     "name": "Seahawks D/ST",
+     "pro_team": "SEA",
+     "fantasy_team": "I am gay ",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 16.0
+    },
+    {
      "name": "Zach Charbonnet",
      "pro_team": "SEA",
      "fantasy_team": "The Lizard Kings",
@@ -12391,14 +12399,6 @@
      "position": "QB",
      "slot": "QB",
      "score": 14.68
-    },
-    {
-     "name": "Seahawks D/ST",
-     "pro_team": "SEA",
-     "fantasy_team": "I am gay ",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 14.0
     },
     {
      "name": "Matt Gay",
@@ -12665,6 +12665,14 @@
      "score": 7.3
     },
     {
+     "name": "Konata Mumpfield",
+     "pro_team": "LAR",
+     "fantasy_team": "Walt's Warriors",
+     "position": "WR",
+     "slot": "FLEX",
+     "score": 7.2
+    },
+    {
      "name": "Breece Hall",
      "pro_team": "NYJ",
      "fantasy_team": "Walt's Warriors",
@@ -12831,14 +12839,6 @@
      "position": "D/ST",
      "slot": "D/ST",
      "score": 4.0
-    },
-    {
-     "name": "Konata Mumpfield",
-     "pro_team": "LAR",
-     "fantasy_team": "Walt's Warriors",
-     "position": "WR",
-     "slot": "FLEX",
-     "score": 3.9
     },
     {
      "name": "Eagles TQB",
@@ -14524,8 +14524,8 @@
     "WR": 26.6,
     "RB": 13.4,
     "TE": 9.5,
-    "QB": 19.58,
-    "D/ST": 14.0,
+    "QB": 19.48,
+    "D/ST": 16.0,
     "K": 10.0,
     "FLEX": 6.8
    },
@@ -14571,7 +14571,7 @@
     "QB": 0.0,
     "TE": 16.1,
     "K": 9.0,
-    "FLEX": 3.9,
+    "FLEX": 7.2,
     "D/ST": 7.0
    },
    "BW": {
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-14T00:10:18+00:00",
+  "updated_at": "2026-12-14T00:20:19+00:00",
   "teams": {
    "SACK": {
     "score": 72.68,
-    "projected": 93.91,
+    "projected": 92.19,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14696,7 +14696,7 @@
    },
    "BEND": {
     "score": 102.52,
-    "projected": 103.24,
+    "projected": 102.52,
     "starters": [
      {
       "name": "Christian McCaffrey",
@@ -14801,7 +14801,7 @@
    },
    "CJ": {
     "score": 72.84,
-    "projected": 73.43,
+    "projected": 72.84,
     "starters": [
      {
       "name": "Bijan Robinson",
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 50.5,
-    "projected": 91.34,
+    "projected": 91.22,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15011,7 +15011,7 @@
    },
    "Naug": {
     "score": 132.48,
-    "projected": 132.57,
+    "projected": 132.48,
     "starters": [
      {
       "name": "Justin Jefferson",
@@ -15115,8 +15115,8 @@
     ]
    },
    "GAY": {
-    "score": 99.88,
-    "projected": 100.16,
+    "score": 101.78,
+    "projected": 101.21,
     "starters": [
      {
       "name": "Amon-Ra St. Brown",
@@ -15157,7 +15157,7 @@
       "slot": "QB",
       "pro_team": "SF",
       "opponent": "None",
-      "points": 19.58,
+      "points": 19.48,
       "projected": 19.97,
       "status": "live",
       "kickoff": 1797197100000
@@ -15168,7 +15168,7 @@
       "slot": "D/ST",
       "pro_team": "SEA",
       "opponent": "NYG",
-      "points": 14.0,
+      "points": 16.0,
       "projected": 8.64,
       "status": "live",
       "kickoff": 1797197100000
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 95.82,
-    "projected": 122.91,
+    "projected": 121.88,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15326,7 +15326,7 @@
    },
    "TMOG": {
     "score": 75.48,
-    "projected": 102.69,
+    "projected": 102.54,
     "starters": [
      {
       "name": "James Cook III",
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 128.34,
-    "projected": 139.22,
+    "projected": 138.68,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 82.6,
-    "projected": 99.62,
+    "score": 85.9,
+    "projected": 101.99,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15715,7 +15715,7 @@
       "slot": "FLEX",
       "pro_team": "LAR",
       "opponent": "SF",
-      "points": 3.9,
+      "points": 7.2,
       "projected": 7.54,
       "status": "live",
       "kickoff": 1797197100000
@@ -15746,7 +15746,7 @@
    },
    "BW": {
     "score": 105.26,
-    "projected": 109.92,
+    "projected": 107.74,
     "starters": [
      {
       "name": "Jaxon Smith-Njigba",
@@ -16783,6 +16783,23 @@
      "BING": 128.34,
      "SW": 58.64,
      "WALT": 82.6,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-14T00:20:19+00:00",
+    "scores": {
+     "SACK": 72.68,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 50.5,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 95.82,
+     "TMOG": 75.48,
+     "BING": 128.34,
+     "SW": 58.64,
+     "WALT": 85.9,
      "BW": 105.26
     }
    }
