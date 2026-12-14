@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-14 02:20:23 UTC",
-  "last_updated": "2026-12-14T02:20:23.347771+00:00"
+  "updated_at": "2026-12-14 02:30:23 UTC",
+  "last_updated": "2026-12-14T02:30:23.845095+00:00"
  },
  "teams": [
   {
@@ -32,7 +32,7 @@
     110.26,
     139.02,
     119.26,
-    95.82
+    98.32
    ],
    "ranking_points_by_week": [
     5.0,
@@ -689,7 +689,7 @@
     89.86,
     122.74,
     74.38,
-    66.62
+    67.52
    ],
    "ranking_points_by_week": [
     1.0,
@@ -12545,6 +12545,14 @@
      "score": 11.0
     },
     {
+     "name": "Josh Jacobs",
+     "pro_team": "GB",
+     "fantasy_team": "Tommys Least Favorite Parent",
+     "position": "RB",
+     "slot": "RB",
+     "score": 10.8
+    },
+    {
      "name": "James Cook III",
      "pro_team": "BUF",
      "fantasy_team": "Team Made of Glass",
@@ -12583,14 +12591,6 @@
      "position": "K",
      "slot": "K",
      "score": 10.0
-    },
-    {
-     "name": "Josh Jacobs",
-     "pro_team": "GB",
-     "fantasy_team": "Tommys Least Favorite Parent",
-     "position": "RB",
-     "slot": "RB",
-     "score": 9.9
     },
     {
      "name": "George Kittle",
@@ -12913,6 +12913,14 @@
      "score": 2.7
     },
     {
+     "name": "Matthew Golden",
+     "pro_team": "GB",
+     "fantasy_team": "The Lizard Kings",
+     "position": "WR",
+     "slot": "WR",
+     "score": 2.5
+    },
+    {
      "name": "Christian Watson",
      "pro_team": "GB",
      "fantasy_team": "Charmin Ultra Soft D0ng",
@@ -13006,14 +13014,6 @@
      "fantasy_team": "The Lizard Kings",
      "position": "K",
      "slot": "K",
-     "score": 0.0
-    },
-    {
-     "name": "Matthew Golden",
-     "pro_team": "GB",
-     "fantasy_team": "The Lizard Kings",
-     "position": "WR",
-     "slot": "WR",
      "score": 0.0
     },
     {
@@ -14506,7 +14506,7 @@
     "TE": 7.0,
     "QB": 6.22,
     "WR": 15.1,
-    "RB": 15.3,
+    "RB": 16.2,
     "FLEX": 7.0,
     "K": 16.0,
     "D/ST": 0.0
@@ -14531,7 +14531,7 @@
    },
    "MBJG": {
     "RB": 31.9,
-    "WR": 6.1,
+    "WR": 8.6,
     "K": 0.0,
     "D/ST": 11.0,
     "QB": 13.92,
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-14T02:20:23+00:00",
+  "updated_at": "2026-12-14T02:30:23+00:00",
   "teams": {
    "SACK": {
     "score": 81.68,
-    "projected": 94.34,
+    "projected": 92.8,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14905,8 +14905,8 @@
     ]
    },
    "SWSH": {
-    "score": 66.62,
-    "projected": 97.62,
+    "score": 67.52,
+    "projected": 95.69,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -14947,7 +14947,7 @@
       "slot": "RB",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 9.9,
+      "points": 10.8,
       "projected": 13.81,
       "status": "live",
       "kickoff": 1797211200000
@@ -15220,8 +15220,8 @@
     ]
    },
    "MBJG": {
-    "score": 95.82,
-    "projected": 116.43,
+    "score": 98.32,
+    "projected": 117.73,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15295,7 +15295,7 @@
       "slot": "WR",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 0.0,
+      "points": 2.5,
       "projected": 14.07,
       "status": "live",
       "kickoff": 1797211200000
@@ -15326,7 +15326,7 @@
    },
    "TMOG": {
     "score": 85.78,
-    "projected": 104.88,
+    "projected": 102.57,
     "starters": [
      {
       "name": "James Cook III",
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 129.34,
-    "projected": 136.64,
+    "projected": 135.75,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15536,7 +15536,7 @@
    },
    "SW": {
     "score": 64.64,
-    "projected": 64.86,
+    "projected": 64.83,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -16898,6 +16898,23 @@
      "Naug": 132.48,
      "GAY": 101.78,
      "MBJG": 95.82,
+     "TMOG": 85.78,
+     "BING": 129.34,
+     "SW": 64.64,
+     "WALT": 85.9,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-14T02:30:23+00:00",
+    "scores": {
+     "SACK": 81.68,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 67.52,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 98.32,
      "TMOG": 85.78,
      "BING": 129.34,
      "SW": 64.64,
