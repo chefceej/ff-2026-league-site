@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-14 04:30:21 UTC",
-  "last_updated": "2026-12-14T04:30:21.155295+00:00"
+  "updated_at": "2026-12-14 04:40:24 UTC",
+  "last_updated": "2026-12-14T04:40:24.961365+00:00"
  },
  "teams": [
   {
@@ -324,7 +324,7 @@
     112.8,
     162.94,
     116.52,
-    61.64
+    59.64
    ],
    "ranking_points_by_week": [
     9.0,
@@ -543,7 +543,7 @@
     89.86,
     122.74,
     74.38,
-    95.78
+    102.24
    ],
    "ranking_points_by_week": [
     1.0,
@@ -559,7 +559,7 @@
     4.0,
     7.0,
     1.0,
-    5.0
+    6.0
    ],
    "cumulative_points_by_week": [
     1.0,
@@ -575,7 +575,7 @@
     72.0,
     79.0,
     80.0,
-    85.0
+    86.0
    ],
    "normalized_by_week": [
     -6.0,
@@ -591,10 +591,10 @@
     -1.0,
     -1.0,
     -4.0,
-    -7.0
+    -6.0
    ],
    "rank": 8,
-   "total_ranking_points": 85.0
+   "total_ranking_points": 86.0
   },
   {
    "team_id": 12,
@@ -778,7 +778,7 @@
     3.0,
     9.0,
     9.0,
-    6.0
+    5.0
    ],
    "cumulative_points_by_week": [
     3.0,
@@ -794,7 +794,7 @@
     55.0,
     64.0,
     73.0,
-    79.0
+    78.0
    ],
    "normalized_by_week": [
     -4.0,
@@ -810,10 +810,10 @@
     -18.0,
     -16.0,
     -11.0,
-    -13.0
+    -14.0
    ],
    "rank": 11,
-   "total_ranking_points": 79.0
+   "total_ranking_points": 78.0
   },
   {
    "team_id": 7,
@@ -835,7 +835,7 @@
     86.24,
     72.4,
     84.16,
-    115.78
+    117.18
    ],
    "ranking_points_by_week": [
     11.0,
@@ -12193,20 +12193,20 @@
      "score": 38.5
     },
     {
+     "name": "Bills TQB",
+     "pro_team": "BUF",
+     "fantasy_team": "Tommys Least Favorite Parent",
+     "position": "QB",
+     "slot": "QB",
+     "score": 35.14
+    },
+    {
      "name": "Chargers TQB",
      "pro_team": "LAC",
      "fantasy_team": "Charmin Ultra Soft D0ng",
      "position": "QB",
      "slot": "QB",
      "score": 32.58
-    },
-    {
-     "name": "Bills TQB",
-     "pro_team": "BUF",
-     "fantasy_team": "Tommys Least Favorite Parent",
-     "position": "QB",
-     "slot": "QB",
-     "score": 28.68
     },
     {
      "name": "Lions TQB",
@@ -12361,6 +12361,14 @@
      "score": 16.6
     },
     {
+     "name": "DJ Moore",
+     "pro_team": "BUF",
+     "fantasy_team": "Team Made of Glass",
+     "position": "WR",
+     "slot": "WR",
+     "score": 16.5
+    },
+    {
      "name": "Isaiah Likely",
      "pro_team": "NYG",
      "fantasy_team": "Walt's Warriors",
@@ -12407,14 +12415,6 @@
      "position": "WR",
      "slot": "WR",
      "score": 15.6
-    },
-    {
-     "name": "DJ Moore",
-     "pro_team": "BUF",
-     "fantasy_team": "Team Made of Glass",
-     "position": "WR",
-     "slot": "WR",
-     "score": 15.1
     },
     {
      "name": "Ka'imi Fairbairn",
@@ -12921,14 +12921,6 @@
      "score": 3.5
     },
     {
-     "name": "Packers D/ST",
-     "pro_team": "GB",
-     "fantasy_team": "Rock Hard Rhinos ",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 3.0
-    },
-    {
      "name": "Josh Downs",
      "pro_team": "KC",
      "fantasy_team": "Keyser Soze",
@@ -12991,6 +12983,14 @@
      "position": "TE",
      "slot": "TE",
      "score": 1.5
+    },
+    {
+     "name": "Packers D/ST",
+     "pro_team": "GB",
+     "fantasy_team": "Rock Hard Rhinos ",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 1.0
     },
     {
      "name": "Broncos D/ST",
@@ -14504,7 +14504,7 @@
    },
    "SWSH": {
     "TE": 7.0,
-    "QB": 28.68,
+    "QB": 35.14,
     "WR": 15.1,
     "RB": 22.0,
     "FLEX": 7.0,
@@ -14540,7 +14540,7 @@
    },
    "TMOG": {
     "RB": 33.4,
-    "WR": 32.3,
+    "WR": 33.7,
     "QB": 16.88,
     "D/ST": 12.0,
     "TE": 2.7,
@@ -14563,7 +14563,7 @@
     "K": 6.0,
     "FLEX": 13.1,
     "QB": 3.84,
-    "D/ST": 3.0
+    "D/ST": 1.0
    },
    "WALT": {
     "RB": 17.6,
@@ -14587,11 +14587,11 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-14T04:30:21+00:00",
+  "updated_at": "2026-12-14T04:40:24+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
-    "projected": 93.57,
+    "projected": 93.23,
     "starters": [
      {
       "name": "Ja'Marr Chase",
@@ -14905,8 +14905,8 @@
     ]
    },
    "SWSH": {
-    "score": 95.78,
-    "projected": 104.54,
+    "score": 102.24,
+    "projected": 110.02,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -14925,7 +14925,7 @@
       "slot": "QB",
       "pro_team": "BUF",
       "opponent": "None",
-      "points": 28.68,
+      "points": 35.14,
       "projected": 19.26,
       "status": "live",
       "kickoff": 1797211200000
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 119.22,
-    "projected": 130.37,
+    "projected": 129.95,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15325,8 +15325,8 @@
     ]
    },
    "TMOG": {
-    "score": 115.78,
-    "projected": 116.68,
+    "score": 117.18,
+    "projected": 117.29,
     "starters": [
      {
       "name": "James Cook III",
@@ -15345,7 +15345,7 @@
       "slot": "WR",
       "pro_team": "BUF",
       "opponent": "GB",
-      "points": 15.1,
+      "points": 16.5,
       "projected": 10.18,
       "status": "live",
       "kickoff": 1797211200000
@@ -15431,7 +15431,7 @@
    },
    "BING": {
     "score": 132.34,
-    "projected": 132.69,
+    "projected": 132.38,
     "starters": [
      {
       "name": "Omarion Hampton",
@@ -15535,8 +15535,8 @@
     ]
    },
    "SW": {
-    "score": 61.64,
-    "projected": 61.75,
+    "score": 59.64,
+    "projected": 59.66,
     "starters": [
      {
       "name": "Derrick Henry",
@@ -15632,7 +15632,7 @@
       "slot": "D/ST",
       "pro_team": "GB",
       "opponent": "BUF",
-      "points": 3.0,
+      "points": 1.0,
       "projected": 6.31,
       "status": "live",
       "kickoff": 1797211200000
@@ -17105,6 +17105,23 @@
      "TMOG": 115.78,
      "BING": 132.34,
      "SW": 61.64,
+     "WALT": 85.9,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-14T04:40:24+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 102.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 119.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
      "WALT": 85.9,
      "BW": 105.26
     }
