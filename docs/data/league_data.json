@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 03:50:18 UTC",
-  "last_updated": "2026-12-15T03:50:18.078947+00:00"
+  "updated_at": "2026-12-15 04:00:30 UTC",
+  "last_updated": "2026-12-15T04:00:30.114487+00:00"
  },
  "teams": [
   {
@@ -616,7 +616,7 @@
     83.74,
     88.32,
     75.26,
-    95.3
+    93.3
    ],
    "ranking_points_by_week": [
     12.0,
@@ -12633,14 +12633,6 @@
      "score": 9.5
     },
     {
-     "name": "Jaguars TQB",
-     "pro_team": "JAX",
-     "fantasy_team": "Walt's Warriors",
-     "position": "QB",
-     "slot": "QB",
-     "score": 9.4
-    },
-    {
      "name": "Austin Ekeler",
      "pro_team": "WSH",
      "fantasy_team": "Remeber Bendel",
@@ -12726,6 +12718,14 @@
      "fantasy_team": "Tommys Least Favorite Parent",
      "position": "WR",
      "slot": "WR",
+     "score": 7.4
+    },
+    {
+     "name": "Jaguars TQB",
+     "pro_team": "JAX",
+     "fantasy_team": "Walt's Warriors",
+     "position": "QB",
+     "slot": "QB",
      "score": 7.4
     },
     {
@@ -14568,7 +14568,7 @@
    "WALT": {
     "RB": 17.6,
     "WR": 29.0,
-    "QB": 9.4,
+    "QB": 7.4,
     "TE": 16.1,
     "K": 9.0,
     "FLEX": 7.2,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T03:50:18+00:00",
+  "updated_at": "2026-12-15T04:00:30+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 111.24,
-    "projected": 111.07,
+    "projected": 111.16,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 128.22,
-    "projected": 129.55,
+    "projected": 128.87,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 95.3,
-    "projected": 97.21,
+    "score": 93.3,
+    "projected": 94.24,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15682,7 +15682,7 @@
       "slot": "QB",
       "pro_team": "JAX",
       "opponent": "None",
-      "points": 9.4,
+      "points": 7.4,
       "projected": 15.39,
       "status": "live",
       "kickoff": 1797297300000
@@ -17395,6 +17395,23 @@
      "BING": 132.34,
      "SW": 59.64,
      "WALT": 95.3,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T04:00:30+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 111.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 128.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 93.3,
      "BW": 105.26
     }
    }
