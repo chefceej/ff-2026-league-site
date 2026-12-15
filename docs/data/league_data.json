@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 04:00:30 UTC",
-  "last_updated": "2026-12-15T04:00:30.114487+00:00"
+  "updated_at": "2026-12-15 04:10:21 UTC",
+  "last_updated": "2026-12-15T04:10:21.332879+00:00"
  },
  "teams": [
   {
@@ -80,7 +80,7 @@
     19.0,
     22.0,
     29.0,
-    32.0
+    31.0
    ],
    "rank": 1,
    "total_ranking_points": 123.0
@@ -153,7 +153,7 @@
     9.0,
     13.0,
     16.0,
-    11.0
+    10.0
    ],
    "rank": 2,
    "total_ranking_points": 102.0
@@ -226,7 +226,7 @@
     0.0,
     1.0,
     5.0,
-    5.0
+    4.0
    ],
    "rank": 3,
    "total_ranking_points": 96.0
@@ -299,7 +299,7 @@
     1.0,
     0.0,
     0.0,
-    4.0
+    3.0
    ],
    "rank": 4,
    "total_ranking_points": 95.0
@@ -372,7 +372,7 @@
     -2.0,
     3.0,
     9.0,
-    3.0
+    2.0
    ],
    "rank": 5,
    "total_ranking_points": 94.0
@@ -413,7 +413,7 @@
     6.0,
     1.0,
     3.0,
-    3.0
+    4.0
    ],
    "cumulative_points_by_week": [
     2.0,
@@ -429,7 +429,7 @@
     84.0,
     85.0,
     88.0,
-    91.0
+    92.0
    ],
    "normalized_by_week": [
     -5.0,
@@ -448,7 +448,7 @@
     0.0
    ],
    "rank": 6,
-   "total_ranking_points": 91.0
+   "total_ranking_points": 92.0
   },
   {
    "team_id": 6,
@@ -518,7 +518,7 @@
     -12.0,
     -15.0,
     -7.0,
-    -2.0
+    -3.0
    ],
    "rank": 7,
    "total_ranking_points": 89.0
@@ -591,83 +591,10 @@
     -1.0,
     -1.0,
     -4.0,
-    -3.0
+    -4.0
    ],
    "rank": 8,
    "total_ranking_points": 88.0
-  },
-  {
-   "team_id": 9,
-   "team_name": "Walt's Warriors",
-   "team_abbrev": "WALT",
-   "abbrev": "WALT",
-   "owner": "Matthew  Walter",
-   "scores_by_week": [
-    136.0,
-    55.66,
-    82.28,
-    121.48,
-    142.54,
-    122.24,
-    119.08,
-    99.52,
-    106.08,
-    99.28,
-    83.74,
-    88.32,
-    75.26,
-    93.3
-   ],
-   "ranking_points_by_week": [
-    12.0,
-    1.0,
-    2.0,
-    10.0,
-    10.0,
-    11.0,
-    10.0,
-    5.0,
-    8.0,
-    3.0,
-    1.0,
-    3.0,
-    2.0,
-    4.0
-   ],
-   "cumulative_points_by_week": [
-    12.0,
-    13.0,
-    15.0,
-    25.0,
-    35.0,
-    46.0,
-    56.0,
-    61.0,
-    69.0,
-    72.0,
-    73.0,
-    76.0,
-    78.0,
-    82.0
-   ],
-   "normalized_by_week": [
-    5.0,
-    1.0,
-    -4.0,
-    -2.0,
-    1.0,
-    6.0,
-    9.0,
-    10.0,
-    10.0,
-    6.0,
-    0.0,
-    -4.0,
-    -6.0,
-    -9.0
-   ],
-   "rank": 9,
-   "total_ranking_points": 82.0
   },
   {
    "team_id": 12,
@@ -737,10 +664,83 @@
     -8.0,
     -10.0,
     -8.0,
-    -9.0
+    -10.0
+   ],
+   "rank": 9,
+   "total_ranking_points": 82.0
+  },
+  {
+   "team_id": 9,
+   "team_name": "Walt's Warriors",
+   "team_abbrev": "WALT",
+   "abbrev": "WALT",
+   "owner": "Matthew  Walter",
+   "scores_by_week": [
+    136.0,
+    55.66,
+    82.28,
+    121.48,
+    142.54,
+    122.24,
+    119.08,
+    99.52,
+    106.08,
+    99.28,
+    83.74,
+    88.32,
+    75.26,
+    93.1
+   ],
+   "ranking_points_by_week": [
+    12.0,
+    1.0,
+    2.0,
+    10.0,
+    10.0,
+    11.0,
+    10.0,
+    5.0,
+    8.0,
+    3.0,
+    1.0,
+    3.0,
+    2.0,
+    3.0
+   ],
+   "cumulative_points_by_week": [
+    12.0,
+    13.0,
+    15.0,
+    25.0,
+    35.0,
+    46.0,
+    56.0,
+    61.0,
+    69.0,
+    72.0,
+    73.0,
+    76.0,
+    78.0,
+    81.0
+   ],
+   "normalized_by_week": [
+    5.0,
+    1.0,
+    -4.0,
+    -2.0,
+    1.0,
+    6.0,
+    9.0,
+    10.0,
+    10.0,
+    6.0,
+    0.0,
+    -4.0,
+    -6.0,
+    -11.0
    ],
    "rank": 10,
-   "total_ranking_points": 82.0
+   "total_ranking_points": 81.0
   },
   {
    "team_id": 11,
@@ -810,7 +810,7 @@
     -18.0,
     -16.0,
     -11.0,
-    -13.0
+    -14.0
    ],
    "rank": 11,
    "total_ranking_points": 78.0
@@ -883,7 +883,7 @@
     -17.0,
     -22.0,
     -21.0,
-    -19.0
+    -20.0
    ],
    "rank": 12,
    "total_ranking_points": 72.0
@@ -12721,20 +12721,20 @@
      "score": 7.4
     },
     {
-     "name": "Jaguars TQB",
-     "pro_team": "JAX",
-     "fantasy_team": "Walt's Warriors",
-     "position": "QB",
-     "slot": "QB",
-     "score": 7.4
-    },
-    {
      "name": "T.J. Hockenson",
      "pro_team": "MIN",
      "fantasy_team": "Bada Bing",
      "position": "TE",
      "slot": "TE",
      "score": 7.3
+    },
+    {
+     "name": "Jaguars TQB",
+     "pro_team": "JAX",
+     "fantasy_team": "Walt's Warriors",
+     "position": "QB",
+     "slot": "QB",
+     "score": 7.2
     },
     {
      "name": "Konata Mumpfield",
@@ -14568,7 +14568,7 @@
    "WALT": {
     "RB": 17.6,
     "WR": 29.0,
-    "QB": 7.4,
+    "QB": 7.2,
     "TE": 16.1,
     "K": 9.0,
     "FLEX": 7.2,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T04:00:30+00:00",
+  "updated_at": "2026-12-15T04:10:21+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 111.24,
-    "projected": 111.16,
+    "projected": 111.24,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 128.22,
-    "projected": 128.87,
+    "projected": 128.22,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 93.3,
-    "projected": 94.24,
+    "score": 93.1,
+    "projected": 93.1,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15682,7 +15682,7 @@
       "slot": "QB",
       "pro_team": "JAX",
       "opponent": "None",
-      "points": 7.4,
+      "points": 7.2,
       "projected": 15.39,
       "status": "live",
       "kickoff": 1797297300000
@@ -17412,6 +17412,23 @@
      "BING": 132.34,
      "SW": 59.64,
      "WALT": 93.3,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T04:10:21+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 111.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 128.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 93.1,
      "BW": 105.26
     }
    }
