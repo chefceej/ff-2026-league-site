@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 03:10:21 UTC",
-  "last_updated": "2026-12-15T03:10:21.293774+00:00"
+  "updated_at": "2026-12-15 03:20:24 UTC",
+  "last_updated": "2026-12-15T03:20:24.788880+00:00"
  },
  "teams": [
   {
@@ -689,7 +689,7 @@
     83.74,
     88.32,
     75.26,
-    88.22
+    90.26
    ],
    "ranking_points_by_week": [
     12.0,
@@ -12881,6 +12881,14 @@
      "score": 4.4
     },
     {
+     "name": "Jaguars TQB",
+     "pro_team": "JAX",
+     "fantasy_team": "Walt's Warriors",
+     "position": "QB",
+     "slot": "QB",
+     "score": 4.36
+    },
+    {
      "name": "Sam LaPorta",
      "pro_team": "DET",
      "fantasy_team": "Keyser Soze",
@@ -12951,14 +12959,6 @@
      "position": "TE",
      "slot": "TE",
      "score": 2.7
-    },
-    {
-     "name": "Jaguars TQB",
-     "pro_team": "JAX",
-     "fantasy_team": "Walt's Warriors",
-     "position": "QB",
-     "slot": "QB",
-     "score": 2.32
     },
     {
      "name": "Mike Evans",
@@ -14568,7 +14568,7 @@
    "WALT": {
     "RB": 17.6,
     "WR": 29.0,
-    "QB": 2.32,
+    "QB": 4.36,
     "TE": 16.1,
     "K": 9.0,
     "FLEX": 7.2,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T03:10:21+00:00",
+  "updated_at": "2026-12-15T03:20:24+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 109.24,
-    "projected": 109.51,
+    "projected": 109.43,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 124.22,
-    "projected": 128.68,
+    "projected": 127.39,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 88.22,
-    "projected": 94.65,
+    "score": 90.26,
+    "projected": 94.82,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15682,7 +15682,7 @@
       "slot": "QB",
       "pro_team": "JAX",
       "opponent": "None",
-      "points": 2.32,
+      "points": 4.36,
       "projected": 15.39,
       "status": "live",
       "kickoff": 1797297300000
@@ -17327,6 +17327,23 @@
      "BING": 132.34,
      "SW": 59.64,
      "WALT": 88.22,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T03:20:24+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 109.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 124.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 90.26,
      "BW": 105.26
     }
    }
