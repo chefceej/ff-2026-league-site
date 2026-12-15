@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 01:10:18 UTC",
-  "last_updated": "2026-12-15T01:10:18.526598+00:00"
+  "updated_at": "2026-12-15 01:20:19 UTC",
+  "last_updated": "2026-12-15T01:20:19.979876+00:00"
  },
  "teams": [
   {
@@ -194,7 +194,7 @@
     7.0,
     8.0,
     8.0,
-    8.0
+    7.0
    ],
    "cumulative_points_by_week": [
     4.0,
@@ -210,7 +210,7 @@
     73.0,
     81.0,
     89.0,
-    97.0
+    96.0
    ],
    "normalized_by_week": [
     -3.0,
@@ -226,10 +226,10 @@
     0.0,
     1.0,
     5.0,
-    5.0
+    4.0
    ],
    "rank": 3,
-   "total_ranking_points": 97.0
+   "total_ranking_points": 96.0
   },
   {
    "team_id": 8,
@@ -543,7 +543,7 @@
     89.86,
     122.74,
     74.38,
-    102.24
+    112.24
    ],
    "ranking_points_by_week": [
     1.0,
@@ -559,7 +559,7 @@
     4.0,
     7.0,
     1.0,
-    6.0
+    8.0
    ],
    "cumulative_points_by_week": [
     1.0,
@@ -575,7 +575,7 @@
     72.0,
     79.0,
     80.0,
-    86.0
+    88.0
    ],
    "normalized_by_week": [
     -6.0,
@@ -591,10 +591,10 @@
     -1.0,
     -1.0,
     -4.0,
-    -6.0
+    -4.0
    ],
    "rank": 8,
-   "total_ranking_points": 86.0
+   "total_ranking_points": 88.0
   },
   {
    "team_id": 12,
@@ -632,7 +632,7 @@
     5.0,
     5.0,
     6.0,
-    7.0
+    6.0
    ],
    "cumulative_points_by_week": [
     7.0,
@@ -648,7 +648,7 @@
     65.0,
     70.0,
     76.0,
-    83.0
+    82.0
    ],
    "normalized_by_week": [
     0.0,
@@ -664,10 +664,10 @@
     -8.0,
     -10.0,
     -8.0,
-    -9.0
+    -10.0
    ],
    "rank": 9,
-   "total_ranking_points": 83.0
+   "total_ranking_points": 82.0
   },
   {
    "team_id": 9,
@@ -12617,6 +12617,14 @@
      "score": 10.1
     },
     {
+     "name": "Jaguars D/ST",
+     "pro_team": "JAX",
+     "fantasy_team": "Tommys Least Favorite Parent",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "score": 10.0
+    },
+    {
      "name": "Wil Lutz",
      "pro_team": "DEN",
      "fantasy_team": "I am gay ",
@@ -12999,14 +13007,6 @@
      "position": "D/ST",
      "slot": "D/ST",
      "score": 1.0
-    },
-    {
-     "name": "Jaguars D/ST",
-     "pro_team": "JAX",
-     "fantasy_team": "Tommys Least Favorite Parent",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 0.0
     },
     {
      "name": "D'Andre Swift",
@@ -14509,7 +14509,7 @@
     "RB": 22.0,
     "FLEX": 7.0,
     "K": 16.0,
-    "D/ST": 0.0
+    "D/ST": 10.0
    },
    "Naug": {
     "WR": 34.4,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T01:10:18+00:00",
+  "updated_at": "2026-12-15T01:20:19+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14905,8 +14905,8 @@
     ]
    },
    "SWSH": {
-    "score": 102.24,
-    "projected": 109.89,
+    "score": 112.24,
+    "projected": 109.93,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15002,9 +15002,9 @@
       "slot": "D/ST",
       "pro_team": "JAX",
       "opponent": "PIT",
-      "points": 0.0,
+      "points": 10.0,
       "projected": 7.65,
-      "status": "pre",
+      "status": "live",
       "kickoff": 1797297300000
      }
     ]
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 119.22,
-    "projected": 129.9,
+    "projected": 129.73,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15253,7 +15253,7 @@
       "opponent": "PIT",
       "points": 0.0,
       "projected": 10.68,
-      "status": "pre",
+      "status": "live",
       "kickoff": 1797297300000
      },
      {
@@ -15641,7 +15641,7 @@
    },
    "WALT": {
     "score": 85.9,
-    "projected": 101.29,
+    "projected": 101.05,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15684,7 +15684,7 @@
       "opponent": "None",
       "points": 0.0,
       "projected": 15.39,
-      "status": "pre",
+      "status": "live",
       "kickoff": 1797297300000
      },
      {
@@ -17116,6 +17116,23 @@
      "BEND": 102.52,
      "CJ": 72.84,
      "SWSH": 102.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 119.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 85.9,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T01:20:19+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 112.24,
      "Naug": 132.48,
      "GAY": 101.78,
      "MBJG": 119.22,
