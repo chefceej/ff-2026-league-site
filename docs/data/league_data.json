@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 03:00:24 UTC",
-  "last_updated": "2026-12-15T03:00:24.118462+00:00"
+  "updated_at": "2026-12-15 03:10:21 UTC",
+  "last_updated": "2026-12-15T03:10:21.293774+00:00"
  },
  "teams": [
   {
@@ -543,7 +543,7 @@
     89.86,
     122.74,
     74.38,
-    111.24
+    109.24
    ],
    "ranking_points_by_week": [
     1.0,
@@ -689,7 +689,7 @@
     83.74,
     88.32,
     75.26,
-    86.58
+    88.22
    ],
    "ranking_points_by_week": [
     12.0,
@@ -12649,14 +12649,6 @@
      "score": 9.0
     },
     {
-     "name": "Jaguars D/ST",
-     "pro_team": "JAX",
-     "fantasy_team": "Tommys Least Favorite Parent",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "score": 9.0
-    },
-    {
      "name": "Spencer Shrader",
      "pro_team": "IND",
      "fantasy_team": "Walt's Warriors",
@@ -12750,6 +12742,14 @@
      "fantasy_team": "Tommys Least Favorite Parent",
      "position": "RB",
      "slot": "FLEX",
+     "score": 7.0
+    },
+    {
+     "name": "Jaguars D/ST",
+     "pro_team": "JAX",
+     "fantasy_team": "Tommys Least Favorite Parent",
+     "position": "D/ST",
+     "slot": "D/ST",
      "score": 7.0
     },
     {
@@ -12953,6 +12953,14 @@
      "score": 2.7
     },
     {
+     "name": "Jaguars TQB",
+     "pro_team": "JAX",
+     "fantasy_team": "Walt's Warriors",
+     "position": "QB",
+     "slot": "QB",
+     "score": 2.32
+    },
+    {
      "name": "Mike Evans",
      "pro_team": "SF",
      "fantasy_team": "Bada Bing",
@@ -13015,14 +13023,6 @@
      "position": "D/ST",
      "slot": "D/ST",
      "score": 1.0
-    },
-    {
-     "name": "Jaguars TQB",
-     "pro_team": "JAX",
-     "fantasy_team": "Walt's Warriors",
-     "position": "QB",
-     "slot": "QB",
-     "score": 0.68
     },
     {
      "name": "D'Andre Swift",
@@ -14509,7 +14509,7 @@
     "RB": 22.0,
     "FLEX": 7.0,
     "K": 16.0,
-    "D/ST": 9.0
+    "D/ST": 7.0
    },
    "Naug": {
     "WR": 34.4,
@@ -14568,7 +14568,7 @@
    "WALT": {
     "RB": 17.6,
     "WR": 29.0,
-    "QB": 0.68,
+    "QB": 2.32,
     "TE": 16.1,
     "K": 9.0,
     "FLEX": 7.2,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T03:00:24+00:00",
+  "updated_at": "2026-12-15T03:10:21+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14905,8 +14905,8 @@
     ]
    },
    "SWSH": {
-    "score": 111.24,
-    "projected": 110.58,
+    "score": 109.24,
+    "projected": 109.51,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15002,7 +15002,7 @@
       "slot": "D/ST",
       "pro_team": "JAX",
       "opponent": "PIT",
-      "points": 9.0,
+      "points": 7.0,
       "projected": 7.65,
       "status": "live",
       "kickoff": 1797297300000
@@ -15221,7 +15221,7 @@
    },
    "MBJG": {
     "score": 124.22,
-    "projected": 129.43,
+    "projected": 128.68,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 86.58,
-    "projected": 94.09,
+    "score": 88.22,
+    "projected": 94.65,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15682,7 +15682,7 @@
       "slot": "QB",
       "pro_team": "JAX",
       "opponent": "None",
-      "points": 0.68,
+      "points": 2.32,
       "projected": 15.39,
       "status": "live",
       "kickoff": 1797297300000
@@ -17310,6 +17310,23 @@
      "BING": 132.34,
      "SW": 59.64,
      "WALT": 86.58,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T03:10:21+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 109.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 124.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 88.22,
      "BW": 105.26
     }
    }
