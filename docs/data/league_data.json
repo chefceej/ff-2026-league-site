@@ -8,8 +8,8 @@
   "current_matchup_week": 14,
   "total_matchup_weeks": 14,
   "playoff_cutoff": 6,
-  "updated_at": "2026-12-15 02:10:32 UTC",
-  "last_updated": "2026-12-15T02:10:32.420546+00:00"
+  "updated_at": "2026-12-15 02:20:19 UTC",
+  "last_updated": "2026-12-15T02:20:19.079936+00:00"
  },
  "teams": [
   {
@@ -32,7 +32,7 @@
     110.26,
     139.02,
     119.26,
-    122.22
+    123.22
    ],
    "ranking_points_by_week": [
     5.0,
@@ -689,7 +689,7 @@
     83.74,
     88.32,
     75.26,
-    83.62
+    84.18
    ],
    "ranking_points_by_week": [
     12.0,
@@ -12897,6 +12897,14 @@
      "score": 4.0
     },
     {
+     "name": "Cam Little",
+     "pro_team": "JAX",
+     "fantasy_team": "The Lizard Kings",
+     "position": "K",
+     "slot": "K",
+     "score": 4.0
+    },
+    {
      "name": "Tyler Bass",
      "pro_team": "BUF",
      "fantasy_team": "Bada Bing",
@@ -12927,14 +12935,6 @@
      "position": "RB",
      "slot": "RB",
      "score": 3.5
-    },
-    {
-     "name": "Cam Little",
-     "pro_team": "JAX",
-     "fantasy_team": "The Lizard Kings",
-     "position": "K",
-     "slot": "K",
-     "score": 3.0
     },
     {
      "name": "Josh Downs",
@@ -13038,7 +13038,7 @@
      "fantasy_team": "Walt's Warriors",
      "position": "QB",
      "slot": "QB",
-     "score": -2.28
+     "score": -1.72
     }
    ]
   }
@@ -14532,7 +14532,7 @@
    "MBJG": {
     "RB": 31.9,
     "WR": 29.5,
-    "K": 3.0,
+    "K": 4.0,
     "D/ST": 11.0,
     "QB": 13.92,
     "FLEX": 15.9,
@@ -14568,7 +14568,7 @@
    "WALT": {
     "RB": 17.6,
     "WR": 29.0,
-    "QB": -2.28,
+    "QB": -1.72,
     "TE": 16.1,
     "K": 9.0,
     "FLEX": 7.2,
@@ -14587,7 +14587,7 @@
  ],
  "live": {
   "week": 14,
-  "updated_at": "2026-12-15T02:10:32+00:00",
+  "updated_at": "2026-12-15T02:20:19+00:00",
   "teams": {
    "SACK": {
     "score": 93.18,
@@ -14906,7 +14906,7 @@
    },
    "SWSH": {
     "score": 110.24,
-    "projected": 110.0,
+    "projected": 110.03,
     "starters": [
      {
       "name": "Brock Bowers",
@@ -15220,8 +15220,8 @@
     ]
    },
    "MBJG": {
-    "score": 122.22,
-    "projected": 129.56,
+    "score": 123.22,
+    "projected": 129.74,
     "starters": [
      {
       "name": "Jonathan Taylor",
@@ -15251,7 +15251,7 @@
       "slot": "K",
       "pro_team": "JAX",
       "opponent": "PIT",
-      "points": 3.0,
+      "points": 4.0,
       "projected": 10.68,
       "status": "live",
       "kickoff": 1797297300000
@@ -15640,8 +15640,8 @@
     ]
    },
    "WALT": {
-    "score": 83.62,
-    "projected": 94.19,
+    "score": 84.18,
+    "projected": 93.58,
     "starters": [
      {
       "name": "Ashton Jeanty",
@@ -15682,7 +15682,7 @@
       "slot": "QB",
       "pro_team": "JAX",
       "opponent": "None",
-      "points": -2.28,
+      "points": -1.72,
       "projected": 15.39,
       "status": "live",
       "kickoff": 1797297300000
@@ -17242,6 +17242,23 @@
      "BING": 132.34,
      "SW": 59.64,
      "WALT": 83.62,
+     "BW": 105.26
+    }
+   },
+   {
+    "t": "2026-12-15T02:20:19+00:00",
+    "scores": {
+     "SACK": 93.18,
+     "BEND": 102.52,
+     "CJ": 72.84,
+     "SWSH": 110.24,
+     "Naug": 132.48,
+     "GAY": 101.78,
+     "MBJG": 123.22,
+     "TMOG": 117.18,
+     "BING": 132.34,
+     "SW": 59.64,
+     "WALT": 84.18,
      "BW": 105.26
     }
    }
