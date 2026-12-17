@@ -3,7 +3,7 @@
  "season": 2026,
  "is_playoff": true,
  "status": "upcoming",
- "fetched_at": "2026-12-16T17:49:26.940711Z",
+ "fetched_at": "2026-12-17T14:00:22.385645Z",
  "matchups": [
   {
    "home": {
@@ -114,7 +114,7 @@
       "pro_team": "JAX",
       "position": "RB",
       "slot": "RB/WR/TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "HOU",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -309,7 +309,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 117.07,
+    "projected_total": 118.27,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -433,7 +433,7 @@
       "pro_team": "MIN",
       "position": "TE",
       "slot": "TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DET",
       "kickoff": "2026-12-21T01:20:00Z",
       "on_bye": false,
@@ -470,17 +470,17 @@
       "actual": 0.0
      },
      {
-      "player_id": -16028,
-      "name": "Commanders D/ST",
-      "pro_team": "WSH",
+      "player_id": -16012,
+      "name": "Chiefs D/ST",
+      "pro_team": "KC",
       "position": "D/ST",
       "slot": "D/ST",
       "injury": "",
-      "opponent": "ATL",
-      "kickoff": "2026-12-20T18:00:00Z",
+      "opponent": "NE",
+      "kickoff": "2026-12-22T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.87,
+      "projected": 9.07,
       "actual": 0.0
      }
     ],
@@ -583,7 +583,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 102.51,
+    "projected_total": 103.22,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -593,7 +593,7 @@
       "pro_team": "DAL",
       "position": "WR",
       "slot": "RB/WR/TE",
-      "injury": "Q",
+      "injury": "",
       "opponent": "LAR",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -637,7 +637,7 @@
       "pro_team": "DAL",
       "position": "WR",
       "slot": "RB/WR/TE",
-      "injury": "Q",
+      "injury": "",
       "opponent": "LAR",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -665,7 +665,7 @@
       "pro_team": "BAL",
       "position": "WR",
       "slot": "WR",
-      "injury": "",
+      "injury": "Q",
       "opponent": "PIT",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -688,20 +688,6 @@
       "actual": 0.0
      },
      {
-      "player_id": 4360248,
-      "name": "Kyle Pitts Sr.",
-      "pro_team": "ATL",
-      "position": "TE",
-      "slot": "TE",
-      "injury": "",
-      "opponent": "WSH",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 6.16,
-      "actual": 0.0
-     },
-     {
       "player_id": -15006,
       "name": "Cowboys TQB",
       "pro_team": "DAL",
@@ -713,20 +699,6 @@
       "on_bye": false,
       "played": false,
       "projected": 16.6,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4567104,
-      "name": "Will Reichard",
-      "pro_team": "MIN",
-      "position": "K",
-      "slot": "K",
-      "injury": "",
-      "opponent": "DET",
-      "kickoff": "2026-12-21T01:20:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 10.52,
       "actual": 0.0
      },
      {
@@ -756,6 +728,34 @@
       "played": false,
       "projected": 8.27,
       "actual": 0.0
+     },
+     {
+      "player_id": 4361411,
+      "name": "Pat Freiermuth",
+      "pro_team": "PIT",
+      "position": "TE",
+      "slot": "TE",
+      "injury": "",
+      "opponent": "BAL",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 6.19,
+      "actual": 0.0
+     },
+     {
+      "player_id": 5081335,
+      "name": "Drew Stevens",
+      "pro_team": "WSH",
+      "position": "K",
+      "slot": "K",
+      "injury": "",
+      "opponent": "ATL",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 11.2,
+      "actual": 0.0
      }
     ],
     "bench": [
@@ -774,6 +774,20 @@
       "actual": 0.0
      },
      {
+      "player_id": 4360248,
+      "name": "Kyle Pitts Sr.",
+      "pro_team": "ATL",
+      "position": "TE",
+      "slot": "BE",
+      "injury": "Q",
+      "opponent": "WSH",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 6.16,
+      "actual": 0.0
+     },
+     {
       "player_id": 4360569,
       "name": "Jordan Mason",
       "pro_team": "MIN",
@@ -785,6 +799,20 @@
       "on_bye": false,
       "played": false,
       "projected": 8.49,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4567104,
+      "name": "Will Reichard",
+      "pro_team": "MIN",
+      "position": "K",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "DET",
+      "kickoff": "2026-12-21T01:20:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 10.52,
       "actual": 0.0
      },
      {
@@ -813,34 +841,6 @@
       "on_bye": false,
       "played": false,
       "projected": 7.15,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4361411,
-      "name": "Pat Freiermuth",
-      "pro_team": "PIT",
-      "position": "TE",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "BAL",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 6.19,
-      "actual": 0.0
-     },
-     {
-      "player_id": 5081335,
-      "name": "Drew Stevens",
-      "pro_team": "WSH",
-      "position": "K",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "ATL",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 11.2,
       "actual": 0.0
      }
     ]
@@ -897,7 +897,7 @@
       "pro_team": "DAL",
       "position": "RB",
       "slot": "RB",
-      "injury": "Q",
+      "injury": "",
       "opponent": "LAR",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -927,7 +927,7 @@
       "pro_team": "DAL",
       "position": "RB",
       "slot": "RB",
-      "injury": "Q",
+      "injury": "",
       "opponent": "LAR",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -1215,7 +1215,7 @@
       "pro_team": "LAR",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DAL",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -1243,7 +1243,7 @@
       "pro_team": "GB",
       "position": "TE",
       "slot": "TE",
-      "injury": "O",
+      "injury": "IR",
       "opponent": "MIA",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -1700,7 +1700,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 99.68,
+    "projected_total": 105.81,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -1719,17 +1719,17 @@
       "actual": 0.0
      },
      {
-      "player_id": -15026,
-      "name": "Seahawks TQB",
-      "pro_team": "SEA",
+      "player_id": -15027,
+      "name": "Buccaneers TQB",
+      "pro_team": "TB",
       "position": "QB",
       "slot": "TQB",
       "injury": "",
       "opponent": "",
-      "kickoff": "2026-12-19T22:00:00Z",
+      "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.14,
+      "projected": 17.99,
       "actual": 0.0
      },
      {
@@ -1760,6 +1760,20 @@
       "on_bye": false,
       "played": false,
       "projected": 19.33,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4870808,
+      "name": "Jeremiyah Love",
+      "pro_team": "ARI",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "IR",
+      "opponent": "NYJ",
+      "kickoff": "2026-12-20T21:05:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 10.03,
       "actual": 0.0
      },
      {
@@ -1810,7 +1824,7 @@
       "pro_team": "CLE",
       "position": "TE",
       "slot": "TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "NYG",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -1847,49 +1861,21 @@
       "actual": 0.0
      },
      {
-      "player_id": -15026,
-      "name": "Seahawks TQB",
-      "pro_team": "SEA",
+      "player_id": -15027,
+      "name": "Buccaneers TQB",
+      "pro_team": "TB",
       "position": "QB",
       "slot": "TQB",
       "injury": "",
       "opponent": "",
-      "kickoff": "2026-12-19T22:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 15.14,
-      "actual": 0.0
-     },
-     {
-      "player_id": 3068267,
-      "name": "Austin Ekeler",
-      "pro_team": "WSH",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "ATL",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.75,
+      "projected": 17.99,
       "actual": 0.0
      }
     ],
     "bench": [
-     {
-      "player_id": 4870808,
-      "name": "Jeremiyah Love",
-      "pro_team": "ARI",
-      "position": "RB",
-      "slot": "IR",
-      "injury": "IR",
-      "opponent": "NYJ",
-      "kickoff": "2026-12-20T21:05:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 10.03,
-      "actual": 0.0
-     },
      {
       "player_id": 3916433,
       "name": "Jakobi Meyers",
@@ -1961,17 +1947,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 2576336,
-      "name": "Ameer Abdullah",
-      "pro_team": "JAX",
+      "player_id": 3068267,
+      "name": "Austin Ekeler",
+      "pro_team": "WSH",
       "position": "RB",
       "slot": "BE",
       "injury": "",
-      "opponent": "HOU",
+      "opponent": "ATL",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 0.03,
+      "projected": 6.75,
       "actual": 0.0
      }
     ]
@@ -2026,7 +2012,7 @@
       "pro_team": "GB",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "MIA",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -2056,7 +2042,7 @@
       "pro_team": "LV",
       "position": "TE",
       "slot": "TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DEN",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
@@ -2098,7 +2084,7 @@
       "pro_team": "GB",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "MIA",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -2288,7 +2274,7 @@
       "pro_team": "TEN",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "IND",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -2346,7 +2332,7 @@
       "pro_team": "TEN",
       "position": "RB",
       "slot": "RB",
-      "injury": "",
+      "injury": "Q",
       "opponent": "IND",
       "kickoff": "2026-12-20T18:00:00Z",
       "on_bye": false,
@@ -2676,7 +2662,7 @@
       "pro_team": "LAR",
       "position": "WR",
       "slot": "RB/WR/TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "DAL",
       "kickoff": "2026-12-20T21:25:00Z",
       "on_bye": false,
