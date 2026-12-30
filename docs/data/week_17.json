@@ -3,7 +3,7 @@
  "season": 2026,
  "is_playoff": true,
  "status": "upcoming",
- "fetched_at": "2026-12-29T15:39:18.410140Z",
+ "fetched_at": "2026-12-30T14:55:06.513474Z",
  "matchups": [
   {
    "home": {
@@ -18,7 +18,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 101.06,
+    "projected_total": 106.58,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -33,7 +33,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.5,
+      "projected": 17.52,
       "actual": 0.0
      },
      {
@@ -47,7 +47,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.23,
+      "projected": 15.82,
       "actual": 0.0
      },
      {
@@ -61,23 +61,23 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.14,
+      "projected": 12.15,
       "actual": 0.0
      }
     ],
     "lineup": [
      {
-      "player_id": 4685382,
-      "name": "Omarion Hampton",
-      "pro_team": "LAC",
+      "player_id": 4362238,
+      "name": "Chase Brown",
+      "pro_team": "CIN",
       "position": "RB",
       "slot": "RB",
       "injury": "",
-      "opponent": "KC",
-      "kickoff": "2027-01-03T01:00:00Z",
+      "opponent": "BAL",
+      "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.59,
+      "projected": 11.18,
       "actual": 0.0
      },
      {
@@ -91,7 +91,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.14,
+      "projected": 12.15,
       "actual": 0.0
      },
      {
@@ -105,7 +105,21 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.62,
+      "projected": 10.63,
+      "actual": 0.0
+     },
+     {
+      "player_id": 16737,
+      "name": "Mike Evans",
+      "pro_team": "SF",
+      "position": "WR",
+      "slot": "RB/WR/TE",
+      "injury": "Q",
+      "opponent": "PHI",
+      "kickoff": "2027-01-03T21:25:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 11.16,
       "actual": 0.0
      },
      {
@@ -119,21 +133,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.5,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4575131,
-      "name": "Jacory Croskey-Merritt",
-      "pro_team": "WSH",
-      "position": "RB",
-      "slot": "RB/WR/TE",
-      "injury": "",
-      "opponent": "JAX",
-      "kickoff": "2027-01-02T21:30:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 8.89,
+      "projected": 17.52,
       "actual": 0.0
      },
      {
@@ -147,7 +147,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.23,
+      "projected": 15.82,
       "actual": 0.0
      },
      {
@@ -175,37 +175,37 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.81,
+      "projected": 9.82,
       "actual": 0.0
      },
      {
-      "player_id": -16008,
-      "name": "Lions D/ST",
-      "pro_team": "DET",
+      "player_id": -16012,
+      "name": "Chiefs D/ST",
+      "pro_team": "KC",
       "position": "D/ST",
       "slot": "D/ST",
       "injury": "",
-      "opponent": "CHI",
-      "kickoff": "2027-01-03T21:25:00Z",
+      "opponent": "LAC",
+      "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.02,
+      "projected": 9.04,
       "actual": 0.0
      }
     ],
     "bench": [
      {
-      "player_id": 4362238,
-      "name": "Chase Brown",
-      "pro_team": "CIN",
+      "player_id": 4685382,
+      "name": "Omarion Hampton",
+      "pro_team": "LAC",
       "position": "RB",
       "slot": "BE",
       "injury": "",
-      "opponent": "BAL",
-      "kickoff": "2027-01-01T01:15:00Z",
+      "opponent": "KC",
+      "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.18,
+      "projected": 10.6,
       "actual": 0.0
      },
      {
@@ -223,17 +223,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 16737,
-      "name": "Mike Evans",
-      "pro_team": "SF",
-      "position": "WR",
+      "player_id": 4575131,
+      "name": "Jacory Croskey-Merritt",
+      "pro_team": "WSH",
+      "position": "RB",
       "slot": "BE",
-      "injury": "Q",
-      "opponent": "PHI",
-      "kickoff": "2027-01-03T21:25:00Z",
+      "injury": "",
+      "opponent": "JAX",
+      "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.15,
+      "projected": 8.91,
       "actual": 0.0
      },
      {
@@ -251,31 +251,31 @@
       "actual": 0.0
      },
      {
-      "player_id": -15011,
-      "name": "Colts TQB",
-      "pro_team": "IND",
-      "position": "QB",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 15.18,
-      "actual": 0.0
-     },
-     {
-      "player_id": -16012,
-      "name": "Chiefs D/ST",
-      "pro_team": "KC",
+      "player_id": -16008,
+      "name": "Lions D/ST",
+      "pro_team": "DET",
       "position": "D/ST",
       "slot": "BE",
       "injury": "",
-      "opponent": "LAC",
-      "kickoff": "2027-01-03T01:00:00Z",
+      "opponent": "CHI",
+      "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.06,
+      "projected": 6.02,
+      "actual": 0.0
+     },
+     {
+      "player_id": -16013,
+      "name": "Raiders D/ST",
+      "pro_team": "LV",
+      "position": "D/ST",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "ARI",
+      "kickoff": "2027-01-03T21:05:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 8.42,
       "actual": 0.0
      }
     ]
@@ -292,7 +292,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 104.72,
+    "projected_total": 107.65,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -307,7 +307,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 19.65,
+      "projected": 19.67,
       "actual": 0.0
      },
      {
@@ -321,7 +321,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.31,
+      "projected": 17.32,
       "actual": 0.0
      },
      {
@@ -335,7 +335,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.29,
+      "projected": 12.93,
       "actual": 0.0
      }
     ],
@@ -351,7 +351,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.31,
+      "projected": 17.32,
       "actual": 0.0
      },
      {
@@ -365,21 +365,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 19.65,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4430737,
-      "name": "Kyren Williams",
-      "pro_team": "LAR",
-      "position": "RB",
-      "slot": "RB",
-      "injury": "",
-      "opponent": "TB",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 9.31,
+      "projected": 19.67,
       "actual": 0.0
      },
      {
@@ -393,7 +379,21 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.22,
+      "projected": 12.23,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "pro_team": "PIT",
+      "position": "RB",
+      "slot": "RB",
+      "injury": "",
+      "opponent": "TEN",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 12.63,
       "actual": 0.0
      },
      {
@@ -407,7 +407,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.29,
+      "projected": 12.93,
       "actual": 0.0
      },
      {
@@ -435,7 +435,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.42,
+      "projected": 12.43,
       "actual": 0.0
      },
      {
@@ -463,11 +463,25 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.78,
+      "projected": 6.7,
       "actual": 0.0
      }
     ],
     "bench": [
+     {
+      "player_id": 4430737,
+      "name": "Kyren Williams",
+      "pro_team": "LAR",
+      "position": "RB",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "TB",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 9.32,
+      "actual": 0.0
+     },
      {
       "player_id": 4426388,
       "name": "Jameson Williams",
@@ -479,7 +493,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.73,
+      "projected": 10.6,
       "actual": 0.0
      },
      {
@@ -493,21 +507,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.88,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4569987,
-      "name": "Jaylen Warren",
-      "pro_team": "PIT",
-      "position": "RB",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "TEN",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 12.67,
+      "projected": 9.76,
       "actual": 0.0
      },
      {
@@ -549,7 +549,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 4.0,
+      "projected": 4.03,
       "actual": 0.0
      },
      {
@@ -563,7 +563,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.88,
+      "projected": 6.89,
       "actual": 0.0
      }
     ]
@@ -582,7 +582,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 112.54,
+    "projected_total": 112.64,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -597,7 +597,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.83,
+      "projected": 16.85,
       "actual": 0.0
      },
      {
@@ -611,7 +611,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.24,
+      "projected": 15.26,
       "actual": 0.0
      },
      {
@@ -625,7 +625,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.34,
+      "projected": 13.35,
       "actual": 0.0
      }
     ],
@@ -641,7 +641,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.34,
+      "projected": 13.35,
       "actual": 0.0
      },
      {
@@ -655,7 +655,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.91,
+      "projected": 11.95,
       "actual": 0.0
      },
      {
@@ -683,7 +683,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.91,
+      "projected": 11.92,
       "actual": 0.0
      },
      {
@@ -725,7 +725,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.24,
+      "projected": 15.26,
       "actual": 0.0
      },
      {
@@ -753,7 +753,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.83,
+      "projected": 16.85,
       "actual": 0.0
      }
     ],
@@ -783,7 +783,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.81,
+      "projected": 16.83,
       "actual": 0.0
      },
      {
@@ -797,7 +797,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.69,
+      "projected": 11.7,
       "actual": 0.0
      },
      {
@@ -825,7 +825,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.6,
+      "projected": 6.61,
       "actual": 0.0
      },
      {
@@ -839,7 +839,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 4.9,
+      "projected": 4.92,
       "actual": 0.0
      },
      {
@@ -870,7 +870,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 101.17,
+    "projected_total": 101.01,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -885,7 +885,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.08,
+      "projected": 17.09,
       "actual": 0.0
      },
      {
@@ -899,7 +899,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.84,
+      "projected": 15.83,
       "actual": 0.0
      },
      {
@@ -913,7 +913,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.74,
+      "projected": 13.67,
       "actual": 0.0
      }
     ],
@@ -929,7 +929,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.74,
+      "projected": 13.67,
       "actual": 0.0
      },
      {
@@ -943,7 +943,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.92,
+      "projected": 12.93,
       "actual": 0.0
      },
      {
@@ -957,7 +957,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.79,
+      "projected": 7.7,
       "actual": 0.0
      },
      {
@@ -971,7 +971,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.08,
+      "projected": 17.09,
       "actual": 0.0
      },
      {
@@ -985,7 +985,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.54,
+      "projected": 13.55,
       "actual": 0.0
      },
      {
@@ -999,7 +999,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.84,
+      "projected": 15.83,
       "actual": 0.0
      },
      {
@@ -1013,7 +1013,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.15,
+      "projected": 6.11,
       "actual": 0.0
      },
      {
@@ -1041,7 +1041,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.31,
+      "projected": 6.33,
       "actual": 0.0
      }
     ],
@@ -1057,7 +1057,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.43,
+      "projected": 16.42,
       "actual": 0.0
      },
      {
@@ -1099,7 +1099,7 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.45,
+      "projected": 8.46,
       "actual": 0.0
      },
      {
@@ -1127,7 +1127,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.38,
+      "projected": 8.39,
       "actual": 0.0
      },
      {
@@ -1141,7 +1141,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.25,
+      "projected": 10.22,
       "actual": 0.0
      }
     ]
@@ -1160,7 +1160,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 108.93,
+    "projected_total": 108.45,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -1175,7 +1175,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 21.29,
+      "projected": 21.21,
       "actual": 0.0
      },
      {
@@ -1189,7 +1189,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.53,
+      "projected": 16.44,
       "actual": 0.0
      },
      {
@@ -1203,7 +1203,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.75,
+      "projected": 13.76,
       "actual": 0.0
      }
     ],
@@ -1219,7 +1219,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.53,
+      "projected": 16.44,
       "actual": 0.0
      },
      {
@@ -1233,7 +1233,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.67,
+      "projected": 11.69,
       "actual": 0.0
      },
      {
@@ -1247,7 +1247,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.09,
+      "projected": 12.1,
       "actual": 0.0
      },
      {
@@ -1261,7 +1261,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.94,
+      "projected": 11.56,
       "actual": 0.0
      },
      {
@@ -1275,7 +1275,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.75,
+      "projected": 13.76,
       "actual": 0.0
      },
      {
@@ -1289,7 +1289,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.4,
+      "projected": 6.42,
       "actual": 0.0
      },
      {
@@ -1303,7 +1303,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 21.29,
+      "projected": 21.21,
       "actual": 0.0
      },
      {
@@ -1317,7 +1317,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.62,
+      "projected": 8.63,
       "actual": 0.0
      },
      {
@@ -1361,7 +1361,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.24,
+      "projected": 11.25,
       "actual": 0.0
      },
      {
@@ -1375,7 +1375,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.98,
+      "projected": 7.99,
       "actual": 0.0
      },
      {
@@ -1389,7 +1389,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.51,
+      "projected": 9.52,
       "actual": 0.0
      },
      {
@@ -1403,7 +1403,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.12,
+      "projected": 6.13,
       "actual": 0.0
      },
      {
@@ -1434,7 +1434,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 104.9,
+    "projected_total": 102.25,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -1449,7 +1449,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 18.0,
+      "projected": 18.01,
       "actual": 0.0
      },
      {
@@ -1463,7 +1463,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.95,
+      "projected": 16.97,
       "actual": 0.0
      },
      {
@@ -1477,7 +1477,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.09,
+      "projected": 16.14,
       "actual": 0.0
      }
     ],
@@ -1493,7 +1493,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 18.0,
+      "projected": 18.01,
       "actual": 0.0
      },
      {
@@ -1507,7 +1507,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.09,
+      "projected": 16.14,
       "actual": 0.0
      },
      {
@@ -1521,7 +1521,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.67,
+      "projected": 8.56,
       "actual": 0.0
      },
      {
@@ -1535,7 +1535,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.71,
+      "projected": 9.22,
       "actual": 0.0
      },
      {
@@ -1549,7 +1549,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.59,
+      "projected": 11.6,
       "actual": 0.0
      },
      {
@@ -1563,7 +1563,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.03,
+      "projected": 8.11,
       "actual": 0.0
      },
      {
@@ -1577,7 +1577,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.23,
+      "projected": 9.0,
       "actual": 0.0
      },
      {
@@ -1591,7 +1591,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.95,
+      "projected": 16.97,
       "actual": 0.0
      },
      {
@@ -1605,7 +1605,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 4.63,
+      "projected": 4.64,
       "actual": 0.0
      }
     ],
@@ -1621,7 +1621,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.34,
+      "projected": 11.9,
       "actual": 0.0
      },
      {
@@ -1635,7 +1635,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.47,
+      "projected": 8.53,
       "actual": 0.0
      },
      {
@@ -1663,7 +1663,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.35,
+      "projected": 16.37,
       "actual": 0.0
      },
      {
@@ -1677,7 +1677,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.94,
+      "projected": 7.95,
       "actual": 0.0
      },
      {
@@ -1710,7 +1710,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 104.9,
+    "projected_total": 105.25,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -1725,7 +1725,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.08,
+      "projected": 17.12,
       "actual": 0.0
      },
      {
@@ -1739,7 +1739,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.96,
+      "projected": 15.97,
       "actual": 0.0
      },
      {
@@ -1753,7 +1753,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.34,
+      "projected": 12.74,
       "actual": 0.0
      }
     ],
@@ -1769,7 +1769,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.08,
+      "projected": 17.12,
       "actual": 0.0
      },
      {
@@ -1783,7 +1783,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.47,
+      "projected": 11.48,
       "actual": 0.0
      },
      {
@@ -1797,7 +1797,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.55,
+      "projected": 10.41,
       "actual": 0.0
      },
      {
@@ -1811,7 +1811,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.96,
+      "projected": 15.97,
       "actual": 0.0
      },
      {
@@ -1825,7 +1825,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.34,
+      "projected": 12.74,
       "actual": 0.0
      },
      {
@@ -1853,7 +1853,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.86,
+      "projected": 8.87,
       "actual": 0.0
      },
      {
@@ -1867,7 +1867,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.84,
+      "projected": 9.85,
       "actual": 0.0
      },
      {
@@ -1881,7 +1881,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.14,
+      "projected": 11.15,
       "actual": 0.0
      }
     ],
@@ -1897,7 +1897,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.47,
+      "projected": 11.48,
       "actual": 0.0
      },
      {
@@ -1911,7 +1911,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.02,
+      "projected": 6.33,
       "actual": 0.0
      },
      {
@@ -1939,7 +1939,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 5.57,
+      "projected": 5.59,
       "actual": 0.0
      },
      {
@@ -1967,7 +1967,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.21,
+      "projected": 13.23,
       "actual": 0.0
      },
      {
@@ -1981,7 +1981,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.33,
+      "projected": 8.34,
       "actual": 0.0
      }
     ]
@@ -1998,7 +1998,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 102.14,
+    "projected_total": 102.59,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2013,7 +2013,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 18.65,
+      "projected": 18.34,
       "actual": 0.0
      },
      {
@@ -2027,7 +2027,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.43,
+      "projected": 16.44,
       "actual": 0.0
      },
      {
@@ -2041,7 +2041,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.37,
+      "projected": 12.38,
       "actual": 0.0
      }
     ],
@@ -2057,7 +2057,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 16.43,
+      "projected": 16.44,
       "actual": 0.0
      },
      {
@@ -2071,7 +2071,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.37,
+      "projected": 12.38,
       "actual": 0.0
      },
      {
@@ -2079,13 +2079,13 @@
       "name": "Ollie Gordon II",
       "pro_team": "MIA",
       "position": "RB",
-      "slot": "RB",
+      "slot": "RB/WR/TE",
       "injury": "",
       "opponent": "BUF",
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.88,
+      "projected": 11.55,
       "actual": 0.0
      },
      {
@@ -2093,13 +2093,13 @@
       "name": "Aaron Jones Sr.",
       "pro_team": "MIN",
       "position": "RB",
-      "slot": "RB/WR/TE",
+      "slot": "RB",
       "injury": "",
       "opponent": "NYJ",
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.43,
+      "projected": 9.44,
       "actual": 0.0
      },
      {
@@ -2113,7 +2113,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 18.65,
+      "projected": 18.34,
       "actual": 0.0
      },
      {
@@ -2127,7 +2127,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.18,
+      "projected": 7.2,
       "actual": 0.0
      },
      {
@@ -2141,7 +2141,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 9.24,
+      "projected": 9.28,
       "actual": 0.0
      },
      {
@@ -2185,7 +2185,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 5.6,
+      "projected": 6.14,
       "actual": 0.0
      },
      {
@@ -2199,7 +2199,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.41,
+      "projected": 8.42,
       "actual": 0.0
      },
      {
@@ -2213,7 +2213,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.74,
+      "projected": 7.26,
       "actual": 0.0
      },
      {
@@ -2227,7 +2227,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 2.98,
+      "projected": 3.38,
       "actual": 0.0
      },
      {
@@ -2274,7 +2274,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 110.05,
+    "projected_total": 110.56,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2289,7 +2289,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 23.36,
+      "projected": 23.39,
       "actual": 0.0
      },
      {
@@ -2303,21 +2303,21 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 22.41,
+      "projected": 22.31,
       "actual": 0.0
      },
      {
-      "player_id": 4047365,
-      "name": "Josh Jacobs",
-      "pro_team": "GB",
-      "position": "RB",
-      "slot": "RB",
+      "player_id": 4432665,
+      "name": "Brock Bowers",
+      "pro_team": "LV",
+      "position": "TE",
+      "slot": "TE",
       "injury": "",
-      "opponent": "HOU",
-      "kickoff": "2027-01-05T01:15:00Z",
+      "opponent": "ARI",
+      "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.03,
+      "projected": 14.41,
       "actual": 0.0
      }
     ],
@@ -2333,7 +2333,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 22.41,
+      "projected": 22.31,
       "actual": 0.0
      },
      {
@@ -2347,7 +2347,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.83,
+      "projected": 14.41,
       "actual": 0.0
      },
      {
@@ -2361,7 +2361,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 23.36,
+      "projected": 23.39,
       "actual": 0.0
      },
      {
@@ -2389,7 +2389,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.03,
+      "projected": 14.04,
       "actual": 0.0
      },
      {
@@ -2417,7 +2417,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.47,
+      "projected": 6.48,
       "actual": 0.0
      },
      {
@@ -2431,7 +2431,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.19,
+      "projected": 8.17,
       "actual": 0.0
      },
      {
@@ -2461,7 +2461,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.95,
+      "projected": 8.96,
       "actual": 0.0
      },
      {
@@ -2475,7 +2475,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 2.12,
+      "projected": 2.29,
       "actual": 0.0
      },
      {
@@ -2489,7 +2489,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.06,
+      "projected": 11.07,
       "actual": 0.0
      },
      {
@@ -2531,7 +2531,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.91,
+      "projected": 8.92,
       "actual": 0.0
      },
      {
@@ -2562,7 +2562,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 99.59,
+    "projected_total": 110.16,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2577,7 +2577,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 20.47,
+      "projected": 20.48,
       "actual": 0.0
      },
      {
@@ -2591,7 +2591,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.0,
+      "projected": 15.01,
       "actual": 0.0
      },
      {
@@ -2605,7 +2605,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.55,
+      "projected": 14.56,
       "actual": 0.0
      }
     ],
@@ -2621,7 +2621,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 15.0,
+      "projected": 15.01,
       "actual": 0.0
      },
      {
@@ -2635,7 +2635,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.55,
+      "projected": 14.56,
       "actual": 0.0
      },
      {
@@ -2649,21 +2649,21 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 20.47,
+      "projected": 20.48,
       "actual": 0.0
      },
      {
-      "player_id": 4612826,
-      "name": "Ladd McConkey",
-      "pro_team": "LAC",
+      "player_id": 3126486,
+      "name": "Deebo Samuel Sr.",
+      "pro_team": "SF",
       "position": "WR",
-      "slot": "WR",
-      "injury": "",
-      "opponent": "KC",
-      "kickoff": "2027-01-03T01:00:00Z",
+      "slot": "RB/WR/TE",
+      "injury": "Q",
+      "opponent": "PHI",
+      "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.61,
+      "projected": 11.58,
       "actual": 0.0
      },
      {
@@ -2677,7 +2677,21 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.27,
+      "projected": 11.28,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4426502,
+      "name": "Drake London",
+      "pro_team": "ATL",
+      "position": "WR",
+      "slot": "WR",
+      "injury": "Q",
+      "opponent": "NO",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 12.2,
       "actual": 0.0
      },
      {
@@ -2691,7 +2705,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.15,
+      "projected": 12.16,
       "actual": 0.0
      },
      {
@@ -2705,21 +2719,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 4.98,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4241474,
-      "name": "Brian Robinson Jr.",
-      "pro_team": "ATL",
-      "position": "RB",
-      "slot": "RB/WR/TE",
-      "injury": "",
-      "opponent": "NO",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 4.66,
+      "projected": 4.99,
       "actual": 0.0
      },
      {
@@ -2753,31 +2753,17 @@
       "actual": 0.0
      },
      {
-      "player_id": 3126486,
-      "name": "Deebo Samuel Sr.",
-      "pro_team": "SF",
+      "player_id": 4612826,
+      "name": "Ladd McConkey",
+      "pro_team": "LAC",
       "position": "WR",
       "slot": "BE",
-      "injury": "Q",
-      "opponent": "PHI",
-      "kickoff": "2027-01-03T21:25:00Z",
+      "injury": "",
+      "opponent": "KC",
+      "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.56,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4426502,
-      "name": "Drake London",
-      "pro_team": "ATL",
-      "position": "WR",
-      "slot": "BE",
-      "injury": "Q",
-      "opponent": "NO",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 12.16,
+      "projected": 8.62,
       "actual": 0.0
      },
      {
@@ -2791,7 +2777,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.45,
+      "projected": 7.46,
       "actual": 0.0
      },
      {
@@ -2805,7 +2791,21 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.2,
+      "projected": 6.31,
+      "actual": 0.0
+     },
+     {
+      "player_id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "pro_team": "ATL",
+      "position": "RB",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "NO",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 4.65,
       "actual": 0.0
      },
      {
@@ -2819,7 +2819,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 5.85,
+      "projected": 5.87,
       "actual": 0.0
      },
      {
@@ -2833,7 +2833,7 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.29,
+      "projected": 6.3,
       "actual": 0.0
      }
     ]
@@ -2852,7 +2852,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 109.71,
+    "projected_total": 109.44,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -2867,7 +2867,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 21.91,
+      "projected": 21.94,
       "actual": 0.0
      },
      {
@@ -2881,7 +2881,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.92,
+      "projected": 17.62,
       "actual": 0.0
      },
      {
@@ -2895,7 +2895,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.67,
+      "projected": 14.63,
       "actual": 0.0
      }
     ],
@@ -2911,7 +2911,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 14.67,
+      "projected": 14.63,
       "actual": 0.0
      },
      {
@@ -2925,7 +2925,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 11.98,
+      "projected": 11.99,
       "actual": 0.0
      },
      {
@@ -2939,7 +2939,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.41,
+      "projected": 10.42,
       "actual": 0.0
      },
      {
@@ -2953,7 +2953,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 21.91,
+      "projected": 21.94,
       "actual": 0.0
      },
      {
@@ -2967,7 +2967,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.06,
+      "projected": 8.07,
       "actual": 0.0
      },
      {
@@ -2981,7 +2981,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 17.92,
+      "projected": 17.62,
       "actual": 0.0
      },
      {
@@ -3018,12 +3018,12 @@
       "pro_team": "WSH",
       "position": "WR",
       "slot": "RB/WR/TE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "JAX",
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 7.03,
+      "projected": 7.04,
       "actual": 0.0
      }
     ],
@@ -3034,7 +3034,7 @@
       "pro_team": "KC",
       "position": "WR",
       "slot": "BE",
-      "injury": "",
+      "injury": "Q",
       "opponent": "LAC",
       "kickoff": "2027-01-03T01:00:00Z",
       "on_bye": false,
@@ -3090,7 +3090,7 @@
       "pro_team": "CHI",
       "position": "RB",
       "slot": "BE",
-      "injury": "D",
+      "injury": "O",
       "opponent": "DET",
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
@@ -3126,7 +3126,7 @@
      "ties": 0
     },
     "score": 0.0,
-    "projected_total": 110.5,
+    "projected_total": 111.69,
     "played": 0,
     "to_play": 9,
     "leaders": [
@@ -3141,7 +3141,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 20.11,
+      "projected": 19.55,
       "actual": 0.0
      },
      {
@@ -3155,7 +3155,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 19.23,
+      "projected": 19.25,
       "actual": 0.0
      },
      {
@@ -3169,7 +3169,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.35,
+      "projected": 12.34,
       "actual": 0.0
      }
     ],
@@ -3185,7 +3185,7 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 20.11,
+      "projected": 19.55,
       "actual": 0.0
      },
      {
@@ -3199,7 +3199,7 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.09,
+      "projected": 12.11,
       "actual": 0.0
      },
      {
@@ -3213,7 +3213,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.07,
+      "projected": 10.08,
       "actual": 0.0
      },
      {
@@ -3227,21 +3227,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 12.35,
-      "actual": 0.0
-     },
-     {
-      "player_id": 4047650,
-      "name": "DK Metcalf",
-      "pro_team": "PIT",
-      "position": "WR",
-      "slot": "RB/WR/TE",
-      "injury": "",
-      "opponent": "TEN",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 9.97,
+      "projected": 12.34,
       "actual": 0.0
      },
      {
@@ -3259,17 +3245,17 @@
       "actual": 0.0
      },
      {
-      "player_id": -16034,
-      "name": "Texans D/ST",
-      "pro_team": "HOU",
-      "position": "D/ST",
-      "slot": "D/ST",
+      "player_id": 4832800,
+      "name": "Denzel Boston",
+      "pro_team": "CLE",
+      "position": "WR",
+      "slot": "RB/WR/TE",
       "injury": "",
-      "opponent": "GB",
-      "kickoff": "2027-01-05T01:15:00Z",
+      "opponent": "IND",
+      "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 6.82,
+      "projected": 10.21,
       "actual": 0.0
      },
      {
@@ -3283,7 +3269,7 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 10.29,
+      "projected": 10.3,
       "actual": 0.0
      },
      {
@@ -3297,11 +3283,39 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 19.23,
+      "projected": 19.25,
+      "actual": 0.0
+     },
+     {
+      "player_id": -16014,
+      "name": "Rams D/ST",
+      "pro_team": "LAR",
+      "position": "D/ST",
+      "slot": "D/ST",
+      "injury": "",
+      "opponent": "TB",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 8.28,
       "actual": 0.0
      }
     ],
     "bench": [
+     {
+      "player_id": 4047650,
+      "name": "DK Metcalf",
+      "pro_team": "PIT",
+      "position": "WR",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "TEN",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 9.98,
+      "actual": 0.0
+     },
      {
       "player_id": 3916433,
       "name": "Jakobi Meyers",
@@ -3313,7 +3327,21 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 8.47,
+      "projected": 8.48,
+      "actual": 0.0
+     },
+     {
+      "player_id": -16034,
+      "name": "Texans D/ST",
+      "pro_team": "HOU",
+      "position": "D/ST",
+      "slot": "BE",
+      "injury": "",
+      "opponent": "GB",
+      "kickoff": "2027-01-05T01:15:00Z",
+      "on_bye": false,
+      "played": false,
+      "projected": 6.85,
       "actual": 0.0
      },
      {
@@ -3331,34 +3359,6 @@
       "actual": 0.0
      },
      {
-      "player_id": 4832800,
-      "name": "Denzel Boston",
-      "pro_team": "CLE",
-      "position": "WR",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "IND",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 10.2,
-      "actual": 0.0
-     },
-     {
-      "player_id": -16014,
-      "name": "Rams D/ST",
-      "pro_team": "LAR",
-      "position": "D/ST",
-      "slot": "BE",
-      "injury": "",
-      "opponent": "TB",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "on_bye": false,
-      "played": false,
-      "projected": 8.28,
-      "actual": 0.0
-     },
-     {
       "player_id": 3068267,
       "name": "Austin Ekeler",
       "pro_team": "WSH",
@@ -3369,7 +3369,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 4.72,
+      "projected": 4.73,
       "actual": 0.0
      },
      {
@@ -3383,7 +3383,7 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "on_bye": false,
       "played": false,
-      "projected": 13.43,
+      "projected": 13.45,
       "actual": 0.0
      }
     ]
